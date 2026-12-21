@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-12-22T00:44:37+08:00",
+  "scope": "A1 progress only. Interrupted and resumed run; protocol deviation. No control claim.",
+  "sources": [
+    {
+      "source": 1,
+      "updates": 9901,
+      "checkpoint_update": 9901,
+      "qualified": true
+    },
+    {
+      "source": 2,
+      "updates": 9901,
+      "checkpoint_update": 9901,
+      "qualified": true
+    },
+    {
+      "source": 3,
+      "updates": 6984,
+      "checkpoint_update": 6950,
+      "qualified": false
+    },
+    {
+      "source": 4,
+      "updates": 6922,
+      "checkpoint_update": 6900,
+      "qualified": false
+    },
+    {
+      "source": 5,
+      "updates": 9901,
+      "checkpoint_update": 9901,
+      "qualified": true
+    },
+    {
+      "source": 6,
+      "updates": 6589,
+      "checkpoint_update": 6550,
+      "qualified": false
+    },
+    {
+      "source": 7,
+      "updates": 6544,
+      "checkpoint_update": 6500,
+      "qualified": false
+    },
+    {
+      "source": 8,
+      "updates": 6587,
+      "checkpoint_update": 6550,
+      "qualified": false
+    }
+  ]
+}
