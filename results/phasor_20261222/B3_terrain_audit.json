@@ -1,0 +1,629 @@
+{
+  "scope": "Supplementary archived-policy diagnostic. First unequal frame vs flat at identical seed and arm. Null means equal over recorded overlap; prefix hashes cover 41 frames only. Not a contact detector.",
+  "rows": [
+    {
+      "policy": 20271301,
+      "seed": 20311350,
+      "arm": "live",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 144,
+        "qpos": 144,
+        "action": 144
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311350,
+      "arm": "live",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 145,
+        "qpos": 145,
+        "action": 145
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311350,
+      "arm": "fixed_rate",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 154,
+        "qpos": 154,
+        "action": 154
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311350,
+      "arm": "fixed_rate",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 158,
+        "qpos": 158,
+        "action": 158
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311350,
+      "arm": "no_tcn_memory",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 97,
+        "qpos": 97,
+        "action": 97
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311350,
+      "arm": "no_tcn_memory",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 97,
+        "qpos": 97,
+        "action": 97
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311351,
+      "arm": "live",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 107,
+        "qpos": 107,
+        "action": 107
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311351,
+      "arm": "live",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 110,
+        "qpos": 110,
+        "action": 110
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311351,
+      "arm": "fixed_rate",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 105,
+        "qpos": 105,
+        "action": 105
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311351,
+      "arm": "fixed_rate",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 108,
+        "qpos": 108,
+        "action": 108
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311351,
+      "arm": "no_tcn_memory",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 96,
+        "qpos": 96,
+        "action": 96
+      },
+      "shared_frames": 146
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311351,
+      "arm": "no_tcn_memory",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 97,
+        "qpos": 97,
+        "action": 97
+      },
+      "shared_frames": 146
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311352,
+      "arm": "live",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 59,
+        "qpos": 59,
+        "action": 59
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311352,
+      "arm": "live",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 60,
+        "qpos": 60,
+        "action": 60
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311352,
+      "arm": "fixed_rate",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 58,
+        "qpos": 58,
+        "action": 58
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311352,
+      "arm": "fixed_rate",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 59,
+        "qpos": 59,
+        "action": 59
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311352,
+      "arm": "no_tcn_memory",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 65,
+        "qpos": 65,
+        "action": 65
+      },
+      "shared_frames": 96
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311352,
+      "arm": "no_tcn_memory",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 71,
+        "qpos": 71,
+        "action": 71
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311353,
+      "arm": "live",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 128,
+        "qpos": 128,
+        "action": 128
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311353,
+      "arm": "live",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 128,
+        "qpos": 128,
+        "action": 128
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311353,
+      "arm": "fixed_rate",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 137,
+        "qpos": 137,
+        "action": 137
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311353,
+      "arm": "fixed_rate",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 140,
+        "qpos": 140,
+        "action": 140
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311353,
+      "arm": "no_tcn_memory",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 97,
+        "qpos": 97,
+        "action": 97
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311353,
+      "arm": "no_tcn_memory",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 97,
+        "qpos": 97,
+        "action": 97
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311350,
+      "arm": "live",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 142,
+        "qpos": 142,
+        "action": 142
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311350,
+      "arm": "live",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 144,
+        "qpos": 144,
+        "action": 144
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311350,
+      "arm": "fixed_rate",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 140,
+        "qpos": 140,
+        "action": 140
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311350,
+      "arm": "fixed_rate",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 142,
+        "qpos": 142,
+        "action": 142
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311350,
+      "arm": "no_tcn_memory",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 99,
+        "qpos": 99,
+        "action": 99
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311350,
+      "arm": "no_tcn_memory",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 100,
+        "qpos": 100,
+        "action": 100
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311351,
+      "arm": "live",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 106,
+        "qpos": 106,
+        "action": 106
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311351,
+      "arm": "live",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 110,
+        "qpos": 110,
+        "action": 110
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311351,
+      "arm": "fixed_rate",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 105,
+        "qpos": 105,
+        "action": 105
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311351,
+      "arm": "fixed_rate",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 108,
+        "qpos": 108,
+        "action": 108
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311351,
+      "arm": "no_tcn_memory",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 103,
+        "qpos": 103,
+        "action": 103
+      },
+      "shared_frames": 126
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311351,
+      "arm": "no_tcn_memory",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 105,
+        "qpos": 105,
+        "action": 105
+      },
+      "shared_frames": 128
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311352,
+      "arm": "live",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 59,
+        "qpos": 59,
+        "action": 59
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311352,
+      "arm": "live",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 61,
+        "qpos": 61,
+        "action": 61
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311352,
+      "arm": "fixed_rate",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 59,
+        "qpos": 59,
+        "action": 59
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311352,
+      "arm": "fixed_rate",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 61,
+        "qpos": 61,
+        "action": 61
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311352,
+      "arm": "no_tcn_memory",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 65,
+        "qpos": 65,
+        "action": 65
+      },
+      "shared_frames": 104
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311352,
+      "arm": "no_tcn_memory",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 75,
+        "qpos": 75,
+        "action": 75
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311353,
+      "arm": "live",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 126,
+        "qpos": 126,
+        "action": 126
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311353,
+      "arm": "live",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 128,
+        "qpos": 128,
+        "action": 128
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311353,
+      "arm": "fixed_rate",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 124,
+        "qpos": 124,
+        "action": 124
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311353,
+      "arm": "fixed_rate",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 127,
+        "qpos": 127,
+        "action": 127
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311353,
+      "arm": "no_tcn_memory",
+      "height": 0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 101,
+        "qpos": 101,
+        "action": 101
+      },
+      "shared_frames": 249
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311353,
+      "arm": "no_tcn_memory",
+      "height": -0.04,
+      "first_diff": {
+        "prefix": null,
+        "obs": 103,
+        "qpos": 103,
+        "action": 103
+      },
+      "shared_frames": 220
+    }
+  ]
+}
