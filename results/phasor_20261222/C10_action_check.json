@@ -1,0 +1,13 @@
+{
+  "scope": "Synthetic action interface tests only, no rollout. Default-relative radians, bare joint limits.",
+  "mapped": 27,
+  "dropped": [
+    "waist_pitch_joint",
+    "waist_roll_joint"
+  ],
+  "alias": "waist_yaw_joint to torso_joint",
+  "min_rest_axis_dot": 0.9847439475280368,
+  "test_vectors": 61,
+  "unit_impulse_clipped": 10,
+  "unclipped_roundtrip_max_error": 2.220446049250313e-16
+}
