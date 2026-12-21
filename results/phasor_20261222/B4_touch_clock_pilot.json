@@ -1,0 +1,317 @@
+{
+  "scope": "Exploratory CPU only. Three phase interventions on two archived policies, not separately trained. Reset on single rising contact after step 40, no reset on simultaneous contacts. Matched 41-frame prefixes.",
+  "triples": [
+    {
+      "policy": 20271301,
+      "seed": 20311236,
+      "height_m": 0,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.2445244789123535,
+        "peak_deg": 1.7153195142745972
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.2820613384246826,
+        "peak_deg": 1.622567892074585
+      },
+      "reset": {
+        "resets": 14,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.2954423427581787,
+        "peak_deg": 1.622567892074585
+      }
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311236,
+      "height_m": 0.025,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.678852081298828,
+        "peak_deg": 4.6194844245910645
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.429494857788086,
+        "peak_deg": 3.85300350189209
+      },
+      "reset": {
+        "resets": 13,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.1738433837890625,
+        "peak_deg": 3.17502498626709
+      }
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311236,
+      "height_m": 0.04,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.394055128097534,
+        "peak_deg": 6.8996968269348145
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.0463435649871826,
+        "peak_deg": 4.383649826049805
+      },
+      "reset": {
+        "resets": 13,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.229027032852173,
+        "peak_deg": 5.330720901489258
+      }
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311237,
+      "height_m": 0,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.2479488849639893,
+        "peak_deg": 1.7007684707641602
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.2774252891540527,
+        "peak_deg": 1.6590639352798462
+      },
+      "reset": {
+        "resets": 14,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.290820837020874,
+        "peak_deg": 1.6590639352798462
+      }
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311237,
+      "height_m": 0.025,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.3010752201080322,
+        "peak_deg": 5.565001010894775
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.581041097640991,
+        "peak_deg": 5.8757643699646
+      },
+      "reset": {
+        "resets": 14,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.3927245140075684,
+        "peak_deg": 5.025780200958252
+      }
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311237,
+      "height_m": 0.04,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.3231420516967773,
+        "peak_deg": 8.948784828186035
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.489145278930664,
+        "peak_deg": 8.666871070861816
+      },
+      "reset": {
+        "resets": 17,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 1.3695868253707886,
+        "peak_deg": 10.951178550720215
+      }
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311236,
+      "height_m": 0,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.3748767375946045,
+        "peak_deg": 2.563153028488159
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.391150712966919,
+        "peak_deg": 2.1473069190979004
+      },
+      "reset": {
+        "resets": 14,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.4240171909332275,
+        "peak_deg": 2.1473069190979004
+      }
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311236,
+      "height_m": 0.025,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.7902281284332275,
+        "peak_deg": 7.599437236785889
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.640469551086426,
+        "peak_deg": 6.236713409423828
+      },
+      "reset": {
+        "resets": 14,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.3285460472106934,
+        "peak_deg": 4.632822513580322
+      }
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311236,
+      "height_m": 0.04,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.764683485031128,
+        "peak_deg": 6.24070405960083
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.7839608192443848,
+        "peak_deg": 7.887372016906738
+      },
+      "reset": {
+        "resets": 12,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.041707754135132,
+        "peak_deg": 6.745523929595947
+      }
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311237,
+      "height_m": 0,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.372734546661377,
+        "peak_deg": 2.6647677421569824
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.391266107559204,
+        "peak_deg": 2.075185775756836
+      },
+      "reset": {
+        "resets": 14,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.4222171306610107,
+        "peak_deg": 2.075185775756836
+      }
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311237,
+      "height_m": 0.025,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.694106340408325,
+        "peak_deg": 4.560163497924805
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.139115810394287,
+        "peak_deg": 4.826817989349365
+      },
+      "reset": {
+        "resets": 14,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.601361036300659,
+        "peak_deg": 5.003275394439697
+      }
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311237,
+      "height_m": 0.04,
+      "live": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.0849008560180664,
+        "peak_deg": 9.021599769592285
+      },
+      "constant": {
+        "resets": 0,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.3131206035614014,
+        "peak_deg": 7.975553512573242
+      },
+      "reset": {
+        "resets": 14,
+        "frames": 249,
+        "fall": false,
+        "dx_m": 2.5023891925811768,
+        "peak_deg": 6.4103169441223145
+      }
+    }
+  ]
+}
