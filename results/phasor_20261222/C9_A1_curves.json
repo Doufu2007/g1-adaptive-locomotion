@@ -1,0 +1,877 @@
+{
+  "scope": "Recovered A1 only. Zero-based Train/mean_reward windows from source manifests and verified event files. Superseded entries excluded at resume boundaries. Descriptive training curves only, not relative sample efficiency or eligibility.",
+  "sources": [
+    {
+      "source": 1,
+      "updates": 9901,
+      "excluded_superseded_logs": 0,
+      "segments": 7,
+      "event_files": 7,
+      "windows": [
+        {
+          "first": 0,
+          "last": 499,
+          "mean_reward": -0.6899076032824815
+        },
+        {
+          "first": 500,
+          "last": 999,
+          "mean_reward": 23.702884679794312
+        },
+        {
+          "first": 1000,
+          "last": 1499,
+          "mean_reward": 34.0431559677124
+        },
+        {
+          "first": 1500,
+          "last": 1999,
+          "mean_reward": 36.40451812678575
+        },
+        {
+          "first": 2000,
+          "last": 2499,
+          "mean_reward": 38.77513698577881
+        },
+        {
+          "first": 2500,
+          "last": 2999,
+          "mean_reward": 39.54309464263916
+        },
+        {
+          "first": 3000,
+          "last": 3499,
+          "mean_reward": 38.896750312268736
+        },
+        {
+          "first": 3500,
+          "last": 3999,
+          "mean_reward": 40.458171714782715
+        },
+        {
+          "first": 4000,
+          "last": 4499,
+          "mean_reward": 40.628304321289065
+        },
+        {
+          "first": 4500,
+          "last": 4999,
+          "mean_reward": 39.805409819960595
+        },
+        {
+          "first": 5000,
+          "last": 5499,
+          "mean_reward": 26.751889991760255
+        },
+        {
+          "first": 5500,
+          "last": 5999,
+          "mean_reward": 25.841186820983886
+        },
+        {
+          "first": 6000,
+          "last": 6499,
+          "mean_reward": 25.948096174240113
+        },
+        {
+          "first": 6500,
+          "last": 6999,
+          "mean_reward": 27.325802871704102
+        },
+        {
+          "first": 7000,
+          "last": 7499,
+          "mean_reward": 27.75624898147583
+        },
+        {
+          "first": 7500,
+          "last": 7999,
+          "mean_reward": 27.32021467590332
+        },
+        {
+          "first": 8000,
+          "last": 8499,
+          "mean_reward": 28.31551609802246
+        },
+        {
+          "first": 8500,
+          "last": 8999,
+          "mean_reward": 28.72251119232178
+        },
+        {
+          "first": 9000,
+          "last": 9499,
+          "mean_reward": 28.18361470371485
+        },
+        {
+          "first": 9500,
+          "last": 9900,
+          "mean_reward": 29.018336702760614
+        }
+      ]
+    },
+    {
+      "source": 2,
+      "updates": 9901,
+      "excluded_superseded_logs": 71,
+      "segments": 7,
+      "event_files": 9,
+      "windows": [
+        {
+          "first": 0,
+          "last": 499,
+          "mean_reward": 1.054881567908451
+        },
+        {
+          "first": 500,
+          "last": 999,
+          "mean_reward": 25.25862963104248
+        },
+        {
+          "first": 1000,
+          "last": 1499,
+          "mean_reward": 34.11912957763672
+        },
+        {
+          "first": 1500,
+          "last": 1999,
+          "mean_reward": 36.25798428988457
+        },
+        {
+          "first": 2000,
+          "last": 2499,
+          "mean_reward": 38.4562730178833
+        },
+        {
+          "first": 2500,
+          "last": 2999,
+          "mean_reward": 38.97779166412354
+        },
+        {
+          "first": 3000,
+          "last": 3499,
+          "mean_reward": 38.56242267549038
+        },
+        {
+          "first": 3500,
+          "last": 3999,
+          "mean_reward": 40.0208483505249
+        },
+        {
+          "first": 4000,
+          "last": 4499,
+          "mean_reward": 40.94363744354248
+        },
+        {
+          "first": 4500,
+          "last": 4999,
+          "mean_reward": 39.444350672066214
+        },
+        {
+          "first": 5000,
+          "last": 5499,
+          "mean_reward": 27.354363128662108
+        },
+        {
+          "first": 5500,
+          "last": 5999,
+          "mean_reward": 25.63120671081543
+        },
+        {
+          "first": 6000,
+          "last": 6499,
+          "mean_reward": 25.01108498138189
+        },
+        {
+          "first": 6500,
+          "last": 6999,
+          "mean_reward": 26.734524696350096
+        },
+        {
+          "first": 7000,
+          "last": 7499,
+          "mean_reward": 27.602884887695314
+        },
+        {
+          "first": 7500,
+          "last": 7999,
+          "mean_reward": 27.268020996153354
+        },
+        {
+          "first": 8000,
+          "last": 8499,
+          "mean_reward": 27.893836654663087
+        },
+        {
+          "first": 8500,
+          "last": 8999,
+          "mean_reward": 27.93818225479126
+        },
+        {
+          "first": 9000,
+          "last": 9499,
+          "mean_reward": 28.254322408258915
+        },
+        {
+          "first": 9500,
+          "last": 9900,
+          "mean_reward": 27.836209163181206
+        }
+      ]
+    },
+    {
+      "source": 3,
+      "updates": 9901,
+      "excluded_superseded_logs": 36,
+      "segments": 7,
+      "event_files": 9,
+      "windows": [
+        {
+          "first": 0,
+          "last": 499,
+          "mean_reward": 0.9526035469286144
+        },
+        {
+          "first": 500,
+          "last": 999,
+          "mean_reward": 26.332856084823607
+        },
+        {
+          "first": 1000,
+          "last": 1499,
+          "mean_reward": 33.92602048873901
+        },
+        {
+          "first": 1500,
+          "last": 1999,
+          "mean_reward": 36.017298809587956
+        },
+        {
+          "first": 2000,
+          "last": 2499,
+          "mean_reward": 36.83531171685457
+        },
+        {
+          "first": 2500,
+          "last": 2999,
+          "mean_reward": 39.32232947540283
+        },
+        {
+          "first": 3000,
+          "last": 3499,
+          "mean_reward": 38.356651887118815
+        },
+        {
+          "first": 3500,
+          "last": 3999,
+          "mean_reward": 39.9741946105957
+        },
+        {
+          "first": 4000,
+          "last": 4499,
+          "mean_reward": 40.73004090881348
+        },
+        {
+          "first": 4500,
+          "last": 4999,
+          "mean_reward": 39.86985455363989
+        },
+        {
+          "first": 5000,
+          "last": 5499,
+          "mean_reward": 27.297434604644774
+        },
+        {
+          "first": 5500,
+          "last": 5999,
+          "mean_reward": 26.030080604553223
+        },
+        {
+          "first": 6000,
+          "last": 6499,
+          "mean_reward": 25.37786225616932
+        },
+        {
+          "first": 6500,
+          "last": 6999,
+          "mean_reward": 27.35522191238403
+        },
+        {
+          "first": 7000,
+          "last": 7499,
+          "mean_reward": 27.634487525939942
+        },
+        {
+          "first": 7500,
+          "last": 7999,
+          "mean_reward": 27.64505605018139
+        },
+        {
+          "first": 8000,
+          "last": 8499,
+          "mean_reward": 27.784575164794923
+        },
+        {
+          "first": 8500,
+          "last": 8999,
+          "mean_reward": 28.392342445373536
+        },
+        {
+          "first": 9000,
+          "last": 9499,
+          "mean_reward": 28.682803971767427
+        },
+        {
+          "first": 9500,
+          "last": 9900,
+          "mean_reward": 29.2005455702023
+        }
+      ]
+    },
+    {
+      "source": 4,
+      "updates": 9901,
+      "excluded_superseded_logs": 79,
+      "segments": 7,
+      "event_files": 9,
+      "windows": [
+        {
+          "first": 0,
+          "last": 499,
+          "mean_reward": 0.19516022101044656
+        },
+        {
+          "first": 500,
+          "last": 999,
+          "mean_reward": 23.80284224319458
+        },
+        {
+          "first": 1000,
+          "last": 1499,
+          "mean_reward": 33.62505611419678
+        },
+        {
+          "first": 1500,
+          "last": 1999,
+          "mean_reward": 36.27036880338192
+        },
+        {
+          "first": 2000,
+          "last": 2499,
+          "mean_reward": 37.04123632782698
+        },
+        {
+          "first": 2500,
+          "last": 2999,
+          "mean_reward": 39.95772505187988
+        },
+        {
+          "first": 3000,
+          "last": 3499,
+          "mean_reward": 38.45255620342493
+        },
+        {
+          "first": 3500,
+          "last": 3999,
+          "mean_reward": 40.45037707519531
+        },
+        {
+          "first": 4000,
+          "last": 4499,
+          "mean_reward": 40.55180583190918
+        },
+        {
+          "first": 4500,
+          "last": 4999,
+          "mean_reward": 39.57841119867563
+        },
+        {
+          "first": 5000,
+          "last": 5499,
+          "mean_reward": 26.89310241699219
+        },
+        {
+          "first": 5500,
+          "last": 5999,
+          "mean_reward": 25.751252750396727
+        },
+        {
+          "first": 6000,
+          "last": 6499,
+          "mean_reward": 25.23081009286642
+        },
+        {
+          "first": 6500,
+          "last": 6999,
+          "mean_reward": 27.286030143737793
+        },
+        {
+          "first": 7000,
+          "last": 7499,
+          "mean_reward": 28.025715087890624
+        },
+        {
+          "first": 7500,
+          "last": 7999,
+          "mean_reward": 27.48370953220129
+        },
+        {
+          "first": 8000,
+          "last": 8499,
+          "mean_reward": 28.53729384613037
+        },
+        {
+          "first": 8500,
+          "last": 8999,
+          "mean_reward": 28.184518592834472
+        },
+        {
+          "first": 9000,
+          "last": 9499,
+          "mean_reward": 28.264722585558893
+        },
+        {
+          "first": 9500,
+          "last": 9900,
+          "mean_reward": 28.88458800850961
+        }
+      ]
+    },
+    {
+      "source": 5,
+      "updates": 9901,
+      "excluded_superseded_logs": 29,
+      "segments": 7,
+      "event_files": 8,
+      "windows": [
+        {
+          "first": 0,
+          "last": 499,
+          "mean_reward": -0.16241469699144365
+        },
+        {
+          "first": 500,
+          "last": 999,
+          "mean_reward": 25.548256368637084
+        },
+        {
+          "first": 1000,
+          "last": 1499,
+          "mean_reward": 34.641655834198
+        },
+        {
+          "first": 1500,
+          "last": 1999,
+          "mean_reward": 36.42361915272474
+        },
+        {
+          "first": 2000,
+          "last": 2499,
+          "mean_reward": 38.73491665649414
+        },
+        {
+          "first": 2500,
+          "last": 2999,
+          "mean_reward": 39.7068715133667
+        },
+        {
+          "first": 3000,
+          "last": 3499,
+          "mean_reward": 38.749281521618364
+        },
+        {
+          "first": 3500,
+          "last": 3999,
+          "mean_reward": 40.610188095092774
+        },
+        {
+          "first": 4000,
+          "last": 4499,
+          "mean_reward": 40.91233371734619
+        },
+        {
+          "first": 4500,
+          "last": 4999,
+          "mean_reward": 39.55329140591621
+        },
+        {
+          "first": 5000,
+          "last": 5499,
+          "mean_reward": 26.849209045410156
+        },
+        {
+          "first": 5500,
+          "last": 5999,
+          "mean_reward": 25.438867851257324
+        },
+        {
+          "first": 6000,
+          "last": 6499,
+          "mean_reward": 26.01490132060647
+        },
+        {
+          "first": 6500,
+          "last": 6999,
+          "mean_reward": 26.964364025115966
+        },
+        {
+          "first": 7000,
+          "last": 7499,
+          "mean_reward": 26.435843291699886
+        },
+        {
+          "first": 7500,
+          "last": 7999,
+          "mean_reward": 27.938607881993054
+        },
+        {
+          "first": 8000,
+          "last": 8499,
+          "mean_reward": 28.195246315002443
+        },
+        {
+          "first": 8500,
+          "last": 8999,
+          "mean_reward": 28.783297023773194
+        },
+        {
+          "first": 9000,
+          "last": 9499,
+          "mean_reward": 28.583179167628288
+        },
+        {
+          "first": 9500,
+          "last": 9900,
+          "mean_reward": 29.007864250506547
+        }
+      ]
+    },
+    {
+      "source": 6,
+      "updates": 9901,
+      "excluded_superseded_logs": 43,
+      "segments": 7,
+      "event_files": 9,
+      "windows": [
+        {
+          "first": 0,
+          "last": 499,
+          "mean_reward": -0.5972006139531731
+        },
+        {
+          "first": 500,
+          "last": 999,
+          "mean_reward": 21.507413497924805
+        },
+        {
+          "first": 1000,
+          "last": 1499,
+          "mean_reward": 33.1045428352356
+        },
+        {
+          "first": 1500,
+          "last": 1999,
+          "mean_reward": 36.272968017041684
+        },
+        {
+          "first": 2000,
+          "last": 2499,
+          "mean_reward": 37.05655899757147
+        },
+        {
+          "first": 2500,
+          "last": 2999,
+          "mean_reward": 39.17235414886475
+        },
+        {
+          "first": 3000,
+          "last": 3499,
+          "mean_reward": 38.49212418353557
+        },
+        {
+          "first": 3500,
+          "last": 3999,
+          "mean_reward": 40.47221283721924
+        },
+        {
+          "first": 4000,
+          "last": 4499,
+          "mean_reward": 40.80398314666748
+        },
+        {
+          "first": 4500,
+          "last": 4999,
+          "mean_reward": 39.89517184823752
+        },
+        {
+          "first": 5000,
+          "last": 5499,
+          "mean_reward": 26.741004905700684
+        },
+        {
+          "first": 5500,
+          "last": 5999,
+          "mean_reward": 25.048599544882773
+        },
+        {
+          "first": 6000,
+          "last": 6499,
+          "mean_reward": 26.402961429715155
+        },
+        {
+          "first": 6500,
+          "last": 6999,
+          "mean_reward": 27.491148181915282
+        },
+        {
+          "first": 7000,
+          "last": 7499,
+          "mean_reward": 27.50207492828369
+        },
+        {
+          "first": 7500,
+          "last": 7999,
+          "mean_reward": 27.37226340532303
+        },
+        {
+          "first": 8000,
+          "last": 8499,
+          "mean_reward": 27.963606727600098
+        },
+        {
+          "first": 8500,
+          "last": 8999,
+          "mean_reward": 28.49232345199585
+        },
+        {
+          "first": 9000,
+          "last": 9499,
+          "mean_reward": 28.41758538246155
+        },
+        {
+          "first": 9500,
+          "last": 9900,
+          "mean_reward": 28.706591608518377
+        }
+      ]
+    },
+    {
+      "source": 7,
+      "updates": 9901,
+      "excluded_superseded_logs": 61,
+      "segments": 7,
+      "event_files": 9,
+      "windows": [
+        {
+          "first": 0,
+          "last": 499,
+          "mean_reward": 0.035026586830616
+        },
+        {
+          "first": 500,
+          "last": 999,
+          "mean_reward": 24.62179606819153
+        },
+        {
+          "first": 1000,
+          "last": 1499,
+          "mean_reward": 33.93896142959595
+        },
+        {
+          "first": 1500,
+          "last": 1999,
+          "mean_reward": 35.85089170134068
+        },
+        {
+          "first": 2000,
+          "last": 2499,
+          "mean_reward": 37.0291673039794
+        },
+        {
+          "first": 2500,
+          "last": 2999,
+          "mean_reward": 39.328461105346676
+        },
+        {
+          "first": 3000,
+          "last": 3499,
+          "mean_reward": 38.480499542057515
+        },
+        {
+          "first": 3500,
+          "last": 3999,
+          "mean_reward": 40.316900733947755
+        },
+        {
+          "first": 4000,
+          "last": 4499,
+          "mean_reward": 40.652906120300294
+        },
+        {
+          "first": 4500,
+          "last": 4999,
+          "mean_reward": 39.5193760111928
+        },
+        {
+          "first": 5000,
+          "last": 5499,
+          "mean_reward": 27.063974349975584
+        },
+        {
+          "first": 5500,
+          "last": 5999,
+          "mean_reward": 24.776935732871294
+        },
+        {
+          "first": 6000,
+          "last": 6499,
+          "mean_reward": 26.280587353795767
+        },
+        {
+          "first": 6500,
+          "last": 6999,
+          "mean_reward": 27.12163175201416
+        },
+        {
+          "first": 7000,
+          "last": 7499,
+          "mean_reward": 27.379751388549806
+        },
+        {
+          "first": 7500,
+          "last": 7999,
+          "mean_reward": 26.84080309355259
+        },
+        {
+          "first": 8000,
+          "last": 8499,
+          "mean_reward": 28.358458625793457
+        },
+        {
+          "first": 8500,
+          "last": 8999,
+          "mean_reward": 28.887129779815673
+        },
+        {
+          "first": 9000,
+          "last": 9499,
+          "mean_reward": 28.325484133183956
+        },
+        {
+          "first": 9500,
+          "last": 9900,
+          "mean_reward": 28.7125762977505
+        }
+      ]
+    },
+    {
+      "source": 8,
+      "updates": 9901,
+      "excluded_superseded_logs": 24,
+      "segments": 7,
+      "event_files": 9,
+      "windows": [
+        {
+          "first": 0,
+          "last": 499,
+          "mean_reward": 0.9942746054530144
+        },
+        {
+          "first": 500,
+          "last": 999,
+          "mean_reward": 22.897482456207275
+        },
+        {
+          "first": 1000,
+          "last": 1499,
+          "mean_reward": 33.726033084869385
+        },
+        {
+          "first": 1500,
+          "last": 1999,
+          "mean_reward": 35.38173095715046
+        },
+        {
+          "first": 2000,
+          "last": 2499,
+          "mean_reward": 37.093828592061996
+        },
+        {
+          "first": 2500,
+          "last": 2999,
+          "mean_reward": 39.37782302093506
+        },
+        {
+          "first": 3000,
+          "last": 3499,
+          "mean_reward": 38.72559567320347
+        },
+        {
+          "first": 3500,
+          "last": 3999,
+          "mean_reward": 40.41819094085693
+        },
+        {
+          "first": 4000,
+          "last": 4499,
+          "mean_reward": 40.58514842224121
+        },
+        {
+          "first": 4500,
+          "last": 4999,
+          "mean_reward": 39.35420700377226
+        },
+        {
+          "first": 5000,
+          "last": 5499,
+          "mean_reward": 26.443757270812988
+        },
+        {
+          "first": 5500,
+          "last": 5999,
+          "mean_reward": 24.564134848833085
+        },
+        {
+          "first": 6000,
+          "last": 6499,
+          "mean_reward": 25.8138409884572
+        },
+        {
+          "first": 6500,
+          "last": 6999,
+          "mean_reward": 27.509312828063965
+        },
+        {
+          "first": 7000,
+          "last": 7499,
+          "mean_reward": 27.75576778793335
+        },
+        {
+          "first": 7500,
+          "last": 7999,
+          "mean_reward": 27.534927450597287
+        },
+        {
+          "first": 8000,
+          "last": 8499,
+          "mean_reward": 28.168295234680176
+        },
+        {
+          "first": 8500,
+          "last": 8999,
+          "mean_reward": 28.53696644592285
+        },
+        {
+          "first": 9000,
+          "last": 9499,
+          "mean_reward": 28.018538411855697
+        },
+        {
+          "first": 9500,
+          "last": 9900,
+          "mean_reward": 28.78541325690443
+        }
+      ]
+    }
+  ]
+}
