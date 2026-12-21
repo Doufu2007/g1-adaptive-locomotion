@@ -1,0 +1,195 @@
+{
+  "scope": "Exploratory old controllers. Absolute joint mechanical work sampled per physics substep through last pre-step position. Not battery consumption. C6 separate timings only, no end-to-end claim. encoder_cuda=4050, west_cuda=4080 SUPER.",
+  "rows": [
+    {
+      "policy": 20271301,
+      "seed": 20311228,
+      "height_m": 0,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.2149548530578613,
+      "physics_dt": 0.005,
+      "absolute_J": 402.2242443561554,
+      "J_per_forward_m": 181.59478230486897
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311228,
+      "height_m": 0.04,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.9715282917022705,
+      "physics_dt": 0.005,
+      "absolute_J": 395.9603600740433,
+      "J_per_forward_m": 200.83929900501732
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311228,
+      "height_m": -0.04,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.0585665702819824,
+      "physics_dt": 0.005,
+      "absolute_J": 480.18031514167785,
+      "J_per_forward_m": 233.25955160920677
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311229,
+      "height_m": 0,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.203368663787842,
+      "physics_dt": 0.005,
+      "absolute_J": 402.29005420684814,
+      "J_per_forward_m": 182.5795477708509
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311229,
+      "height_m": 0.04,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.019583225250244,
+      "physics_dt": 0.005,
+      "absolute_J": 395.1194219112396,
+      "J_per_forward_m": 195.64404030058273
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311229,
+      "height_m": -0.04,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.2079663276672363,
+      "physics_dt": 0.005,
+      "absolute_J": 434.2977093791962,
+      "J_per_forward_m": 196.69580280150424
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311228,
+      "height_m": 0,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.385010004043579,
+      "physics_dt": 0.005,
+      "absolute_J": 395.2865796780586,
+      "J_per_forward_m": 165.7379126326029
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311228,
+      "height_m": 0.04,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.9661345481872559,
+      "physics_dt": 0.005,
+      "absolute_J": 405.10133246660234,
+      "J_per_forward_m": 206.0394762098551
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311228,
+      "height_m": -0.04,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.1419126987457275,
+      "physics_dt": 0.005,
+      "absolute_J": 400.95394154787067,
+      "J_per_forward_m": 187.1943435335452
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311229,
+      "height_m": 0,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.3895010948181152,
+      "physics_dt": 0.005,
+      "absolute_J": 395.4688475227356,
+      "J_per_forward_m": 165.50268521757593
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311229,
+      "height_m": 0.04,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.1607155799865723,
+      "physics_dt": 0.005,
+      "absolute_J": 437.6435043001175,
+      "J_per_forward_m": 202.5456327310035
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311229,
+      "height_m": -0.04,
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.1298036575317383,
+      "physics_dt": 0.005,
+      "absolute_J": 415.6775661468506,
+      "J_per_forward_m": 195.171777772504
+    }
+  ],
+  "encoder": {
+    "encoder_cpu": {
+      "scope": "encoder only, batch 1, resident tensors, pilot",
+      "device": "cpu",
+      "trajectory_sha256": "75ddc67aeef5e7ef16f3bda06f78443af6876cf25eabe5190ae58a46be282708",
+      "n": 2900,
+      "ms_p50_p95_p99": [
+        1.8673,
+        4.333464999999992,
+        8.14234799999997
+      ],
+      "over20": 0.0
+    },
+    "encoder_cuda": {
+      "scope": "encoder only, batch 1, resident tensors, pilot",
+      "device": "cuda:0",
+      "trajectory_sha256": "75ddc67aeef5e7ef16f3bda06f78443af6876cf25eabe5190ae58a46be282708",
+      "n": 2900,
+      "ms_p50_p95_p99": [
+        8.6534,
+        15.707904999999968,
+        25.109417999999987
+      ],
+      "over20": 0.02620689655172414
+    },
+    "west_cuda": {
+      "scope": "encoder only, batch 1, resident tensors, pilot",
+      "device": "cuda:0",
+      "trajectory_sha256": "75ddc67aeef5e7ef16f3bda06f78443af6876cf25eabe5190ae58a46be282708",
+      "n": 2900,
+      "ms_p50_p95_p99": [
+        2.759924,
+        3.6367732999999967,
+        4.803039229999997
+      ],
+      "over20": 0.0
+    }
+  },
+  "cpu_actor": [
+    {
+      "old_policy": "learned_20271301",
+      "sha256": "9ac7f266d993886961ee98b87013806aedc973763d8355879fb958f5b9622388",
+      "n": "2988",
+      "p50_ms": "0.09204999999999999",
+      "p95_ms": "0.1623",
+      "p99_ms": "0.40850800000000015",
+      "over20_fraction": "0.0"
+    },
+    {
+      "old_policy": "learned_20271302",
+      "sha256": "188b5b7283f5df44da05d68ec08b272addaf5784c90fd9729f0b7a5c0fa4f3c8",
+      "n": "2988",
+      "p50_ms": "0.08885000000000001",
+      "p95_ms": "0.154365",
+      "p99_ms": "0.261662000000003",
+      "over20_fraction": "0.0"
+    }
+  ]
+}
