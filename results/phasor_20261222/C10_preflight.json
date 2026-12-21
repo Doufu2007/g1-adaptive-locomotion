@@ -1,0 +1,9 @@
+{
+  "scope": "Engineering check. One native flat-task reset each, not policy transfer.",
+  "G1_dim": 98,
+  "H1_2_dim": 92,
+  "common_actions": 26,
+  "same_action_indices": 6,
+  "same_scale": 0,
+  "same_bare_joint_ranges": 2
+}
