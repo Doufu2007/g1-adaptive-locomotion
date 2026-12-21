@@ -1,0 +1,29 @@
+{
+  "scope": "Exploratory H1_2 zero-shot interface only. One flat reset, 100-step cap, pre-action states. No control comparison.",
+  "rows": [
+    {
+      "policy": "learned_20271301",
+      "steps": 71,
+      "terminated": true,
+      "truncated": false,
+      "last_pre_action_dx_m": 1.5125327110290527,
+      "peak_pre_action_tilt_deg": 68.47779846191406,
+      "clipped_targets": 197,
+      "total_targets": 1917,
+      "simulated_seconds": 1.42,
+      "termination_inferred_from_config": "fell_over (only non-timeout criterion, orientation limit 70 deg)"
+    },
+    {
+      "policy": "learned_20271302",
+      "steps": 76,
+      "terminated": true,
+      "truncated": false,
+      "last_pre_action_dx_m": 0.7887954115867615,
+      "peak_pre_action_tilt_deg": 68.73845672607422,
+      "clipped_targets": 156,
+      "total_targets": 2052,
+      "simulated_seconds": 1.52,
+      "termination_inferred_from_config": "fell_over (only non-timeout criterion, orientation limit 70 deg)"
+    }
+  ]
+}
