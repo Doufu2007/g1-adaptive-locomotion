@@ -1,0 +1,10 @@
+{
+  "scope": "Interface verification only. No policy performance.",
+  "native_steps_each": 3,
+  "relative_position_velocity_and_last_action_checked": true,
+  "synthetic_basis_count": 92,
+  "rank": 92,
+  "omitted_waist_roll_pitch": "zero relative",
+  "action_semantics": "applied H1_2 commands in G1 scale",
+  "clipped_basis_elements": 8
+}
