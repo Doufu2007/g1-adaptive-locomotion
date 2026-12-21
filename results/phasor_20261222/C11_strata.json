@@ -1,0 +1,169 @@
+{
+  "scope": "Exploratory development MAE by trajectory source. Clock/learned labels describe recording policies, not a control comparison. Two trajectories per stratum. No test data.",
+  "train_dev_raw_hash_overlap": 0,
+  "train_dev_sim_seed_overlap": 0,
+  "rows": [
+    {
+      "seed": 20261025,
+      "kind": "original",
+      "mae_rad": {
+        "flat_clock_steady": 0.09794438630342484,
+        "flat_clock_speed_change": 0.08879181928932667,
+        "flat_clock_push": 0.09888976812362671,
+        "flat_learned_steady": 0.0762191191315651,
+        "flat_learned_speed_change": 0.08132064715027809,
+        "flat_learned_push": 0.08789126202464104,
+        "rough_clock_steady": 0.2574094384908676,
+        "rough_clock_speed_change": 0.22613102942705154,
+        "rough_clock_push": 0.18461308628320694,
+        "rough_learned_steady": 0.9347257018089294,
+        "rough_learned_speed_change": 0.8615819811820984,
+        "rough_learned_push": 0.359491303563118
+      }
+    },
+    {
+      "seed": 20261025,
+      "kind": "plain",
+      "mae_rad": {
+        "flat_clock_steady": 0.06438869796693325,
+        "flat_clock_speed_change": 0.07194744795560837,
+        "flat_clock_push": 0.067715585231781,
+        "flat_learned_steady": 0.07550479099154472,
+        "flat_learned_speed_change": 0.0839402973651886,
+        "flat_learned_push": 0.08746342733502388,
+        "rough_clock_steady": 0.2586357742547989,
+        "rough_clock_speed_change": 0.21934669464826584,
+        "rough_clock_push": 0.18497412651777267,
+        "rough_learned_steady": 0.858601838350296,
+        "rough_learned_speed_change": 0.8343397825956345,
+        "rough_learned_push": 0.3548179715871811
+      }
+    },
+    {
+      "seed": 20261025,
+      "kind": "gru",
+      "mae_rad": {
+        "flat_clock_steady": 0.11556922271847725,
+        "flat_clock_speed_change": 0.09170307591557503,
+        "flat_clock_push": 0.11514819785952568,
+        "flat_learned_steady": 0.11673427373170853,
+        "flat_learned_speed_change": 0.10516880825161934,
+        "flat_learned_push": 0.128640316426754,
+        "rough_clock_steady": 0.27720603346824646,
+        "rough_clock_speed_change": 0.24739234894514084,
+        "rough_clock_push": 0.20497778058052063,
+        "rough_learned_steady": 0.8947366774082184,
+        "rough_learned_speed_change": 0.8550321310758591,
+        "rough_learned_push": 0.34555211663246155
+      }
+    },
+    {
+      "seed": 20261026,
+      "kind": "original",
+      "mae_rad": {
+        "flat_clock_steady": 0.05379200913012028,
+        "flat_clock_speed_change": 0.06927357614040375,
+        "flat_clock_push": 0.057871051132678986,
+        "flat_learned_steady": 0.049686210229992867,
+        "flat_learned_speed_change": 0.06839179620146751,
+        "flat_learned_push": 0.06703897193074226,
+        "rough_clock_steady": 0.2238878831267357,
+        "rough_clock_speed_change": 0.20986372232437134,
+        "rough_clock_push": 0.17379791289567947,
+        "rough_learned_steady": 0.8865382969379425,
+        "rough_learned_speed_change": 0.8389942944049835,
+        "rough_learned_push": 0.33651088178157806
+      }
+    },
+    {
+      "seed": 20261026,
+      "kind": "plain",
+      "mae_rad": {
+        "flat_clock_steady": 0.06398153491318226,
+        "flat_clock_speed_change": 0.07880502939224243,
+        "flat_clock_push": 0.06628301180899143,
+        "flat_learned_steady": 0.07359153404831886,
+        "flat_learned_speed_change": 0.07221634313464165,
+        "flat_learned_push": 0.08643825352191925,
+        "rough_clock_steady": 0.23118064552545547,
+        "rough_clock_speed_change": 0.204715758562088,
+        "rough_clock_push": 0.17091583460569382,
+        "rough_learned_steady": 0.866505891084671,
+        "rough_learned_speed_change": 0.80199334025383,
+        "rough_learned_push": 0.3460777550935745
+      }
+    },
+    {
+      "seed": 20261026,
+      "kind": "gru",
+      "mae_rad": {
+        "flat_clock_steady": 0.045374030247330666,
+        "flat_clock_speed_change": 0.07768396660685539,
+        "flat_clock_push": 0.050228988751769066,
+        "flat_learned_steady": 0.06033967435359955,
+        "flat_learned_speed_change": 0.08530975878238678,
+        "flat_learned_push": 0.07698950916528702,
+        "rough_clock_steady": 0.2371271848678589,
+        "rough_clock_speed_change": 0.23334643244743347,
+        "rough_clock_push": 0.18814579397439957,
+        "rough_learned_steady": 0.9355988204479218,
+        "rough_learned_speed_change": 0.8650856614112854,
+        "rough_learned_push": 0.3781767189502716
+      }
+    },
+    {
+      "seed": 20261027,
+      "kind": "original",
+      "mae_rad": {
+        "flat_clock_steady": 0.04494115710258484,
+        "flat_clock_speed_change": 0.06391163915395737,
+        "flat_clock_push": 0.049959590658545494,
+        "flat_learned_steady": 0.055316781625151634,
+        "flat_learned_speed_change": 0.08091812953352928,
+        "flat_learned_push": 0.07183545455336571,
+        "rough_clock_steady": 0.2331518530845642,
+        "rough_clock_speed_change": 0.2066333219408989,
+        "rough_clock_push": 0.16691572219133377,
+        "rough_learned_steady": 0.8793174028396606,
+        "rough_learned_speed_change": 0.8869661688804626,
+        "rough_learned_push": 0.36866922676563263
+      }
+    },
+    {
+      "seed": 20261027,
+      "kind": "plain",
+      "mae_rad": {
+        "flat_clock_steady": 0.07080354914069176,
+        "flat_clock_speed_change": 0.07628476619720459,
+        "flat_clock_push": 0.07254280336201191,
+        "flat_learned_steady": 0.07998038455843925,
+        "flat_learned_speed_change": 0.07665398344397545,
+        "flat_learned_push": 0.09166000410914421,
+        "rough_clock_steady": 0.23749912530183792,
+        "rough_clock_speed_change": 0.2094796895980835,
+        "rough_clock_push": 0.18023160845041275,
+        "rough_learned_steady": 0.8861846923828125,
+        "rough_learned_speed_change": 0.8013218194246292,
+        "rough_learned_push": 0.3402726650238037
+      }
+    },
+    {
+      "seed": 20261027,
+      "kind": "gru",
+      "mae_rad": {
+        "flat_clock_steady": 0.04920828901231289,
+        "flat_clock_speed_change": 0.06782187521457672,
+        "flat_clock_push": 0.054215436801314354,
+        "flat_learned_steady": 0.058518532663583755,
+        "flat_learned_speed_change": 0.08168048411607742,
+        "flat_learned_push": 0.08032837510108948,
+        "rough_clock_steady": 0.25368086993694305,
+        "rough_clock_speed_change": 0.21316489577293396,
+        "rough_clock_push": 0.16885409504175186,
+        "rough_learned_steady": 0.8883967995643616,
+        "rough_learned_speed_change": 0.9079089909791946,
+        "rough_learned_push": 0.3895176500082016
+      }
+    }
+  ]
+}
