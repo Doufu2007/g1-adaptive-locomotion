@@ -1,0 +1,645 @@
+{
+  "scope": "C3/C4 exploratory only. Archived learned policies, flat terrain, 249 steps maximum. Delay is in control steps except command. Noise SD 0.01 or 0.05 on angular velocity observation only. Displacement uses pre-step frames. No fixed-clock comparison.",
+  "rows": [
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "0.2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.0747041702270508
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "0.5",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.2465763092041016
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "0.8",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.462423801422119
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "1.0",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 4.323414325714111
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "change",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.305743932723999
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "stop",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.0328865051269531
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "delay1",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4958348274230957
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "delay2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.1123156547546387
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "noise0_01",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.2463886737823486
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311222,
+      "mode": "noise0_05",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.2332568168640137
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "0.2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.080008625984192
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "0.5",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.244565010070801
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "0.8",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.487697124481201
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "1.0",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 4.316202640533447
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "change",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.325648784637451
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "stop",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.004137635231018
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "delay1",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.436858654022217
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "delay2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.998019218444824
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "noise0_01",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.2489442825317383
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311223,
+      "mode": "noise0_05",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.271017551422119
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "0.2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.0842128992080688
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "0.5",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.2438886165618896
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "0.8",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.5004453659057617
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "1.0",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 4.298475742340088
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "change",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.33355975151062
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "stop",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 0.9798462986946106
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "delay1",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4867169857025146
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "delay2",
+      "frames": 246,
+      "fall": true,
+      "dx_m": 2.2454380989074707
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "noise0_01",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.221432685852051
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311224,
+      "mode": "noise0_05",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.23899245262146
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "0.2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.0782411098480225
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "0.5",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.273906707763672
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "0.8",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.465545415878296
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "1.0",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 4.311145782470703
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "change",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.356959342956543
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "stop",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.0093803405761719
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "delay1",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.406601667404175
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "delay2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.055171489715576
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "noise0_01",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.2499759197235107
+    },
+    {
+      "policy": 20271301,
+      "seed": 20311225,
+      "mode": "noise0_05",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.205268144607544
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "0.2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.2632081508636475
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "0.5",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4269542694091797
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "0.8",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.6544342041015625
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "1.0",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 4.3515214920043945
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "change",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4995033740997314
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "stop",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.1598238945007324
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "delay1",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.5777134895324707
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "delay2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.0260987281799316
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "noise0_01",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4205057621002197
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311222,
+      "mode": "noise0_05",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4312937259674072
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "0.2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.261025309562683
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "0.5",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.379866123199463
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "0.8",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.6657590866088867
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "1.0",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 4.2800798416137695
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "change",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4854936599731445
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "stop",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.1737697124481201
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "delay1",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.551093578338623
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "delay2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.6629700660705566
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "noise0_01",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.3993349075317383
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311223,
+      "mode": "noise0_05",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.391730785369873
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "0.2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.262943983078003
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "0.5",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.3890905380249023
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "0.8",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.60781192779541
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "1.0",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 4.37136697769165
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "change",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.5198569297790527
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "stop",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.1678352355957031
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "delay1",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.5071640014648438
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "delay2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.868886709213257
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "noise0_01",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.3949673175811768
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311224,
+      "mode": "noise0_05",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.3902785778045654
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "0.2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.269237756729126
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "0.5",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.435243606567383
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "0.8",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 3.6397266387939453
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "1.0",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 4.347141742706299
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "change",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4749107360839844
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "stop",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 1.1644153594970703
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "delay1",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.517489433288574
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "delay2",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.7879528999328613
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "noise0_01",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4299213886260986
+    },
+    {
+      "policy": 20271302,
+      "seed": 20311225,
+      "mode": "noise0_05",
+      "frames": 249,
+      "fall": false,
+      "dx_m": 2.4303603172302246
+    }
+  ]
+}
