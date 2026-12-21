@@ -1,0 +1,200 @@
+{
+  "scope": "Source simulator preflight only. No independent engine validation.",
+  "mass_kg": 33.341142000000005,
+  "bodies": 30,
+  "physics_dt": 0.005,
+  "policy_dt": 0.02,
+  "collision_shapes": [
+    {
+      "shape": "mjGEOM_SPHERE",
+      "condim": 1,
+      "count": 2
+    },
+    {
+      "shape": "mjGEOM_CAPSULE",
+      "condim": 1,
+      "count": 17
+    },
+    {
+      "shape": "mjGEOM_CAPSULE",
+      "condim": 3,
+      "count": 14
+    }
+  ],
+  "actuators": {
+    "left_shoulder_pitch_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "left_shoulder_roll_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "left_shoulder_yaw_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "left_elbow_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "left_wrist_roll_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "right_shoulder_pitch_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "right_shoulder_roll_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "right_shoulder_yaw_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "right_elbow_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "right_wrist_roll_joint": {
+      "kp": 14.25062309787429,
+      "kd": 0.907222843292423,
+      "torque_limit": 25.0,
+      "armature": 0.003609725
+    },
+    "left_hip_pitch_joint": {
+      "kp": 40.17923863450712,
+      "kd": 2.557889775413375,
+      "torque_limit": 88.0,
+      "armature": 0.01017752004132231
+    },
+    "left_hip_yaw_joint": {
+      "kp": 40.17923863450712,
+      "kd": 2.557889775413375,
+      "torque_limit": 88.0,
+      "armature": 0.01017752004132231
+    },
+    "right_hip_pitch_joint": {
+      "kp": 40.17923863450712,
+      "kd": 2.557889775413375,
+      "torque_limit": 88.0,
+      "armature": 0.01017752004132231
+    },
+    "right_hip_yaw_joint": {
+      "kp": 40.17923863450712,
+      "kd": 2.557889775413375,
+      "torque_limit": 88.0,
+      "armature": 0.01017752004132231
+    },
+    "waist_yaw_joint": {
+      "kp": 40.17923863450712,
+      "kd": 2.557889775413375,
+      "torque_limit": 88.0,
+      "armature": 0.01017752004132231
+    },
+    "left_hip_roll_joint": {
+      "kp": 99.09842777666111,
+      "kd": 6.308801853496639,
+      "torque_limit": 139.0,
+      "armature": 0.025101924999999997
+    },
+    "left_knee_joint": {
+      "kp": 99.09842777666111,
+      "kd": 6.308801853496639,
+      "torque_limit": 139.0,
+      "armature": 0.025101924999999997
+    },
+    "right_hip_roll_joint": {
+      "kp": 99.09842777666111,
+      "kd": 6.308801853496639,
+      "torque_limit": 139.0,
+      "armature": 0.025101924999999997
+    },
+    "right_knee_joint": {
+      "kp": 99.09842777666111,
+      "kd": 6.308801853496639,
+      "torque_limit": 139.0,
+      "armature": 0.025101924999999997
+    },
+    "left_wrist_pitch_joint": {
+      "kp": 16.77832748089279,
+      "kd": 1.06814150219,
+      "torque_limit": 5.0,
+      "armature": 0.00425
+    },
+    "left_wrist_yaw_joint": {
+      "kp": 16.77832748089279,
+      "kd": 1.06814150219,
+      "torque_limit": 5.0,
+      "armature": 0.00425
+    },
+    "right_wrist_pitch_joint": {
+      "kp": 16.77832748089279,
+      "kd": 1.06814150219,
+      "torque_limit": 5.0,
+      "armature": 0.00425
+    },
+    "right_wrist_yaw_joint": {
+      "kp": 16.77832748089279,
+      "kd": 1.06814150219,
+      "torque_limit": 5.0,
+      "armature": 0.00425
+    },
+    "waist_roll_joint": {
+      "kp": 28.50124619574858,
+      "kd": 1.814445686584846,
+      "torque_limit": 50.0,
+      "armature": 0.00721945
+    },
+    "waist_pitch_joint": {
+      "kp": 28.50124619574858,
+      "kd": 1.814445686584846,
+      "torque_limit": 50.0,
+      "armature": 0.00721945
+    },
+    "left_ankle_pitch_joint": {
+      "kp": 28.50124619574858,
+      "kd": 1.814445686584846,
+      "torque_limit": 50.0,
+      "armature": 0.00721945
+    },
+    "left_ankle_roll_joint": {
+      "kp": 28.50124619574858,
+      "kd": 1.814445686584846,
+      "torque_limit": 50.0,
+      "armature": 0.00721945
+    },
+    "right_ankle_pitch_joint": {
+      "kp": 28.50124619574858,
+      "kd": 1.814445686584846,
+      "torque_limit": 50.0,
+      "armature": 0.00721945
+    },
+    "right_ankle_roll_joint": {
+      "kp": 28.50124619574858,
+      "kd": 1.814445686584846,
+      "torque_limit": 50.0,
+      "armature": 0.00721945
+    }
+  }
+}
