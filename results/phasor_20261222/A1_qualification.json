@@ -1,0 +1,1031 @@
+{
+  "scope": "Recovered A1 cohort. Technical interruptions. Gate failed, no replacements, paired adaptation blocked. No inference about PHASOR versus fixed clock.",
+  "passed_sources": 7,
+  "passed_episodes": 62,
+  "rows": [
+    {
+      "source": 1,
+      "seed": 20262721,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.388733744621277,
+      "fixed_horizon_forward_mae_mps": 0.03303243614314124,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 1,
+      "seed": 20262722,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.351548194885254,
+      "fixed_horizon_forward_mae_mps": 0.04543263635970652,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 1,
+      "seed": 20262723,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.984836339950562,
+      "fixed_horizon_forward_mae_mps": 0.0432559233084321,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 1,
+      "seed": 20262724,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.570800602436066,
+      "fixed_horizon_forward_mae_mps": 0.031154153696727006,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 1,
+      "seed": 20262725,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.370329141616821,
+      "fixed_horizon_forward_mae_mps": 0.03365854563331232,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 1,
+      "seed": 20262726,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.351543426513672,
+      "fixed_horizon_forward_mae_mps": 0.045432681719772515,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 1,
+      "seed": 20262727,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.984812617301941,
+      "fixed_horizon_forward_mae_mps": 0.04325669512245804,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 1,
+      "seed": 20262728,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.570814549922943,
+      "fixed_horizon_forward_mae_mps": 0.031154193464899435,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 2,
+      "seed": 20262721,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.242242693901062,
+      "fixed_horizon_forward_mae_mps": 0.05691564882011153,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 2,
+      "seed": 20262722,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.459807395935059,
+      "fixed_horizon_forward_mae_mps": 0.06840112463198603,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 2,
+      "seed": 20262723,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.944541692733765,
+      "fixed_horizon_forward_mae_mps": 0.05247025080188177,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 2,
+      "seed": 20262724,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.977003872394562,
+      "fixed_horizon_forward_mae_mps": 0.042637011727318166,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 2,
+      "seed": 20262725,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.228403329849243,
+      "fixed_horizon_forward_mae_mps": 0.059353114428464325,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 2,
+      "seed": 20262726,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.459809303283691,
+      "fixed_horizon_forward_mae_mps": 0.06840127122215926,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 2,
+      "seed": 20262727,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.944545149803162,
+      "fixed_horizon_forward_mae_mps": 0.0524703235484194,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 2,
+      "seed": 20262728,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.977007329463959,
+      "fixed_horizon_forward_mae_mps": 0.042636676609981806,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 3,
+      "seed": 20262721,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.171307444572449,
+      "fixed_horizon_forward_mae_mps": 0.0352778845326975,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 3,
+      "seed": 20262722,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.981012344360352,
+      "fixed_horizon_forward_mae_mps": 0.05083509695436805,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 3,
+      "seed": 20262723,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.465400457382202,
+      "fixed_horizon_forward_mae_mps": 0.03305323848174885,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 3,
+      "seed": 20262724,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.830618679523468,
+      "fixed_horizon_forward_mae_mps": 0.02810774720367044,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 3,
+      "seed": 20262725,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.179509401321411,
+      "fixed_horizon_forward_mae_mps": 0.03509791992441751,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 3,
+      "seed": 20262726,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.981221199035645,
+      "fixed_horizon_forward_mae_mps": 0.050837698413059115,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 3,
+      "seed": 20262727,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.465262770652771,
+      "fixed_horizon_forward_mae_mps": 0.03305344837252051,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 3,
+      "seed": 20262728,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.830624997615814,
+      "fixed_horizon_forward_mae_mps": 0.028107737203128636,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 4,
+      "seed": 20262721,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.691478610038757,
+      "fixed_horizon_forward_mae_mps": 0.05840270111337304,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 4,
+      "seed": 20262722,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.365766525268555,
+      "fixed_horizon_forward_mae_mps": 0.10120891230832785,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 4,
+      "seed": 20262723,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.617865324020386,
+      "fixed_horizon_forward_mae_mps": 0.06393356810882687,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 4,
+      "seed": 20262724,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.79466325044632,
+      "fixed_horizon_forward_mae_mps": 0.0580761156193912,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 4,
+      "seed": 20262725,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.67422890663147,
+      "fixed_horizon_forward_mae_mps": 0.05959213501214981,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 4,
+      "seed": 20262726,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.365833282470703,
+      "fixed_horizon_forward_mae_mps": 0.1012077305028215,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 4,
+      "seed": 20262727,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.61787497997284,
+      "fixed_horizon_forward_mae_mps": 0.06393358993902802,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 4,
+      "seed": 20262728,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.794651448726654,
+      "fixed_horizon_forward_mae_mps": 0.0580758023057133,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 5,
+      "seed": 20262721,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.527914881706238,
+      "fixed_horizon_forward_mae_mps": 0.05103980521392077,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 5,
+      "seed": 20262722,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.67847728729248,
+      "fixed_horizon_forward_mae_mps": 0.06707385183405132,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 5,
+      "seed": 20262723,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.524389505386353,
+      "fixed_horizon_forward_mae_mps": 0.054001646996475756,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 5,
+      "seed": 20262724,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.691930115222931,
+      "fixed_horizon_forward_mae_mps": 0.047530850066803396,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 5,
+      "seed": 20262725,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.52615761756897,
+      "fixed_horizon_forward_mae_mps": 0.051013870476512235,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 5,
+      "seed": 20262726,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.678466796875,
+      "fixed_horizon_forward_mae_mps": 0.06707539766468108,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 5,
+      "seed": 20262727,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.524397730827332,
+      "fixed_horizon_forward_mae_mps": 0.05400203495100141,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 5,
+      "seed": 20262728,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.691852509975433,
+      "fixed_horizon_forward_mae_mps": 0.047531374654732644,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 6,
+      "seed": 20262721,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.466353297233582,
+      "fixed_horizon_forward_mae_mps": 0.04512624226231128,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 6,
+      "seed": 20262722,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.105731010437012,
+      "fixed_horizon_forward_mae_mps": 0.050794716371223333,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 6,
+      "seed": 20262723,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.832903623580933,
+      "fixed_horizon_forward_mae_mps": 0.044840380272828044,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 6,
+      "seed": 20262724,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.444786846637726,
+      "fixed_horizon_forward_mae_mps": 0.04238012526743114,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 6,
+      "seed": 20262725,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.466731309890747,
+      "fixed_horizon_forward_mae_mps": 0.045116422597318885,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 6,
+      "seed": 20262726,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.105738639831543,
+      "fixed_horizon_forward_mae_mps": 0.05079521410726011,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 6,
+      "seed": 20262727,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 8.83262288570404,
+      "fixed_horizon_forward_mae_mps": 0.044840251144953075,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 6,
+      "seed": 20262728,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.4449233412742615,
+      "fixed_horizon_forward_mae_mps": 0.0423797969231382,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 7,
+      "seed": 20262721,
+      "status": "FAIL",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 5.5961984395980835,
+      "fixed_horizon_forward_mae_mps": 0.036610427058301864,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": false,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 7,
+      "seed": 20262722,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.956661224365234,
+      "fixed_horizon_forward_mae_mps": 0.052253089322126474,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 7,
+      "seed": 20262723,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.929686784744263,
+      "fixed_horizon_forward_mae_mps": 0.0458973747799173,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 7,
+      "seed": 20262724,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.095984280109406,
+      "fixed_horizon_forward_mae_mps": 0.050794560986571015,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 7,
+      "seed": 20262725,
+      "status": "FAIL",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 5.58630633354187,
+      "fixed_horizon_forward_mae_mps": 0.03674023840297014,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": false,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 7,
+      "seed": 20262726,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.956857681274414,
+      "fixed_horizon_forward_mae_mps": 0.052254616279969926,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 7,
+      "seed": 20262727,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.929694056510925,
+      "fixed_horizon_forward_mae_mps": 0.04589784332178533,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 7,
+      "seed": 20262728,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.095953404903412,
+      "fixed_horizon_forward_mae_mps": 0.050795061013661325,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 8,
+      "seed": 20262721,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.541398882865906,
+      "fixed_horizon_forward_mae_mps": 0.031748001804109666,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 8,
+      "seed": 20262722,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.595549583435059,
+      "fixed_horizon_forward_mae_mps": 0.03960465436521918,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 8,
+      "seed": 20262723,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.923328161239624,
+      "fixed_horizon_forward_mae_mps": 0.03228080329298973,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 8,
+      "seed": 20262724,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.939783871173859,
+      "fixed_horizon_forward_mae_mps": 0.030727273364551364,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 8,
+      "seed": 20262725,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 7.541457414627075,
+      "fixed_horizon_forward_mae_mps": 0.031747515429742634,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 8,
+      "seed": 20262726,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.595545768737793,
+      "fixed_horizon_forward_mae_mps": 0.03960451538488269,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 8,
+      "seed": 20262727,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.923304915428162,
+      "fixed_horizon_forward_mae_mps": 0.03228060371056199,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    },
+    {
+      "source": 8,
+      "seed": 20262728,
+      "status": "PASS",
+      "survival_seconds": 20.0,
+      "fell": false,
+      "forward_displacement_m": 9.93978351354599,
+      "fixed_horizon_forward_mae_mps": 0.030727492234669626,
+      "criteria": {
+        "finite": true,
+        "no_fall": true,
+        "survival_at_least_19_98s": true,
+        "displacement_at_least_6m": true,
+        "fixed_horizon_mae_at_most_0_25": true
+      }
+    }
+  ]
+}
