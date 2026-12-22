@@ -1,0 +1,63 @@
+{
+  "scope": "D5 engineering only. One historical source, two updates per arm. No formal inference. Strong push metrics conditional on actual exposure.",
+  "selected_clock": {
+    "n": 40,
+    "completed": 5,
+    "fell": 27,
+    "positive": {
+      "exposed": 7,
+      "falls_2s": 0,
+      "recovered_2s": 0
+    },
+    "negative": {
+      "exposed": 7,
+      "falls_2s": 0,
+      "recovered_2s": 0
+    }
+  },
+  "phasor_live": {
+    "n": 40,
+    "completed": 8,
+    "fell": 28,
+    "positive": {
+      "exposed": 7,
+      "falls_2s": 2,
+      "recovered_2s": 0
+    },
+    "negative": {
+      "exposed": 7,
+      "falls_2s": 1,
+      "recovered_2s": 0
+    }
+  },
+  "phasor_constant": {
+    "n": 40,
+    "completed": 6,
+    "fell": 30,
+    "positive": {
+      "exposed": 7,
+      "falls_2s": 2,
+      "recovered_2s": 0
+    },
+    "negative": {
+      "exposed": 7,
+      "falls_2s": 0,
+      "recovered_2s": 0
+    }
+  },
+  "phasor_replay": {
+    "n": 40,
+    "completed": 10,
+    "fell": 28,
+    "positive": {
+      "exposed": 7,
+      "falls_2s": 2,
+      "recovered_2s": 0
+    },
+    "negative": {
+      "exposed": 7,
+      "falls_2s": 0,
+      "recovered_2s": 0
+    }
+  }
+}
