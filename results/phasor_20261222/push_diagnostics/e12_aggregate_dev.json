@@ -1,0 +1,91 @@
+{
+  "scope": "Development only. 384 unique training trajectories; shared within pairs. Shard 1 includes 128 additional trajectories and no training due to no eligible cycles. Oversampling factor 4.",
+  "rows": [
+    {
+      "shard": 1,
+      "trajectories": 192,
+      "reached": 126,
+      "stable_at_2s": 0,
+      "eligible": 0,
+      "updates": 0
+    },
+    {
+      "arm": "uniform",
+      "trajectories": 64,
+      "shard": 2,
+      "sampled": 1024,
+      "recovery_samples": 1,
+      "updates": 128,
+      "reached": 46,
+      "stable_at_2s": 1,
+      "pool": 742,
+      "eligible": 2,
+      "frames": 31655
+    },
+    {
+      "arm": "weighted",
+      "trajectories": 64,
+      "shard": 2,
+      "sampled": 1024,
+      "recovery_samples": 5,
+      "updates": 128,
+      "reached": 46,
+      "stable_at_2s": 1,
+      "pool": 742,
+      "eligible": 2,
+      "frames": 31454
+    },
+    {
+      "arm": "uniform",
+      "trajectories": 64,
+      "shard": 3,
+      "sampled": 1024,
+      "recovery_samples": 2,
+      "updates": 128,
+      "reached": 41,
+      "stable_at_2s": 2,
+      "pool": 713,
+      "eligible": 3,
+      "frames": 31379
+    },
+    {
+      "arm": "weighted",
+      "trajectories": 64,
+      "shard": 3,
+      "sampled": 1024,
+      "recovery_samples": 13,
+      "updates": 128,
+      "reached": 41,
+      "stable_at_2s": 2,
+      "pool": 713,
+      "eligible": 3,
+      "frames": 31440
+    },
+    {
+      "arm": "uniform",
+      "trajectories": 64,
+      "shard": 4,
+      "sampled": 1024,
+      "recovery_samples": 5,
+      "updates": 128,
+      "reached": 44,
+      "stable_at_2s": 1,
+      "pool": 726,
+      "eligible": 3,
+      "frames": 31424
+    },
+    {
+      "arm": "weighted",
+      "trajectories": 64,
+      "shard": 4,
+      "sampled": 1024,
+      "recovery_samples": 17,
+      "updates": 128,
+      "reached": 44,
+      "stable_at_2s": 1,
+      "pool": 726,
+      "eligible": 3,
+      "frames": 31769
+    }
+  ]
+}
