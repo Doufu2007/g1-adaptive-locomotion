@@ -1,0 +1,21 @@
+{
+  "scope": "Candidate physical rough map screening only. Not a training authorization or outcome.",
+  "training": {
+    "packs": 1,
+    "distinct_tiles": 8
+  },
+  "calibration": {
+    "packs": 3,
+    "distinct_tiles": 24
+  },
+  "validation": {
+    "packs": 3,
+    "distinct_tiles": 24
+  },
+  "test": {
+    "packs": 8,
+    "distinct_tiles": 64
+  },
+  "screened_prior_distinct_tiles": 192,
+  "overlap": 0
+}
