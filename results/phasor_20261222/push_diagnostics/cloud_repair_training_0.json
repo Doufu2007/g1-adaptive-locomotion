@@ -1,0 +1,7 @@
+{
+  "scope": "Development training exposure counts only, not efficacy",
+  "preflight_arms": 8,
+  "distinct_raw_inputs": 8,
+  "distinct_paired_inputs": 1,
+  "rows": []
+}
