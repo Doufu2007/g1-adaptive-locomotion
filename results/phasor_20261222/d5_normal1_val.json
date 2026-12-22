@@ -1,0 +1,21 @@
+{
+  "scope": "Engineering validation only. Isolated heightfield normal recovery, identical historical training source. No test results or efficacy claims.",
+  "clock_055": {
+    "n": 40,
+    "selected": true,
+    "completed": 5,
+    "fell": 26
+  },
+  "clock_060": {
+    "n": 40,
+    "selected": false,
+    "completed": 5,
+    "fell": 29
+  },
+  "clock_070": {
+    "n": 40,
+    "selected": false,
+    "completed": 3,
+    "fell": 33
+  }
+}
