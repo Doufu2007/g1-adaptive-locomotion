@@ -1,0 +1,669 @@
+{
+  "scope": "Single source exploratory only. Each condition 16 planned. Post-push outcomes conditional on reaching push. Pairs are n and median. Absolute phase deviations from same-mode no push at 100,300,500 ms. First two confirmed contacts, uncensored support.",
+  "results": {
+    "live": [
+      {
+        "setting": "original",
+        "strong": true,
+        "reached": 16,
+        "fall_post": 4,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0374
+          ],
+          [
+            16,
+            0.2177
+          ],
+          [
+            16,
+            0.3562
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            180.0
+          ],
+          [
+            16,
+            480.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            280.0
+          ],
+          [
+            16,
+            350.0
+          ]
+        ]
+      },
+      {
+        "setting": "original",
+        "strong": false,
+        "reached": 16,
+        "fall_post": 5,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0214
+          ],
+          [
+            16,
+            0.1023
+          ],
+          [
+            16,
+            0.1558
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            170.0
+          ],
+          [
+            16,
+            510.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            370.0
+          ],
+          [
+            16,
+            390.0
+          ]
+        ]
+      },
+      {
+        "setting": "wide",
+        "strong": true,
+        "reached": 14,
+        "fall_post": 5,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            14,
+            0.0287
+          ],
+          [
+            14,
+            0.2058
+          ],
+          [
+            13,
+            0.4062
+          ]
+        ],
+        "strike_ms": [
+          [
+            13,
+            160
+          ],
+          [
+            13,
+            380
+          ]
+        ],
+        "support_ms": [
+          [
+            13,
+            320
+          ],
+          [
+            13,
+            220
+          ]
+        ]
+      },
+      {
+        "setting": "wide",
+        "strong": false,
+        "reached": 14,
+        "fall_post": 3,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            14,
+            0.0257
+          ],
+          [
+            14,
+            0.0837
+          ],
+          [
+            13,
+            0.2314
+          ]
+        ],
+        "strike_ms": [
+          [
+            13,
+            140
+          ],
+          [
+            13,
+            440
+          ]
+        ],
+        "support_ms": [
+          [
+            13,
+            380
+          ],
+          [
+            12,
+            370.0
+          ]
+        ]
+      }
+    ],
+    "clock": [
+      {
+        "setting": "original",
+        "strong": true,
+        "reached": 16,
+        "fall_post": 4,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            80.0
+          ],
+          [
+            16,
+            360.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            330.0
+          ],
+          [
+            16,
+            220.0
+          ]
+        ]
+      },
+      {
+        "setting": "original",
+        "strong": false,
+        "reached": 16,
+        "fall_post": 4,
+        "stable": 1,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            90.0
+          ],
+          [
+            16,
+            400.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            320.0
+          ],
+          [
+            16,
+            320.0
+          ]
+        ]
+      },
+      {
+        "setting": "wide",
+        "strong": true,
+        "reached": 16,
+        "fall_post": 5,
+        "stable": 1,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            60.0
+          ],
+          [
+            16,
+            340.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            300.0
+          ],
+          [
+            16,
+            260.0
+          ]
+        ]
+      },
+      {
+        "setting": "wide",
+        "strong": false,
+        "reached": 16,
+        "fall_post": 3,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            60.0
+          ],
+          [
+            16,
+            370.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            340.0
+          ],
+          [
+            16,
+            370.0
+          ]
+        ]
+      }
+    ],
+    "constant": [
+      {
+        "setting": "original",
+        "strong": true,
+        "reached": 16,
+        "fall_post": 4,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            180.0
+          ],
+          [
+            16,
+            440.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            280.0
+          ],
+          [
+            16,
+            350.0
+          ]
+        ]
+      },
+      {
+        "setting": "original",
+        "strong": false,
+        "reached": 16,
+        "fall_post": 6,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            180.0
+          ],
+          [
+            16,
+            480.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            380.0
+          ],
+          [
+            16,
+            360.0
+          ]
+        ]
+      },
+      {
+        "setting": "wide",
+        "strong": true,
+        "reached": 14,
+        "fall_post": 5,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            14,
+            0.0
+          ],
+          [
+            14,
+            0.0
+          ],
+          [
+            13,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            13,
+            160
+          ],
+          [
+            13,
+            420
+          ]
+        ],
+        "support_ms": [
+          [
+            12,
+            360.0
+          ],
+          [
+            13,
+            280
+          ]
+        ]
+      },
+      {
+        "setting": "wide",
+        "strong": false,
+        "reached": 14,
+        "fall_post": 7,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            14,
+            0.0
+          ],
+          [
+            14,
+            0.0
+          ],
+          [
+            14,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            13,
+            160
+          ],
+          [
+            12,
+            460.0
+          ]
+        ],
+        "support_ms": [
+          [
+            12,
+            380.0
+          ],
+          [
+            12,
+            360.0
+          ]
+        ]
+      }
+    ],
+    "replay": [
+      {
+        "setting": "original",
+        "strong": true,
+        "reached": 16,
+        "fall_post": 8,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            190.0
+          ],
+          [
+            16,
+            530.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            360.0
+          ],
+          [
+            16,
+            290.0
+          ]
+        ]
+      },
+      {
+        "setting": "original",
+        "strong": false,
+        "reached": 16,
+        "fall_post": 5,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            16,
+            200.0
+          ],
+          [
+            16,
+            540.0
+          ]
+        ],
+        "support_ms": [
+          [
+            16,
+            380.0
+          ],
+          [
+            16,
+            360.0
+          ]
+        ]
+      },
+      {
+        "setting": "wide",
+        "strong": true,
+        "reached": 14,
+        "fall_post": 5,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            14,
+            0.0
+          ],
+          [
+            14,
+            0.0
+          ],
+          [
+            13,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            13,
+            140
+          ],
+          [
+            13,
+            460
+          ]
+        ],
+        "support_ms": [
+          [
+            13,
+            360
+          ],
+          [
+            13,
+            80
+          ]
+        ]
+      },
+      {
+        "setting": "wide",
+        "strong": false,
+        "reached": 14,
+        "fall_post": 5,
+        "stable": 0,
+        "delta_abs_rad": [
+          [
+            14,
+            0.0
+          ],
+          [
+            14,
+            0.0
+          ],
+          [
+            13,
+            0.0
+          ]
+        ],
+        "strike_ms": [
+          [
+            14,
+            210.0
+          ],
+          [
+            13,
+            500
+          ]
+        ],
+        "support_ms": [
+          [
+            13,
+            360
+          ],
+          [
+            13,
+            340
+          ]
+        ]
+      }
+    ]
+  }
+}
