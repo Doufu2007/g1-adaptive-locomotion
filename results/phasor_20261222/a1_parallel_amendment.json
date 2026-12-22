@@ -1,0 +1,11 @@
+{
+  "scope": "A1 parallel execution amendment. Original serial plan retained. No qualification or efficacy results.",
+  "local_sources": 1,
+  "remote_sources": 7,
+  "distinct_initial_actor_hashes": 8,
+  "updates_per_source": 9901,
+  "gate_cases_per_source": 8,
+  "common_local_gate": true,
+  "platform_difference": "Windows and Linux, different torch and numpy versions",
+  "downstream_locked": true
+}
