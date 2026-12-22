@@ -1,0 +1,351 @@
+{
+  "scope": "Single source development only",
+  "results": {
+    "wide": {
+      "selected": "clock_060",
+      "metrics": [
+        {
+          "mode": "selected_clock",
+          "level": 0,
+          "n": 8,
+          "completed": 3,
+          "fell": 3,
+          "pushed": 0,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "selected_clock",
+          "level": 0.3,
+          "n": 16,
+          "completed": 5,
+          "fell": 3,
+          "pushed": 16,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "selected_clock",
+          "level": 0.6,
+          "n": 16,
+          "completed": 8,
+          "fell": 5,
+          "pushed": 16,
+          "early": 0,
+          "within4": 1
+        },
+        {
+          "mode": "selected_clock",
+          "level": "all",
+          "n": 40,
+          "completed": 16,
+          "fell": 11,
+          "pushed": 32,
+          "early": 0,
+          "within4": 1
+        },
+        {
+          "mode": "phasor_live",
+          "level": 0,
+          "n": 8,
+          "completed": 4,
+          "fell": 2,
+          "pushed": 0,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "phasor_live",
+          "level": 0.3,
+          "n": 16,
+          "completed": 9,
+          "fell": 5,
+          "pushed": 14,
+          "early": 2,
+          "within4": 2
+        },
+        {
+          "mode": "phasor_live",
+          "level": 0.6,
+          "n": 16,
+          "completed": 5,
+          "fell": 7,
+          "pushed": 14,
+          "early": 2,
+          "within4": 2
+        },
+        {
+          "mode": "phasor_live",
+          "level": "all",
+          "n": 40,
+          "completed": 18,
+          "fell": 14,
+          "pushed": 28,
+          "early": 4,
+          "within4": 4
+        },
+        {
+          "mode": "phasor_constant",
+          "level": 0,
+          "n": 8,
+          "completed": 2,
+          "fell": 3,
+          "pushed": 0,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "phasor_constant",
+          "level": 0.3,
+          "n": 16,
+          "completed": 4,
+          "fell": 9,
+          "pushed": 14,
+          "early": 2,
+          "within4": 2
+        },
+        {
+          "mode": "phasor_constant",
+          "level": 0.6,
+          "n": 16,
+          "completed": 8,
+          "fell": 7,
+          "pushed": 14,
+          "early": 2,
+          "within4": 3
+        },
+        {
+          "mode": "phasor_constant",
+          "level": "all",
+          "n": 40,
+          "completed": 14,
+          "fell": 19,
+          "pushed": 28,
+          "early": 4,
+          "within4": 5
+        },
+        {
+          "mode": "phasor_replay",
+          "level": 0,
+          "n": 8,
+          "completed": 4,
+          "fell": 3,
+          "pushed": 0,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "phasor_replay",
+          "level": 0.3,
+          "n": 16,
+          "completed": 9,
+          "fell": 7,
+          "pushed": 14,
+          "early": 2,
+          "within4": 2
+        },
+        {
+          "mode": "phasor_replay",
+          "level": 0.6,
+          "n": 16,
+          "completed": 6,
+          "fell": 7,
+          "pushed": 14,
+          "early": 2,
+          "within4": 3
+        },
+        {
+          "mode": "phasor_replay",
+          "level": "all",
+          "n": 40,
+          "completed": 19,
+          "fell": 17,
+          "pushed": 28,
+          "early": 4,
+          "within4": 5
+        }
+      ],
+      "delta_0.6": {
+        "completed": -3,
+        "fell": 2
+      },
+      "delta_all": {
+        "completed": 2,
+        "fell": 3
+      }
+    },
+    "original": {
+      "selected": "clock_060",
+      "metrics": [
+        {
+          "mode": "selected_clock",
+          "level": 0,
+          "n": 8,
+          "completed": 1,
+          "fell": 0,
+          "pushed": 0,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "selected_clock",
+          "level": 0.3,
+          "n": 16,
+          "completed": 7,
+          "fell": 4,
+          "pushed": 16,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "selected_clock",
+          "level": 0.6,
+          "n": 16,
+          "completed": 6,
+          "fell": 4,
+          "pushed": 16,
+          "early": 1,
+          "within4": 2
+        },
+        {
+          "mode": "selected_clock",
+          "level": "all",
+          "n": 40,
+          "completed": 14,
+          "fell": 8,
+          "pushed": 32,
+          "early": 1,
+          "within4": 2
+        },
+        {
+          "mode": "phasor_live",
+          "level": 0,
+          "n": 8,
+          "completed": 4,
+          "fell": 2,
+          "pushed": 0,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "phasor_live",
+          "level": 0.3,
+          "n": 16,
+          "completed": 7,
+          "fell": 5,
+          "pushed": 16,
+          "early": 2,
+          "within4": 3
+        },
+        {
+          "mode": "phasor_live",
+          "level": 0.6,
+          "n": 16,
+          "completed": 6,
+          "fell": 4,
+          "pushed": 16,
+          "early": 0,
+          "within4": 3
+        },
+        {
+          "mode": "phasor_live",
+          "level": "all",
+          "n": 40,
+          "completed": 17,
+          "fell": 11,
+          "pushed": 32,
+          "early": 2,
+          "within4": 6
+        },
+        {
+          "mode": "phasor_constant",
+          "level": 0,
+          "n": 8,
+          "completed": 2,
+          "fell": 3,
+          "pushed": 0,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "phasor_constant",
+          "level": 0.3,
+          "n": 16,
+          "completed": 9,
+          "fell": 6,
+          "pushed": 16,
+          "early": 1,
+          "within4": 1
+        },
+        {
+          "mode": "phasor_constant",
+          "level": 0.6,
+          "n": 16,
+          "completed": 9,
+          "fell": 4,
+          "pushed": 16,
+          "early": 0,
+          "within4": 1
+        },
+        {
+          "mode": "phasor_constant",
+          "level": "all",
+          "n": 40,
+          "completed": 20,
+          "fell": 13,
+          "pushed": 32,
+          "early": 1,
+          "within4": 2
+        },
+        {
+          "mode": "phasor_replay",
+          "level": 0,
+          "n": 8,
+          "completed": 3,
+          "fell": 3,
+          "pushed": 0,
+          "early": 0,
+          "within4": 0
+        },
+        {
+          "mode": "phasor_replay",
+          "level": 0.3,
+          "n": 16,
+          "completed": 9,
+          "fell": 5,
+          "pushed": 16,
+          "early": 1,
+          "within4": 2
+        },
+        {
+          "mode": "phasor_replay",
+          "level": 0.6,
+          "n": 16,
+          "completed": 7,
+          "fell": 8,
+          "pushed": 16,
+          "early": 1,
+          "within4": 1
+        },
+        {
+          "mode": "phasor_replay",
+          "level": "all",
+          "n": 40,
+          "completed": 19,
+          "fell": 16,
+          "pushed": 32,
+          "early": 2,
+          "within4": 3
+        }
+      ],
+      "delta_0.6": {
+        "completed": 0,
+        "fell": 0
+      },
+      "delta_all": {
+        "completed": 3,
+        "fell": 3
+      }
+    }
+  }
+}
