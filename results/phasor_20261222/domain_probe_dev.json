@@ -1,0 +1,899 @@
+{
+  "rows": [
+    {
+      "pack": 20420002,
+      "policy": 0,
+      "slot": 0,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 0,
+      "slot": 1,
+      "frames": 266,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 0,
+      "slot": 2,
+      "frames": 136,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 0,
+      "slot": 3,
+      "frames": 369,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 0,
+      "slot": 4,
+      "frames": 148,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 0,
+      "slot": 5,
+      "frames": 109,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 0,
+      "slot": 6,
+      "frames": 212,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 0,
+      "slot": 7,
+      "frames": 121,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 1,
+      "slot": 0,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420002,
+      "policy": 1,
+      "slot": 1,
+      "frames": 191,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 1,
+      "slot": 2,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 1,
+      "slot": 3,
+      "frames": 723,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 1,
+      "slot": 4,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 1,
+      "slot": 5,
+      "frames": 477,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 1,
+      "slot": 6,
+      "frames": 202,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 1,
+      "slot": 7,
+      "frames": 152,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 2,
+      "slot": 0,
+      "frames": 717,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 2,
+      "slot": 1,
+      "frames": 228,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 2,
+      "slot": 2,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420002,
+      "policy": 2,
+      "slot": 3,
+      "frames": 492,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 2,
+      "slot": 4,
+      "frames": 234,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 2,
+      "slot": 5,
+      "frames": 184,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 2,
+      "slot": 6,
+      "frames": 680,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 2,
+      "slot": 7,
+      "frames": 89,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 3,
+      "slot": 0,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 3,
+      "slot": 1,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420002,
+      "policy": 3,
+      "slot": 2,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 3,
+      "slot": 3,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 3,
+      "slot": 4,
+      "frames": 845,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 3,
+      "slot": 5,
+      "frames": 210,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 3,
+      "slot": 6,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 3,
+      "slot": 7,
+      "frames": 963,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 4,
+      "slot": 0,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 4,
+      "slot": 1,
+      "frames": 480,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 4,
+      "slot": 2,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 4,
+      "slot": 3,
+      "frames": 401,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 4,
+      "slot": 4,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 4,
+      "slot": 5,
+      "frames": 552,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 4,
+      "slot": 6,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 4,
+      "slot": 7,
+      "frames": 91,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 5,
+      "slot": 0,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 5,
+      "slot": 1,
+      "frames": 675,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 5,
+      "slot": 2,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 5,
+      "slot": 3,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420002,
+      "policy": 5,
+      "slot": 4,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 5,
+      "slot": 5,
+      "frames": 503,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 5,
+      "slot": 6,
+      "frames": 924,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420002,
+      "policy": 5,
+      "slot": 7,
+      "frames": 179,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 0,
+      "slot": 0,
+      "frames": 358,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 0,
+      "slot": 1,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 0,
+      "slot": 2,
+      "frames": 61,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 0,
+      "slot": 3,
+      "frames": 126,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 0,
+      "slot": 4,
+      "frames": 196,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 0,
+      "slot": 5,
+      "frames": 422,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 0,
+      "slot": 6,
+      "frames": 495,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 0,
+      "slot": 7,
+      "frames": 123,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 1,
+      "slot": 0,
+      "frames": 128,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 1,
+      "slot": 1,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 1,
+      "slot": 2,
+      "frames": 259,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 1,
+      "slot": 3,
+      "frames": 353,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 1,
+      "slot": 4,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 1,
+      "slot": 5,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 1,
+      "slot": 6,
+      "frames": 152,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 1,
+      "slot": 7,
+      "frames": 547,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 2,
+      "slot": 0,
+      "frames": 93,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 2,
+      "slot": 1,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 2,
+      "slot": 2,
+      "frames": 71,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 2,
+      "slot": 3,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 2,
+      "slot": 4,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 2,
+      "slot": 5,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 2,
+      "slot": 6,
+      "frames": 371,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 2,
+      "slot": 7,
+      "frames": 384,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 3,
+      "slot": 0,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 3,
+      "slot": 1,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 3,
+      "slot": 2,
+      "frames": 128,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 3,
+      "slot": 3,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 3,
+      "slot": 4,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 3,
+      "slot": 5,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 3,
+      "slot": 6,
+      "frames": 519,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 3,
+      "slot": 7,
+      "frames": 790,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 4,
+      "slot": 0,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 4,
+      "slot": 1,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 4,
+      "slot": 2,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 4,
+      "slot": 3,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 4,
+      "slot": 4,
+      "frames": 932,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 4,
+      "slot": 5,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 4,
+      "slot": 6,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 4,
+      "slot": 7,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 5,
+      "slot": 0,
+      "frames": 118,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 5,
+      "slot": 1,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 5,
+      "slot": 2,
+      "frames": 68,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 5,
+      "slot": 3,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 5,
+      "slot": 4,
+      "frames": 820,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 5,
+      "slot": 5,
+      "frames": 640,
+      "fell": true,
+      "survived": false,
+      "completed": false
+    },
+    {
+      "pack": 20420003,
+      "policy": 5,
+      "slot": 6,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": true
+    },
+    {
+      "pack": 20420003,
+      "policy": 5,
+      "slot": 7,
+      "frames": 1000,
+      "fell": false,
+      "survived": true,
+      "completed": false
+    }
+  ],
+  "historical_separate": [
+    {
+      "rough": 0,
+      "push": 0,
+      "n": 45,
+      "falls": 32,
+      "completed": 5
+    },
+    {
+      "rough": 1,
+      "push": 0,
+      "n": 45,
+      "falls": 18,
+      "completed": 16
+    },
+    {
+      "rough": 0,
+      "push": 1,
+      "n": 45,
+      "falls": 31,
+      "completed": 5
+    },
+    {
+      "rough": 1,
+      "push": 1,
+      "n": 45,
+      "falls": 18,
+      "completed": 12
+    }
+  ],
+  "scope": "Development only. Policies 0-2 FC flat and 3-5 RC rough, ordered by train seed 20261901 to 20261903. Fixed clocks only. No push, heading feedback off. Historical episodes are separate. No causal or qualification claim."
+}
