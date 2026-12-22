@@ -1,0 +1,9 @@
+scope,arm,setting,y_min,y_max,min_interval_s,max_interval_s,step_s,steps_per_update,updates
+configuration_only,phasor,original,-0.5,0.5,5.0,6.0,0.02,24,752
+configuration_only,phasor,dev_wider_y,-0.7,0.7,5.0,6.0,0.02,24,752
+configuration_only,clock_055,original,-0.5,0.5,5.0,6.0,0.02,24,752
+configuration_only,clock_055,dev_wider_y,-0.7,0.7,5.0,6.0,0.02,24,752
+configuration_only,clock_060,original,-0.5,0.5,5.0,6.0,0.02,24,752
+configuration_only,clock_060,dev_wider_y,-0.7,0.7,5.0,6.0,0.02,24,752
+configuration_only,clock_070,original,-0.5,0.5,5.0,6.0,0.02,24,752
+configuration_only,clock_070,dev_wider_y,-0.7,0.7,5.0,6.0,0.02,24,752

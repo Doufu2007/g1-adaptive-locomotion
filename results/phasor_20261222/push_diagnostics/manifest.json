@@ -1,0 +1,23 @@
+{
+  "results/phasor_20261222/push_diagnostics/README.md": "fad80c50c039916810eaf3e6c84e0c80b1c248336a0d3d8193362b85f31b8ba3",
+  "results/phasor_20261222/push_diagnostics/code/four_eval_helpers.py": "2c3628b2ea858fb669db2578ef82973230636e80d4341da60830c8dae3ffacd0",
+  "results/phasor_20261222/push_diagnostics/code/four_off_config.py": "33f5fbc706d62242e6bb0feac976095787f8ac8596161edeb865352f6acb8fc2",
+  "results/phasor_20261222/push_diagnostics/code/push_coverage.py": "1139651dc80b76d02946c755c7bc0a7e65a99b7e9da90b10d0d29b3d7f84a87b",
+  "results/phasor_20261222/push_diagnostics/code/push_event_audit.py": "e457cab0955734ec910d4c7376d1a2cf2f1316a8e1697cc17f32b84403007ba8",
+  "results/phasor_20261222/push_diagnostics/code/push_history_audit.py": "4300b3df6151fb737f941c18920254c6527c99399bb67b480a5ec92cc28f57f3",
+  "results/phasor_20261222/push_diagnostics/code/push_history_pairs.py": "716036895eaa8445dbe732ff0eb6f46203b5faea8d864530f4bec7c0d5aca3e1",
+  "results/phasor_20261222/push_diagnostics/code/push_preflight.py": "75854ac6d64d61471036160b918bbbae47dcdae84202fdbac2b7217a13903a2a",
+  "results/phasor_20261222/push_diagnostics/code/push_pulse_audit.py": "ab32db805a09cceffa602bc0ed6d08522a2bd471dc0443e412ea9b21191a1fc5",
+  "results/phasor_20261222/push_diagnostics/code/push_timing_cpu.py": "ab320c9f0a5be76b85a4866abbafa93b4c1ba262cc127f3859a4b9c82e1789c3",
+  "results/phasor_20261222/push_diagnostics/code/push_timing_dev.py": "eac2295f68f9dbfd1e0d3a6fdb5f02ff720a33b7616cf8266928f90cc3a9d0a2",
+  "results/phasor_20261222/push_diagnostics/dev_events.csv": "44124387f04b6151ed75615cd327283526a52f8015d7d24a9e61d6d6736abc7c",
+  "results/phasor_20261222/push_diagnostics/encoder_coverage.csv": "71cf791e62cced07c3477ec32668f542da74cba65d60f9ad47d2ee76b251f460",
+  "results/phasor_20261222/push_diagnostics/gpu_technical_only.csv": "30abffe0b27ff88d2cb2bf2ad96109ad6e90fa93626522cbf282ad50ef5e9e2a",
+  "results/phasor_20261222/push_diagnostics/historical_exposed.csv": "c78e3e047e23193ba7058095976f84971ba66d0f6314162ae38a48e1ea3d4aaf",
+  "results/phasor_20261222/push_diagnostics/historical_strong.csv": "fd54ef7eedc0207890ee66ca30b644993cb016a1adb2388ca5ca0dbad275e1b1",
+  "results/phasor_20261222/push_diagnostics/history_pairs.csv": "7c1359c65f18dc9b887a3a66c896efa74beaca94af2df77f9ae48ad2c0b09acc",
+  "results/phasor_20261222/push_diagnostics/original_source_hashes.json": "43d6932618c8b5060cc0ff97cec65bf134750cf03863babbe34b776323dc3966",
+  "results/phasor_20261222/push_diagnostics/pulse_cpu.csv": "af37bbcbca5d863cd9c733b571d557dce7874cd0cb3411c394e0b0397f555332",
+  "results/phasor_20261222/push_diagnostics/push_preflight.csv": "543928edcaf59f541f1a1fbf7e3aaa1300a2a6a2443ace46eda896d1782ae581",
+  "results/phasor_20261222/push_diagnostics/raw_hashes.json": "3bd5e67e44d24ae69a6a7d3234b4a38b978eafa7bff8fb9ab3772c79d2a7cc95"
+}
