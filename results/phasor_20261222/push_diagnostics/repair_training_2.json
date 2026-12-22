@@ -1,0 +1,19 @@
+{
+  "scope": "Development training exposure counts only, not efficacy",
+  "rows": [
+    {
+      "arm": "phasor",
+      "setting": "original",
+      "updates": 752,
+      "pushes": 4164,
+      "abs_y_at_least_06": 0
+    },
+    {
+      "arm": "phasor",
+      "setting": "wide",
+      "updates": 752,
+      "pushes": 4166,
+      "abs_y_at_least_06": 626
+    }
+  ]
+}
