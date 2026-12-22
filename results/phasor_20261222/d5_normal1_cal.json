@@ -1,0 +1,53 @@
+{
+  "previous_invalid_contacts": [
+    {
+      "period_ms": 550,
+      "step": 256,
+      "delta": -0.3,
+      "distance": -1.1175870895385742e-08
+    },
+    {
+      "period_ms": 550,
+      "step": 419,
+      "delta": 0.6,
+      "distance": -3.725290298461914e-09
+    },
+    {
+      "period_ms": 700,
+      "step": 266,
+      "delta": 0.6,
+      "distance": -9.313225746154785e-10
+    },
+    {
+      "period_ms": 700,
+      "step": 733,
+      "delta": 0.0,
+      "distance": -2.7939677238464355e-07
+    }
+  ],
+  "calibration": {
+    "encoder_offset_rad": 0.08031951741903093,
+    "clock_offset_rad": -0.957806661949506,
+    "right_reference_phase_rad": 3.3773622316322487,
+    "left_reference_phase_rad": 0.0,
+    "n_episodes": 8,
+    "n_reference_frames": 4889,
+    "total_frames": 5574,
+    "n_right_reference_events": 156,
+    "encoder_zero_resultant": 0.9116631204192699,
+    "clock_zero_resultant": 0.23263298883981,
+    "right_phase_resultant": 0.7873587812701881
+  },
+  "constant_increment": 0.1996206938256762,
+  "lengths": [
+    999,
+    999,
+    999,
+    999,
+    82,
+    185,
+    304,
+    999
+  ],
+  "scope": "D5 engineering diagnostic only. Four prior invalid contact batches retained. New calibration with isolated heightfield GJK direction recovery for collapsed witness pairs. Engine validation pending. No efficacy claims."
+}
