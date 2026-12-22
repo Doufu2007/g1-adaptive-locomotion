@@ -1,0 +1,139 @@
+{
+  "scope": "Single source development. Two held-out packs. Matched initialization; independent rollouts diverge before scheduled push. Windows include no-push cases where applicable. Times in seconds from episode start.",
+  "windows": [
+    "0-5",
+    "5-7",
+    "7-9",
+    "9-20"
+  ],
+  "rows": [
+    {
+      "arm": "uniform",
+      "level": 0,
+      "fall_windows": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "forward_mean": 4.304906129837036,
+      "n": 16,
+      "completed": 4,
+      "falls": 6,
+      "pushed": 0,
+      "falls_2s": 0
+    },
+    {
+      "arm": "uniform",
+      "level": 0.3,
+      "fall_windows": [
+        4,
+        1,
+        1,
+        8
+      ],
+      "forward_mean": 4.705026149749756,
+      "n": 32,
+      "completed": 10,
+      "falls": 14,
+      "pushed": 28,
+      "falls_2s": 1
+    },
+    {
+      "arm": "uniform",
+      "level": 0.6,
+      "fall_windows": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "forward_mean": 5.864258885383606,
+      "n": 32,
+      "completed": 13,
+      "falls": 10,
+      "pushed": 30,
+      "falls_2s": 3
+    },
+    {
+      "arm": "uniform",
+      "level": "all",
+      "fall_windows": [
+        8,
+        5,
+        3,
+        14
+      ],
+      "forward_mean": 5.088695240020752,
+      "n": 80,
+      "completed": 27,
+      "falls": 30,
+      "pushed": 58,
+      "falls_2s": 4
+    },
+    {
+      "arm": "weighted",
+      "level": 0,
+      "fall_windows": [
+        1,
+        0,
+        0,
+        4
+      ],
+      "forward_mean": 7.203809320926666,
+      "n": 16,
+      "completed": 7,
+      "falls": 5,
+      "pushed": 0,
+      "falls_2s": 0
+    },
+    {
+      "arm": "weighted",
+      "level": 0.3,
+      "fall_windows": [
+        5,
+        2,
+        0,
+        2
+      ],
+      "forward_mean": 5.692236393690109,
+      "n": 32,
+      "completed": 12,
+      "falls": 9,
+      "pushed": 27,
+      "falls_2s": 2
+    },
+    {
+      "arm": "weighted",
+      "level": 0.6,
+      "fall_windows": [
+        4,
+        5,
+        0,
+        3
+      ],
+      "forward_mean": 5.2627077996730804,
+      "n": 32,
+      "completed": 13,
+      "falls": 12,
+      "pushed": 28,
+      "falls_2s": 5
+    },
+    {
+      "arm": "weighted",
+      "level": "all",
+      "fall_windows": [
+        10,
+        7,
+        0,
+        9
+      ],
+      "forward_mean": 5.822739541530609,
+      "n": 80,
+      "completed": 32,
+      "falls": 26,
+      "pushed": 55,
+      "falls_2s": 7
+    }
+  ]
+}
