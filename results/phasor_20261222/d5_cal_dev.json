@@ -1,0 +1,49 @@
+{
+  "export_checks": [
+    {
+      "steps": 48,
+      "minibatches": 40,
+      "max_error": 1.6689300537109375e-06
+    },
+    {
+      "steps": 48,
+      "minibatches": 40,
+      "max_error": 1.430511474609375e-06
+    },
+    {
+      "steps": 48,
+      "minibatches": 40,
+      "max_error": 1.6689300537109375e-06
+    },
+    {
+      "steps": 48,
+      "minibatches": 40,
+      "max_error": 2.1457672119140625e-06
+    }
+  ],
+  "calibration": {
+    "encoder_offset_rad": -0.010353477659757254,
+    "clock_offset_rad": -2.6012345702253086,
+    "right_reference_phase_rad": 3.2682500139131205,
+    "left_reference_phase_rad": 0.0,
+    "n_episodes": 8,
+    "n_reference_frames": 4495,
+    "total_frames": 5202,
+    "n_right_reference_events": 145,
+    "encoder_zero_resultant": 0.8613798586724809,
+    "clock_zero_resultant": 0.18984391759712418,
+    "right_phase_resultant": 0.6990273971921097
+  },
+  "constant_increment": 0.20059766545995464,
+  "lengths": [
+    242,
+    999,
+    999,
+    999,
+    84,
+    639,
+    999,
+    233
+  ],
+  "scope": "D5 engineering smoke only. Historical initialization. Clock 055, 060, 070 and PHASOR, 2 updates each. Full reset vertical clearance corrected after failed initialization pairing. No formal efficacy claims."
+}
