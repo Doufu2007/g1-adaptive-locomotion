@@ -1,0 +1,64 @@
+{
+  "scope": "Development training exposure counts only, not efficacy",
+  "preflight_arms": 8,
+  "distinct_raw_inputs": 8,
+  "distinct_paired_inputs": 1,
+  "rows": [
+    {
+      "arm": "clock_055",
+      "setting": "original",
+      "updates": 752,
+      "pushes": 4164,
+      "abs_y_at_least_06": 0
+    },
+    {
+      "arm": "clock_060",
+      "setting": "original",
+      "updates": 752,
+      "pushes": 4164,
+      "abs_y_at_least_06": 0
+    },
+    {
+      "arm": "clock_070",
+      "setting": "original",
+      "updates": 752,
+      "pushes": 4156,
+      "abs_y_at_least_06": 0
+    },
+    {
+      "arm": "phasor",
+      "setting": "original",
+      "updates": 752,
+      "pushes": 4159,
+      "abs_y_at_least_06": 0
+    },
+    {
+      "arm": "clock_055",
+      "setting": "wide",
+      "updates": 752,
+      "pushes": 4163,
+      "abs_y_at_least_06": 571
+    },
+    {
+      "arm": "clock_060",
+      "setting": "wide",
+      "updates": 752,
+      "pushes": 4160,
+      "abs_y_at_least_06": 603
+    },
+    {
+      "arm": "clock_070",
+      "setting": "wide",
+      "updates": 752,
+      "pushes": 4157,
+      "abs_y_at_least_06": 584
+    },
+    {
+      "arm": "phasor",
+      "setting": "wide",
+      "updates": 752,
+      "pushes": 4161,
+      "abs_y_at_least_06": 586
+    }
+  ]
+}
