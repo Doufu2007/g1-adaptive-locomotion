@@ -1,0 +1,185 @@
+{
+  "scope": "Exploratory clock controls, no heading correction. Pilot only. Wrong-tile technical attempt excluded and retained locally. Two historical policies, one shared rough tile. Median active contact friction verified. No slip causality claim.",
+  "results": {
+    "D0flat": [
+      {
+        "policy": 20261901,
+        "foot_setting": 0.4602747857570648,
+        "com_slot": 1,
+        "active_contacts": 8927,
+        "median_contact_mu": 0.4602747857570648,
+        "dx": 9.023144721984863,
+        "dy": 0.2815259099006653,
+        "yaw_deg": 7.80380392074585,
+        "survived": true
+      },
+      {
+        "policy": 20261901,
+        "foot_setting": 0.4602747857570648,
+        "com_slot": 4,
+        "active_contacts": 8423,
+        "median_contact_mu": 0.4602747857570648,
+        "dx": 8.59501838684082,
+        "dy": 3.0030388832092285,
+        "yaw_deg": 34.77534103393555,
+        "survived": true
+      },
+      {
+        "policy": 20261901,
+        "foot_setting": 1.4232213497161865,
+        "com_slot": 1,
+        "active_contacts": 14038,
+        "median_contact_mu": 1.4232213497161865,
+        "dx": 8.799752235412598,
+        "dy": -0.6172072887420654,
+        "yaw_deg": -4.899540424346924,
+        "survived": true
+      },
+      {
+        "policy": 20261901,
+        "foot_setting": 1.4232213497161865,
+        "com_slot": 4,
+        "active_contacts": 13472,
+        "median_contact_mu": 1.4232213497161865,
+        "dx": 8.720735549926758,
+        "dy": 1.925055980682373,
+        "yaw_deg": 20.693359375,
+        "survived": true
+      },
+      {
+        "policy": 20261902,
+        "foot_setting": 0.4602747857570648,
+        "com_slot": 1,
+        "active_contacts": 11449,
+        "median_contact_mu": 0.4602747857570648,
+        "dx": 5.884184837341309,
+        "dy": -6.7813401222229,
+        "yaw_deg": -93.15756225585938,
+        "survived": true
+      },
+      {
+        "policy": 20261902,
+        "foot_setting": 0.4602747857570648,
+        "com_slot": 4,
+        "active_contacts": 11345,
+        "median_contact_mu": 0.4602747857570648,
+        "dx": 9.267117500305176,
+        "dy": -2.8172874450683594,
+        "yaw_deg": -34.948570251464844,
+        "survived": true
+      },
+      {
+        "policy": 20261902,
+        "foot_setting": 1.4232213497161865,
+        "com_slot": 1,
+        "active_contacts": 13382,
+        "median_contact_mu": 1.4232213497161865,
+        "dx": 5.631296634674072,
+        "dy": -7.160089492797852,
+        "yaw_deg": -98.13030242919922,
+        "survived": true
+      },
+      {
+        "policy": 20261902,
+        "foot_setting": 1.4232213497161865,
+        "com_slot": 4,
+        "active_contacts": 13293,
+        "median_contact_mu": 1.4232213497161865,
+        "dx": 9.43397331237793,
+        "dy": -3.066051483154297,
+        "yaw_deg": -37.861351013183594,
+        "survived": true
+      }
+    ],
+    "D0rough_checked": [
+      {
+        "policy": 20261901,
+        "foot_setting": 0.4602747857570648,
+        "com_slot": 1,
+        "active_contacts": 868,
+        "median_contact_mu": 0.4602747857570648,
+        "dx": 2.051154136657715,
+        "dy": -2.7926273345947266,
+        "yaw_deg": 15.073670387268066,
+        "survived": false
+      },
+      {
+        "policy": 20261901,
+        "foot_setting": 0.4602747857570648,
+        "com_slot": 4,
+        "active_contacts": 829,
+        "median_contact_mu": 0.4602747857570648,
+        "dx": 0.5600099563598633,
+        "dy": 2.7355213165283203,
+        "yaw_deg": -17.268308639526367,
+        "survived": false
+      },
+      {
+        "policy": 20261901,
+        "foot_setting": 1.4232213497161865,
+        "com_slot": 1,
+        "active_contacts": 2036,
+        "median_contact_mu": 1.4232213497161865,
+        "dx": 2.4985952377319336,
+        "dy": -1.301788330078125,
+        "yaw_deg": -24.16908836364746,
+        "survived": false
+      },
+      {
+        "policy": 20261901,
+        "foot_setting": 1.4232213497161865,
+        "com_slot": 4,
+        "active_contacts": 2183,
+        "median_contact_mu": 1.4232213497161865,
+        "dx": 0.031670570373535156,
+        "dy": 1.9199047088623047,
+        "yaw_deg": -7.273017406463623,
+        "survived": false
+      },
+      {
+        "policy": 20261902,
+        "foot_setting": 0.4602747857570648,
+        "com_slot": 1,
+        "active_contacts": 1319,
+        "median_contact_mu": 0.4602747857570648,
+        "dx": 0.3916769027709961,
+        "dy": -2.158599853515625,
+        "yaw_deg": -32.87712860107422,
+        "survived": false
+      },
+      {
+        "policy": 20261902,
+        "foot_setting": 0.4602747857570648,
+        "com_slot": 4,
+        "active_contacts": 2604,
+        "median_contact_mu": 0.4602747857570648,
+        "dx": 3.045689582824707,
+        "dy": 0.864990234375,
+        "yaw_deg": -24.210735321044922,
+        "survived": false
+      },
+      {
+        "policy": 20261902,
+        "foot_setting": 1.4232213497161865,
+        "com_slot": 1,
+        "active_contacts": 2834,
+        "median_contact_mu": 1.4232213497161865,
+        "dx": 2.9207592010498047,
+        "dy": -2.709280014038086,
+        "yaw_deg": 20.7540225982666,
+        "survived": false
+      },
+      {
+        "policy": 20261902,
+        "foot_setting": 1.4232213497161865,
+        "com_slot": 4,
+        "active_contacts": 6652,
+        "median_contact_mu": 1.4232213497161865,
+        "dx": 4.861088752746582,
+        "dy": 3.8154449462890625,
+        "yaw_deg": -12.026481628417969,
+        "survived": true
+      }
+    ]
+  }
+}
