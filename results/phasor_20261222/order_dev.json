@@ -1,0 +1,8363 @@
+{
+  "rows": [
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.1296920776367188,
+      "max_tilt": 7.735250949859619,
+      "pre_lateral": -0.07192543894052505,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.298576987362708
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.8211528658866882,
+      "max_tilt": 8.350235939025879,
+      "pre_lateral": 0.08230171352624893,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.22601551460137612
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.4266269207000732,
+      "max_tilt": 35.83115768432617,
+      "pre_lateral": 0.1721651554107666,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.5278006056311781
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 178,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.6300175189971924,
+      "max_tilt": 8.089710235595703,
+      "pre_lateral": -0.23224924504756927,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19547875918699287
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.311741828918457,
+      "max_tilt": 8.33837604522705,
+      "pre_lateral": -0.04462004080414772,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3916811939736196
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3559519052505493,
+      "max_tilt": 12.356535911560059,
+      "pre_lateral": -0.012050985358655453,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.16470411155285813
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.221414089202881,
+      "max_tilt": 7.973215103149414,
+      "pre_lateral": 0.24522167444229126,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.23794384272771546
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.1296920776367188,
+      "max_tilt": 10.97787857055664,
+      "pre_lateral": -0.07192543894052505,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2699574442401556
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.8211528658866882,
+      "max_tilt": 8.403520584106445,
+      "pre_lateral": 0.08230171352624893,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.26893558071920254
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.4266269207000732,
+      "max_tilt": 9.100663185119629,
+      "pre_lateral": 0.1721651554107666,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.26813515869371296
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 178,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.6300175189971924,
+      "max_tilt": 10.40658187866211,
+      "pre_lateral": -0.23224924504756927,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.34904540794214484
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.311741828918457,
+      "max_tilt": 7.774127006530762,
+      "pre_lateral": -0.04462004080414772,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.39505498840992864
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3559519052505493,
+      "max_tilt": 7.761139392852783,
+      "pre_lateral": -0.012050985358655453,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.30956038430379035
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.221414089202881,
+      "max_tilt": 9.26346492767334,
+      "pre_lateral": 0.24522167444229126,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.20609239930187698
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3374979496002197,
+      "max_tilt": 3.881863832473755,
+      "pre_lateral": -0.0023173124063760042,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2600807370165039
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 309,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.4385825395584106,
+      "max_tilt": 12.261588096618652,
+      "pre_lateral": -0.05464005097746849,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.16227595470352366
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 178,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 403,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 403,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.808049440383911,
+      "max_tilt": 12.903518676757812,
+      "pre_lateral": -0.24447929859161377,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.26556937372787925
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.074985980987549,
+      "max_tilt": 7.8250861167907715,
+      "pre_lateral": 0.6916365027427673,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3557597623808312
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3374979496002197,
+      "max_tilt": 7.85345458984375,
+      "pre_lateral": -0.0023173124063760042,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2309200314272643
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 309,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.4385825395584106,
+      "max_tilt": 10.005945205688477,
+      "pre_lateral": -0.05464005097746849,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.32912481171397623
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 178,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 403,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 403,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.808049440383911,
+      "max_tilt": 6.179648399353027,
+      "pre_lateral": -0.24447929859161377,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2074588600007925
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.074985980987549,
+      "max_tilt": 12.755983352661133,
+      "pre_lateral": 0.6916365027427673,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.5511000063512673
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0613255500793457,
+      "max_tilt": 8.65782356262207,
+      "pre_lateral": 0.4441230595111847,
+      "phase_step": 0.11827850102145021,
+      "support": [
+        1
+      ],
+      "slip": 0.35531898300059916
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.664621114730835,
+      "max_tilt": 4.658964157104492,
+      "pre_lateral": 0.46799448132514954,
+      "phase_step": 0.19636538599802122,
+      "support": [
+        0
+      ],
+      "slip": 0.17790022904134203
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.7052663564682007,
+      "max_tilt": 9.504169464111328,
+      "pre_lateral": 0.4686390459537506,
+      "phase_step": 0.2595062221191,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.33279386691672946
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 32.823631286621094,
+      "max_tilt": 30.81845474243164,
+      "pre_lateral": 1.027616024017334,
+      "phase_step": 0.06793975888960802,
+      "support": [
+        1
+      ],
+      "slip": 0.8742670712965449
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.5739073753356934,
+      "max_tilt": 10.915365219116211,
+      "pre_lateral": -0.2666991055011749,
+      "phase_step": 0.23426818190662857,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.46544743503798713
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.0647149085998535,
+      "max_tilt": 9.02686882019043,
+      "pre_lateral": 0.19752651453018188,
+      "phase_step": 0.2717590499375717,
+      "support": [
+        0
+      ],
+      "slip": 0.2130317222326716
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.386537075042725,
+      "max_tilt": 31.353797912597656,
+      "pre_lateral": 0.7751782536506653,
+      "phase_step": 0.27803039206810354,
+      "support": [
+        0
+      ],
+      "slip": 0.6787570422895637
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 9.852551460266113,
+      "max_tilt": 21.87692642211914,
+      "pre_lateral": 0.4408518671989441,
+      "phase_step": 0.20266721233383578,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.584671727610313
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0613255500793457,
+      "max_tilt": 6.607229709625244,
+      "pre_lateral": 0.4441230595111847,
+      "phase_step": 0.11827850102145021,
+      "support": [
+        1
+      ],
+      "slip": 0.25041580356517107
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.664621114730835,
+      "max_tilt": 5.8408331871032715,
+      "pre_lateral": 0.46799448132514954,
+      "phase_step": 0.19636538599802122,
+      "support": [
+        0
+      ],
+      "slip": 0.13634149411669785
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.7052663564682007,
+      "max_tilt": 8.279105186462402,
+      "pre_lateral": 0.4686390459537506,
+      "phase_step": 0.2595062221191,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.15494714651471758
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 32.823631286621094,
+      "max_tilt": 30.81845474243164,
+      "pre_lateral": 1.027616024017334,
+      "phase_step": 0.06793975888960802,
+      "support": [
+        1
+      ],
+      "slip": 0.6754504076175906
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.5739073753356934,
+      "max_tilt": 16.174440383911133,
+      "pre_lateral": -0.2666991055011749,
+      "phase_step": 0.23426818190662857,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.8375013040960911
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.0647149085998535,
+      "max_tilt": 6.014216423034668,
+      "pre_lateral": 0.19752651453018188,
+      "phase_step": 0.2717590499375717,
+      "support": [
+        0
+      ],
+      "slip": 0.2150088822800079
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.386537075042725,
+      "max_tilt": 5.903687000274658,
+      "pre_lateral": 0.7751782536506653,
+      "phase_step": 0.27803039206810354,
+      "support": [
+        0
+      ],
+      "slip": 0.2703699874159233
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 9.852551460266113,
+      "max_tilt": 17.072402954101562,
+      "pre_lateral": 0.4408518671989441,
+      "phase_step": 0.20266721233383578,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.4561338494272086
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0613255500793457,
+      "max_tilt": 14.477778434753418,
+      "pre_lateral": 0.4441230595111847,
+      "phase_step": 0.209442160363551,
+      "support": [
+        1
+      ],
+      "slip": 0.33693300155117256
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.664621114730835,
+      "max_tilt": 4.747883319854736,
+      "pre_lateral": 0.46799448132514954,
+      "phase_step": 0.20944214882118217,
+      "support": [
+        0
+      ],
+      "slip": 0.1411188653404238
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.7052663564682007,
+      "max_tilt": 8.009276390075684,
+      "pre_lateral": 0.4686390459537506,
+      "phase_step": 0.20944213017607183,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.1966987996400921
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 32.823631286621094,
+      "max_tilt": 41.271907806396484,
+      "pre_lateral": 1.027616024017334,
+      "phase_step": 0.209442107704362,
+      "support": [
+        1
+      ],
+      "slip": 0.8218974655201277
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.5739073753356934,
+      "max_tilt": 12.046536445617676,
+      "pre_lateral": -0.2666991055011749,
+      "phase_step": 0.20944213273716628,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.45894400582720934
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.0647149085998535,
+      "max_tilt": 7.749497890472412,
+      "pre_lateral": 0.19752651453018188,
+      "phase_step": 0.20944214520514493,
+      "support": [
+        0
+      ],
+      "slip": 0.22619617684465532
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.386537075042725,
+      "max_tilt": 8.68310546875,
+      "pre_lateral": 0.7751782536506653,
+      "phase_step": 0.2094421353285867,
+      "support": [
+        0
+      ],
+      "slip": 0.12670339575126874
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 9.852551460266113,
+      "max_tilt": 17.133878707885742,
+      "pre_lateral": 0.4408518671989441,
+      "phase_step": 0.2094421226772738,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.4250911199956681
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.711446285247803,
+      "max_tilt": 9.84448528289795,
+      "pre_lateral": 0.4646168649196625,
+      "phase_step": 0.22612762185904955,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.24786346981512733
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4879772663116455,
+      "max_tilt": 9.765854835510254,
+      "pre_lateral": 0.20278578996658325,
+      "phase_step": 0.17875675455474038,
+      "support": [
+        1
+      ],
+      "slip": 0.2629141196212944
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.824730396270752,
+      "max_tilt": 11.839972496032715,
+      "pre_lateral": 0.252048522233963,
+      "phase_step": 0.21490480536523648,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.2381094090062164
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.856224536895752,
+      "max_tilt": 8.976930618286133,
+      "pre_lateral": 0.115138940513134,
+      "phase_step": 0.1306152178459854,
+      "support": [
+        1
+      ],
+      "slip": 0.25242944314774374
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.443953514099121,
+      "max_tilt": 13.70792007446289,
+      "pre_lateral": 0.5555578470230103,
+      "phase_step": 0.10871124483466588,
+      "support": [
+        1
+      ],
+      "slip": 0.6089506620530342
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.942310333251953,
+      "max_tilt": 7.546600341796875,
+      "pre_lateral": 0.08064726740121841,
+      "phase_step": 0.18518064417355617,
+      "support": [
+        1
+      ],
+      "slip": 0.3051956047885329
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 421,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.1796854734420776,
+      "max_tilt": 10.275193214416504,
+      "pre_lateral": 0.3678285479545593,
+      "phase_step": 0.15451048274316292,
+      "support": [
+        1
+      ],
+      "slip": 0.4171657230677014
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.711446285247803,
+      "max_tilt": 6.508399963378906,
+      "pre_lateral": 0.4646168649196625,
+      "phase_step": 0.22612762185904955,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.37421388290814883
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4879772663116455,
+      "max_tilt": 11.05907154083252,
+      "pre_lateral": 0.20278578996658325,
+      "phase_step": 0.17875675455474038,
+      "support": [
+        1
+      ],
+      "slip": 0.32498291126781026
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.824730396270752,
+      "max_tilt": 60.75318908691406,
+      "pre_lateral": 0.252048522233963,
+      "phase_step": 0.21490480536523648,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.6587530838193447
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.856224536895752,
+      "max_tilt": 7.038235664367676,
+      "pre_lateral": 0.115138940513134,
+      "phase_step": 0.1306152178459854,
+      "support": [
+        1
+      ],
+      "slip": 0.30214458379489034
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.443953514099121,
+      "max_tilt": 17.769346237182617,
+      "pre_lateral": 0.5555578470230103,
+      "phase_step": 0.10871124483466588,
+      "support": [
+        1
+      ],
+      "slip": 0.5159976187154482
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.942310333251953,
+      "max_tilt": 14.203535079956055,
+      "pre_lateral": 0.08064726740121841,
+      "phase_step": 0.18518064417355617,
+      "support": [
+        1
+      ],
+      "slip": 0.2723583122269976
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 421,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.1796854734420776,
+      "max_tilt": 5.6984944343566895,
+      "pre_lateral": 0.3678285479545593,
+      "phase_step": 0.15451048274316292,
+      "support": [
+        1
+      ],
+      "slip": 0.2591234811385372
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.711446285247803,
+      "max_tilt": 7.930756092071533,
+      "pre_lateral": 0.4646168649196625,
+      "phase_step": 0.20944213386380284,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.41253762236474134
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4879772663116455,
+      "max_tilt": 12.097532272338867,
+      "pre_lateral": 0.20278578996658325,
+      "phase_step": 0.2094421468055856,
+      "support": [
+        1
+      ],
+      "slip": 0.4174653851776253
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.824730396270752,
+      "max_tilt": 23.041851043701172,
+      "pre_lateral": 0.252048522233963,
+      "phase_step": 0.20944215342512962,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.6488070936742325
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.856224536895752,
+      "max_tilt": 6.457798480987549,
+      "pre_lateral": 0.115138940513134,
+      "phase_step": 0.2094421138140916,
+      "support": [
+        1
+      ],
+      "slip": 0.3465360831972712
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.443953514099121,
+      "max_tilt": 17.918554306030273,
+      "pre_lateral": 0.5555578470230103,
+      "phase_step": 0.2094421428201798,
+      "support": [
+        1
+      ],
+      "slip": 0.6552735731386312
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.942310333251953,
+      "max_tilt": 13.129185676574707,
+      "pre_lateral": 0.08064726740121841,
+      "phase_step": 0.20944207447924157,
+      "support": [
+        1
+      ],
+      "slip": 0.247487720821141
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 421,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.1796854734420776,
+      "max_tilt": 7.816552639007568,
+      "pre_lateral": 0.3678285479545593,
+      "phase_step": 0.2094421219824909,
+      "support": [
+        1
+      ],
+      "slip": 0.2665822520391798
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.8957622051239014,
+      "max_tilt": 5.467767238616943,
+      "pre_lateral": 0.23152917623519897,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.1306174257542307
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.1118323802948,
+      "max_tilt": 4.850422382354736,
+      "pre_lateral": -0.09085115790367126,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.10169817471632722
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.213054656982422,
+      "max_tilt": 9.385817527770996,
+      "pre_lateral": 0.6879863739013672,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.15871480408255714
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 270,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.303158760070801,
+      "max_tilt": 10.771574020385742,
+      "pre_lateral": 0.023522570729255676,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.17036923245777266
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.607769012451172,
+      "max_tilt": 8.049691200256348,
+      "pre_lateral": 0.1008206456899643,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19305619148684458
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 14.207710266113281,
+      "max_tilt": 19.276111602783203,
+      "pre_lateral": 0.8680906891822815,
+      "phase_step": 0.20944479316308673,
+      "support": [],
+      "slip": 0.4829266158448725
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.889583945274353,
+      "max_tilt": 4.373271942138672,
+      "pre_lateral": 0.003941917791962624,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2301464437438766
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.8957622051239014,
+      "max_tilt": 10.056450843811035,
+      "pre_lateral": 0.23152917623519897,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.48889153211783537
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.1118323802948,
+      "max_tilt": 9.344494819641113,
+      "pre_lateral": -0.09085115790367126,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.22328268587579986
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.213054656982422,
+      "max_tilt": 7.944456577301025,
+      "pre_lateral": 0.6879863739013672,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.20203316699482277
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 270,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.303158760070801,
+      "max_tilt": 15.871748924255371,
+      "pre_lateral": 0.023522570729255676,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.5024596936645809
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.607769012451172,
+      "max_tilt": 9.02216625213623,
+      "pre_lateral": 0.1008206456899643,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3079658593555929
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 14.207710266113281,
+      "max_tilt": 19.27892303466797,
+      "pre_lateral": 0.8680906891822815,
+      "phase_step": 0.20944479316308673,
+      "support": [],
+      "slip": 0.2585521520454983
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.889583945274353,
+      "max_tilt": 6.680521011352539,
+      "pre_lateral": 0.003941917791962624,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.36160242196351733
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.717792987823486,
+      "max_tilt": 8.436311721801758,
+      "pre_lateral": -0.03672649338841438,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.24774184698000276
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.7943150997161865,
+      "max_tilt": 8.99981689453125,
+      "pre_lateral": 0.029155278578400612,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2679631228172818
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.678513526916504,
+      "max_tilt": 10.245705604553223,
+      "pre_lateral": -0.07804141193628311,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2757629949360064
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.673384428024292,
+      "max_tilt": 9.967366218566895,
+      "pre_lateral": -0.06956066191196442,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.23081379488309942
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.33807373046875,
+      "max_tilt": 9.505451202392578,
+      "pre_lateral": -0.49769705533981323,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.11013311671104942
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4777286052703857,
+      "max_tilt": 11.994455337524414,
+      "pre_lateral": -0.2389024794101715,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2680161016683887
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.638784885406494,
+      "max_tilt": 5.200326442718506,
+      "pre_lateral": 0.055332984775304794,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19360694430293404
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 308,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.717792987823486,
+      "max_tilt": 12.419859886169434,
+      "pre_lateral": -0.03672649338841438,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3066450609314322
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.7943150997161865,
+      "max_tilt": 14.1112699508667,
+      "pre_lateral": 0.029155278578400612,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.42980403496581004
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.678513526916504,
+      "max_tilt": 7.990553379058838,
+      "pre_lateral": -0.07804141193628311,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2544691710339914
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.673384428024292,
+      "max_tilt": 9.204427719116211,
+      "pre_lateral": -0.06956066191196442,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19477567421218786
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.33807373046875,
+      "max_tilt": 9.95445442199707,
+      "pre_lateral": -0.49769705533981323,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.11185937507411643
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4777286052703857,
+      "max_tilt": 14.430301666259766,
+      "pre_lateral": -0.2389024794101715,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.4008733864271763
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.638784885406494,
+      "max_tilt": 5.180545330047607,
+      "pre_lateral": 0.055332984775304794,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.20920270778669006
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 308,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 404,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.2033772468566895,
+      "max_tilt": 40.34203338623047,
+      "pre_lateral": 0.4339032471179962,
+      "phase_step": 0.15523529681854598,
+      "support": [
+        1
+      ],
+      "slip": 0.6648668738868908
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.9785256385803223,
+      "max_tilt": 8.840601921081543,
+      "pre_lateral": 0.30241549015045166,
+      "phase_step": 0.22171779232076005,
+      "support": [
+        0
+      ],
+      "slip": 0.22545560634481449
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.93550443649292,
+      "max_tilt": 5.4609174728393555,
+      "pre_lateral": 0.37570691108703613,
+      "phase_step": 0.2200774985360141,
+      "support": [
+        0
+      ],
+      "slip": 0.19297675399084008
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.720635890960693,
+      "max_tilt": 7.05507755279541,
+      "pre_lateral": 0.07428757101297379,
+      "phase_step": 0.3607864205543905,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.37111390558443874
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.916851758956909,
+      "max_tilt": 7.934171199798584,
+      "pre_lateral": 0.4006020128726959,
+      "phase_step": 0.19747925452385573,
+      "support": [
+        0
+      ],
+      "slip": 0.2019374919209588
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.002081871032715,
+      "max_tilt": 6.579211235046387,
+      "pre_lateral": 0.05362611263990402,
+      "phase_step": 0.11201476987591263,
+      "support": [
+        1
+      ],
+      "slip": 0.2241261189370342
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.9057753086090088,
+      "max_tilt": 5.389760971069336,
+      "pre_lateral": 0.10848253965377808,
+      "phase_step": 0.21171569606569562,
+      "support": [
+        0
+      ],
+      "slip": 0.0997709052695039
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 404,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.2033772468566895,
+      "max_tilt": 10.705352783203125,
+      "pre_lateral": 0.4339032471179962,
+      "phase_step": 0.15523529681854598,
+      "support": [
+        1
+      ],
+      "slip": 0.24954723576882243
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.9785256385803223,
+      "max_tilt": 7.891627311706543,
+      "pre_lateral": 0.30241549015045166,
+      "phase_step": 0.22171779232076005,
+      "support": [
+        0
+      ],
+      "slip": 0.22560179010687628
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.93550443649292,
+      "max_tilt": 7.020906448364258,
+      "pre_lateral": 0.37570691108703613,
+      "phase_step": 0.2200774985360141,
+      "support": [
+        0
+      ],
+      "slip": 0.20524195793567093
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.720635890960693,
+      "max_tilt": 12.238363265991211,
+      "pre_lateral": 0.07428757101297379,
+      "phase_step": 0.3607864205543905,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.4170401070868302
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.916851758956909,
+      "max_tilt": 5.6742987632751465,
+      "pre_lateral": 0.4006020128726959,
+      "phase_step": 0.19747925452385573,
+      "support": [
+        0
+      ],
+      "slip": 0.16065520312302262
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.002081871032715,
+      "max_tilt": 6.777546405792236,
+      "pre_lateral": 0.05362611263990402,
+      "phase_step": 0.11201476987591263,
+      "support": [
+        1
+      ],
+      "slip": 0.42571808601350897
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.9057753086090088,
+      "max_tilt": 7.6180596351623535,
+      "pre_lateral": 0.10848253965377808,
+      "phase_step": 0.21171569606569562,
+      "support": [
+        0
+      ],
+      "slip": 0.22752764489232388
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 404,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.2033772468566895,
+      "max_tilt": 10.19174861907959,
+      "pre_lateral": 0.4339032471179962,
+      "phase_step": 0.2094421421433168,
+      "support": [
+        1
+      ],
+      "slip": 0.3358474196270076
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.9785256385803223,
+      "max_tilt": 7.850479602813721,
+      "pre_lateral": 0.30241549015045166,
+      "phase_step": 0.20944211968443938,
+      "support": [
+        0
+      ],
+      "slip": 0.2101606383522811
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.93550443649292,
+      "max_tilt": 9.528275489807129,
+      "pre_lateral": 0.37570691108703613,
+      "phase_step": 0.20944206962828105,
+      "support": [
+        0
+      ],
+      "slip": 0.3665741297792141
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.720635890960693,
+      "max_tilt": 10.334128379821777,
+      "pre_lateral": 0.07428757101297379,
+      "phase_step": 0.20944213407385348,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.38983717356168857
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.916851758956909,
+      "max_tilt": 6.80924654006958,
+      "pre_lateral": 0.4006020128726959,
+      "phase_step": 0.20944215810226297,
+      "support": [
+        0
+      ],
+      "slip": 0.3147351953577221
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.002081871032715,
+      "max_tilt": 8.876970291137695,
+      "pre_lateral": 0.05362611263990402,
+      "phase_step": 0.20944213334973938,
+      "support": [
+        1
+      ],
+      "slip": 0.5507737479122021
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.9057753086090088,
+      "max_tilt": 7.193856239318848,
+      "pre_lateral": 0.10848253965377808,
+      "phase_step": 0.2094421478005586,
+      "support": [
+        0
+      ],
+      "slip": 0.17734342134173733
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 320,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.5787838697433472,
+      "max_tilt": 11.36083698272705,
+      "pre_lateral": 0.5828866958618164,
+      "phase_step": 0.20102692208850215,
+      "support": [
+        1
+      ],
+      "slip": 0.28212279194808493
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.502066612243652,
+      "max_tilt": 10.346400260925293,
+      "pre_lateral": 0.15049050748348236,
+      "phase_step": 0.1552276646054338,
+      "support": [
+        1
+      ],
+      "slip": 0.2756882255984849
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0301525592803955,
+      "max_tilt": 16.219446182250977,
+      "pre_lateral": 0.30531787872314453,
+      "phase_step": 0.1979064956454124,
+      "support": [
+        0
+      ],
+      "slip": 0.6501407563387106
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.7137272357940674,
+      "max_tilt": 8.1621675491333,
+      "pre_lateral": -0.6768543720245361,
+      "phase_step": 0.712478655081938,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.2102325773328299
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 509,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 19.331832885742188,
+      "max_tilt": 63.58007049560547,
+      "pre_lateral": -0.3793286979198456,
+      "phase_step": 0.36270905765969985,
+      "support": [
+        0
+      ],
+      "slip": 0.15073948419834163
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 11.276392936706543,
+      "max_tilt": 14.46374225616455,
+      "pre_lateral": 0.34789642691612244,
+      "phase_step": 0.3558959989901922,
+      "support": [
+        0
+      ],
+      "slip": 0.5306091956375905
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.834185600280762,
+      "max_tilt": 10.985444068908691,
+      "pre_lateral": 0.24656051397323608,
+      "phase_step": 0.1954116643782271,
+      "support": [
+        0
+      ],
+      "slip": 0.1962329583728181
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 320,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.5787838697433472,
+      "max_tilt": 3.972515821456909,
+      "pre_lateral": 0.5828866958618164,
+      "phase_step": 0.20102692208850215,
+      "support": [
+        1
+      ],
+      "slip": 0.18646496505765886
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.502066612243652,
+      "max_tilt": 22.66072654724121,
+      "pre_lateral": 0.15049050748348236,
+      "phase_step": 0.1552276646054338,
+      "support": [
+        1
+      ],
+      "slip": 0.5259484652109268
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0301525592803955,
+      "max_tilt": 6.416217803955078,
+      "pre_lateral": 0.30531787872314453,
+      "phase_step": 0.1979064956454124,
+      "support": [
+        0
+      ],
+      "slip": 0.248844964189765
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.7137272357940674,
+      "max_tilt": 4.5906453132629395,
+      "pre_lateral": -0.6768543720245361,
+      "phase_step": 0.712478655081938,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.28599182972086
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 510,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 19.331832885742188,
+      "max_tilt": 70.45964813232422,
+      "pre_lateral": -0.3793286979198456,
+      "phase_step": 0.36270905765969985,
+      "support": [
+        0
+      ],
+      "slip": 0.18276891894009242
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 11.276392936706543,
+      "max_tilt": 15.237534523010254,
+      "pre_lateral": 0.34789642691612244,
+      "phase_step": 0.3558959989901922,
+      "support": [
+        0
+      ],
+      "slip": 0.4058720264334025
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.834185600280762,
+      "max_tilt": 7.755244731903076,
+      "pre_lateral": 0.24656051397323608,
+      "phase_step": 0.1954116643782271,
+      "support": [
+        0
+      ],
+      "slip": 0.25515982125991366
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 320,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.5787838697433472,
+      "max_tilt": 7.321907043457031,
+      "pre_lateral": 0.5828866958618164,
+      "phase_step": 0.20944214388831028,
+      "support": [
+        1
+      ],
+      "slip": 0.24335005907026794
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.502066612243652,
+      "max_tilt": 24.494421005249023,
+      "pre_lateral": 0.15049050748348236,
+      "phase_step": 0.20944214639236236,
+      "support": [
+        1
+      ],
+      "slip": 0.5349160401765913
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0301525592803955,
+      "max_tilt": 6.418509483337402,
+      "pre_lateral": 0.30531787872314453,
+      "phase_step": 0.20944215058688087,
+      "support": [
+        0
+      ],
+      "slip": 0.23391402387984897
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.7137272357940674,
+      "max_tilt": 12.4222412109375,
+      "pre_lateral": -0.6768543720245361,
+      "phase_step": 0.20944213093710573,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.2677086725820194
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 509,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 19.331832885742188,
+      "max_tilt": 66.93617248535156,
+      "pre_lateral": -0.3793286979198456,
+      "phase_step": 0.20944216332738108,
+      "support": [
+        0
+      ],
+      "slip": 0.106812417405554
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 11.276392936706543,
+      "max_tilt": 15.51065731048584,
+      "pre_lateral": 0.34789642691612244,
+      "phase_step": 0.20944214660197247,
+      "support": [
+        0
+      ],
+      "slip": 0.42087877296958914
+    },
+    {
+      "pack": 20426841,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.834185600280762,
+      "max_tilt": 7.755244731903076,
+      "pre_lateral": 0.24656051397323608,
+      "phase_step": 0.20944217356606032,
+      "support": [
+        0
+      ],
+      "slip": 0.33878439765407686
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.7179155945777893,
+      "max_tilt": 10.022088050842285,
+      "pre_lateral": 0.16994908452033997,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.41430966636584926
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.046710729598999,
+      "max_tilt": 6.39150857925415,
+      "pre_lateral": -0.24193701148033142,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2231951398982487
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.3352131843566895,
+      "max_tilt": 7.731114387512207,
+      "pre_lateral": 0.23673726618289948,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.13343225822004004
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.629523754119873,
+      "max_tilt": 10.191805839538574,
+      "pre_lateral": 0.27049559354782104,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.1898976507769037
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.7187256813049316,
+      "max_tilt": 7.224526405334473,
+      "pre_lateral": 0.015939263626933098,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.22617693088629418
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.782989501953125,
+      "max_tilt": 12.19918441772461,
+      "pre_lateral": -0.050259098410606384,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.20289258215084607
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.4231791496276855,
+      "max_tilt": 52.11430740356445,
+      "pre_lateral": 0.08729579299688339,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.5595010768647386
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.7358078956604004,
+      "max_tilt": 7.7100911140441895,
+      "pre_lateral": -0.0545208640396595,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.1989498604162883
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.7179155945777893,
+      "max_tilt": 9.018071174621582,
+      "pre_lateral": 0.16994908452033997,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.41753634759621494
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.046710729598999,
+      "max_tilt": 9.1583890914917,
+      "pre_lateral": -0.24193701148033142,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3122572278314452
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.3352131843566895,
+      "max_tilt": 7.219853401184082,
+      "pre_lateral": 0.23673726618289948,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.14966539150401453
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.629523754119873,
+      "max_tilt": 8.44317626953125,
+      "pre_lateral": 0.27049559354782104,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.17603696066737443
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.7187256813049316,
+      "max_tilt": 10.40977668762207,
+      "pre_lateral": 0.015939263626933098,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.23639235411577647
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.782989501953125,
+      "max_tilt": 5.745625972747803,
+      "pre_lateral": -0.050259098410606384,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.1247601236944522
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.4231791496276855,
+      "max_tilt": 6.699136257171631,
+      "pre_lateral": 0.08729579299688339,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.16736456048641318
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.7358078956604004,
+      "max_tilt": 8.37845516204834,
+      "pre_lateral": -0.0545208640396595,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2504301096800828
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.778010368347168,
+      "max_tilt": 12.318286895751953,
+      "pre_lateral": 0.9103655815124512,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.4807441248907597
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.371880054473877,
+      "max_tilt": 8.019050598144531,
+      "pre_lateral": 0.7985535264015198,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19056409055615928
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4373488426208496,
+      "max_tilt": 5.311903476715088,
+      "pre_lateral": -0.09119029343128204,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.11376017031397001
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.3605690002441406,
+      "max_tilt": 6.996613025665283,
+      "pre_lateral": -0.00297623872756958,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.14152196146293466
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.6481761932373047,
+      "max_tilt": 4.669463157653809,
+      "pre_lateral": -0.1290300488471985,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.08757546547522385
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.9234448075294495,
+      "max_tilt": 10.288969039916992,
+      "pre_lateral": -0.425895631313324,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.1705061407321961
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.053908824920654,
+      "max_tilt": 14.927191734313965,
+      "pre_lateral": 0.5511718392372131,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2640620463593422
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.570509195327759,
+      "max_tilt": 19.03792953491211,
+      "pre_lateral": -0.21575985848903656,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.43389261498041765
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.778010368347168,
+      "max_tilt": 42.569786071777344,
+      "pre_lateral": 0.9103655815124512,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.7776017789097471
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.371880054473877,
+      "max_tilt": 11.025623321533203,
+      "pre_lateral": 0.7985535264015198,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3604964317790037
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4373488426208496,
+      "max_tilt": 6.0351057052612305,
+      "pre_lateral": -0.09119029343128204,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.19980413444405476
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.3605690002441406,
+      "max_tilt": 4.922388076782227,
+      "pre_lateral": -0.00297623872756958,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.07545754102367487
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.6481761932373047,
+      "max_tilt": 8.343860626220703,
+      "pre_lateral": -0.1290300488471985,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2320779776969255
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.9234448075294495,
+      "max_tilt": 7.104398727416992,
+      "pre_lateral": -0.425895631313324,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.20840318150086487
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.053908824920654,
+      "max_tilt": 7.342297554016113,
+      "pre_lateral": 0.5511718392372131,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.380744389466713
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.570509195327759,
+      "max_tilt": 5.859428405761719,
+      "pre_lateral": -0.21575985848903656,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19718542956869148
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.277274131774902,
+      "max_tilt": 4.655430793762207,
+      "pre_lateral": -0.19780778884887695,
+      "phase_step": 0.14733887184786454,
+      "support": [
+        1
+      ],
+      "slip": 0.20574420462751022
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.471564769744873,
+      "max_tilt": 14.12773323059082,
+      "pre_lateral": -0.07467661798000336,
+      "phase_step": 0.183914168717763,
+      "support": [
+        0
+      ],
+      "slip": 0.2306591333188819
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.783254861831665,
+      "max_tilt": 14.548423767089844,
+      "pre_lateral": -0.1358260065317154,
+      "phase_step": 0.16124729154475403,
+      "support": [
+        0
+      ],
+      "slip": 0.2560347501111106
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.261312484741211,
+      "max_tilt": 9.92969036102295,
+      "pre_lateral": 0.2353493869304657,
+      "phase_step": 0.1358566241998318,
+      "support": [
+        1
+      ],
+      "slip": 0.39192218850674393
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.25264048576355,
+      "max_tilt": 6.391386032104492,
+      "pre_lateral": -0.09461432695388794,
+      "phase_step": 0.18393706529246856,
+      "support": [
+        1
+      ],
+      "slip": 0.336815101729037
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 124,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.3358049392700195,
+      "max_tilt": 15.108464241027832,
+      "pre_lateral": 0.4365771412849426,
+      "phase_step": 0.22196200754011386,
+      "support": [
+        1
+      ],
+      "slip": 0.52860418778714
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.2561209201812744,
+      "max_tilt": 10.429357528686523,
+      "pre_lateral": 0.46176785230636597,
+      "phase_step": 0.26493071013494784,
+      "support": [
+        1
+      ],
+      "slip": 0.208225650456153
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 537,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 4.277274131774902,
+      "max_tilt": 68.48312377929688,
+      "pre_lateral": -0.19780778884887695,
+      "phase_step": 0.14733887184786454,
+      "support": [
+        1
+      ],
+      "slip": 0.2298701371458315
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.471564769744873,
+      "max_tilt": 6.1764750480651855,
+      "pre_lateral": -0.07467661798000336,
+      "phase_step": 0.183914168717763,
+      "support": [
+        0
+      ],
+      "slip": 0.20023427205512107
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.783254861831665,
+      "max_tilt": 13.119861602783203,
+      "pre_lateral": -0.1358260065317154,
+      "phase_step": 0.16124729154475403,
+      "support": [
+        0
+      ],
+      "slip": 0.3054965418983637
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.261312484741211,
+      "max_tilt": 9.68712043762207,
+      "pre_lateral": 0.2353493869304657,
+      "phase_step": 0.1358566241998318,
+      "support": [
+        1
+      ],
+      "slip": 0.22122423763916568
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.25264048576355,
+      "max_tilt": 20.725255966186523,
+      "pre_lateral": -0.09461432695388794,
+      "phase_step": 0.18393706529246856,
+      "support": [
+        1
+      ],
+      "slip": 0.7020756836348196
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 124,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.3358049392700195,
+      "max_tilt": 5.642432689666748,
+      "pre_lateral": 0.4365771412849426,
+      "phase_step": 0.22196200754011386,
+      "support": [
+        1
+      ],
+      "slip": 0.18960684358067717
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.2561209201812744,
+      "max_tilt": 12.299304962158203,
+      "pre_lateral": 0.46176785230636597,
+      "phase_step": 0.26493071013494784,
+      "support": [
+        1
+      ],
+      "slip": 0.341832435944307
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.277274131774902,
+      "max_tilt": 8.997568130493164,
+      "pre_lateral": -0.19780778884887695,
+      "phase_step": 0.20944213212597163,
+      "support": [
+        1
+      ],
+      "slip": 0.24319875840955277
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.471564769744873,
+      "max_tilt": 6.168979644775391,
+      "pre_lateral": -0.07467661798000336,
+      "phase_step": 0.2094421026560127,
+      "support": [
+        0
+      ],
+      "slip": 0.16414781478690224
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.783254861831665,
+      "max_tilt": 9.395989418029785,
+      "pre_lateral": -0.1358260065317154,
+      "phase_step": 0.20944220668046398,
+      "support": [
+        0
+      ],
+      "slip": 0.32392248525366496
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.261312484741211,
+      "max_tilt": 9.211833000183105,
+      "pre_lateral": 0.2353493869304657,
+      "phase_step": 0.20944213445024218,
+      "support": [
+        1
+      ],
+      "slip": 0.30695056767102863
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 581,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 2.25264048576355,
+      "max_tilt": 65.82837677001953,
+      "pre_lateral": -0.09461432695388794,
+      "phase_step": 0.2094420815029423,
+      "support": [
+        1
+      ],
+      "slip": 0.8797078863080502
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 124,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.3358049392700195,
+      "max_tilt": 6.193211555480957,
+      "pre_lateral": 0.4365771412849426,
+      "phase_step": 0.2094421159418971,
+      "support": [
+        1
+      ],
+      "slip": 0.1981048407737686
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.2561209201812744,
+      "max_tilt": 7.8747944831848145,
+      "pre_lateral": 0.46176785230636597,
+      "phase_step": 0.2094421426682942,
+      "support": [
+        1
+      ],
+      "slip": 0.3141402094276731
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.76106071472168,
+      "max_tilt": 8.876151084899902,
+      "pre_lateral": 0.7482215762138367,
+      "phase_step": 0.22998810262160418,
+      "support": [
+        0
+      ],
+      "slip": 0.3383193979376394
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.501411437988281,
+      "max_tilt": 4.331556797027588,
+      "pre_lateral": 0.12033694982528687,
+      "phase_step": 0.23822023052731822,
+      "support": [
+        0
+      ],
+      "slip": 0.13987725063889275
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.074854850769043,
+      "max_tilt": 7.9876298904418945,
+      "pre_lateral": -0.008845685981214046,
+      "phase_step": 0.2260131854011007,
+      "support": [
+        0
+      ],
+      "slip": 0.15198509738739255
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.5509121417999268,
+      "max_tilt": 6.942575931549072,
+      "pre_lateral": 0.17908290028572083,
+      "phase_step": 0.1549988001356013,
+      "support": [
+        1
+      ],
+      "slip": 0.16885833702383587
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 460,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 124,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.238120436668396,
+      "max_tilt": 9.521692276000977,
+      "pre_lateral": 0.24706707894802094,
+      "phase_step": 0.23961639254196143,
+      "support": [
+        0
+      ],
+      "slip": 0.2545205878847665
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.6311087608337402,
+      "max_tilt": 9.984123229980469,
+      "pre_lateral": 0.2620561420917511,
+      "phase_step": 0.2526778804251535,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.4709333715665023
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.76106071472168,
+      "max_tilt": 11.118556022644043,
+      "pre_lateral": 0.7482215762138367,
+      "phase_step": 0.22998810262160418,
+      "support": [
+        0
+      ],
+      "slip": 0.6041920271247778
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.501411437988281,
+      "max_tilt": 8.856099128723145,
+      "pre_lateral": 0.12033694982528687,
+      "phase_step": 0.23822023052731822,
+      "support": [
+        0
+      ],
+      "slip": 0.24780119998923986
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.074854850769043,
+      "max_tilt": 8.593291282653809,
+      "pre_lateral": -0.008845685981214046,
+      "phase_step": 0.2260131854011007,
+      "support": [
+        0
+      ],
+      "slip": 0.2134098794112242
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.5509121417999268,
+      "max_tilt": 7.166971683502197,
+      "pre_lateral": 0.17908290028572083,
+      "phase_step": 0.1549988001356013,
+      "support": [
+        1
+      ],
+      "slip": 0.20659276309710634
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 460,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 124,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.238120436668396,
+      "max_tilt": 7.942553520202637,
+      "pre_lateral": 0.24706707894802094,
+      "phase_step": 0.23961639254196143,
+      "support": [
+        0
+      ],
+      "slip": 0.3189210689586826
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.6311087608337402,
+      "max_tilt": 22.82263946533203,
+      "pre_lateral": 0.2620561420917511,
+      "phase_step": 0.2526778804251535,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.5507119294652063
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.76106071472168,
+      "max_tilt": 7.544883728027344,
+      "pre_lateral": 0.7482215762138367,
+      "phase_step": 0.2094421437673759,
+      "support": [
+        0
+      ],
+      "slip": 0.5564204422254672
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.501411437988281,
+      "max_tilt": 6.61497163772583,
+      "pre_lateral": 0.12033694982528687,
+      "phase_step": 0.20944214709052744,
+      "support": [
+        0
+      ],
+      "slip": 0.16590089948434256
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.074854850769043,
+      "max_tilt": 7.4160847663879395,
+      "pre_lateral": -0.008845685981214046,
+      "phase_step": 0.20944213974864567,
+      "support": [
+        0
+      ],
+      "slip": 0.19132957332282793
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.5509121417999268,
+      "max_tilt": 7.309543609619141,
+      "pre_lateral": 0.17908290028572083,
+      "phase_step": 0.20944215883368145,
+      "support": [
+        1
+      ],
+      "slip": 0.17362968180486602
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 460,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 124,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.238120436668396,
+      "max_tilt": 11.162372589111328,
+      "pre_lateral": 0.24706707894802094,
+      "phase_step": 0.20944216356988932,
+      "support": [
+        0
+      ],
+      "slip": 0.3718881904066176
+    },
+    {
+      "pack": 20426841,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.6311087608337402,
+      "max_tilt": 62.95427322387695,
+      "pre_lateral": 0.2620561420917511,
+      "phase_step": 0.20944208789101992,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.9254932006600641
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 321,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 400,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.250946044921875,
+      "max_tilt": 8.597997665405273,
+      "pre_lateral": -0.043689534068107605,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.12946462325995817
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.157878398895264,
+      "max_tilt": 9.382026672363281,
+      "pre_lateral": -0.0967693030834198,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3949154884029358
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4417614936828613,
+      "max_tilt": 9.231949806213379,
+      "pre_lateral": 0.22417177259922028,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.4585270747279968
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 519,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 11.822449684143066,
+      "max_tilt": 68.72501373291016,
+      "pre_lateral": 0.5660496354103088,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.08279335734806954
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 229,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.999439239501953,
+      "max_tilt": 7.489070415496826,
+      "pre_lateral": 0.11458835005760193,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.29175169189445405
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 321,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 400,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.250946044921875,
+      "max_tilt": 5.6920247077941895,
+      "pre_lateral": -0.043689534068107605,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.168435143582066
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.157878398895264,
+      "max_tilt": 8.837224006652832,
+      "pre_lateral": -0.0967693030834198,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.516372148900106
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4417614936828613,
+      "max_tilt": 16.999467849731445,
+      "pre_lateral": 0.22417177259922028,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.5861399716364835
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 527,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 11.822449684143066,
+      "max_tilt": 69.13038635253906,
+      "pre_lateral": 0.5660496354103088,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2118165492701034
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 229,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.999439239501953,
+      "max_tilt": 11.74347972869873,
+      "pre_lateral": 0.11458835005760193,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.297423459572481
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.912547588348389,
+      "max_tilt": 6.808468818664551,
+      "pre_lateral": 0.21524503827095032,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.26565300554425886
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.1900898218154907,
+      "max_tilt": 7.267846584320068,
+      "pre_lateral": -0.05010239779949188,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19460384259775956
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4453659057617188,
+      "max_tilt": 6.726131916046143,
+      "pre_lateral": -0.2326325923204422,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.18546467936298813
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 306,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 319,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.837216377258301,
+      "max_tilt": 13.534512519836426,
+      "pre_lateral": -0.296999454498291,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2205579457079261
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 229,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.576371669769287,
+      "max_tilt": 10.148636817932129,
+      "pre_lateral": 0.028582222759723663,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.22896239509616792
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.912547588348389,
+      "max_tilt": 8.199774742126465,
+      "pre_lateral": 0.21524503827095032,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.28042524881014375
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.1900898218154907,
+      "max_tilt": 9.356223106384277,
+      "pre_lateral": -0.05010239779949188,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.1911557774865406
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4453659057617188,
+      "max_tilt": 5.372645854949951,
+      "pre_lateral": -0.2326325923204422,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.18978348368078024
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 306,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 319,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.837216377258301,
+      "max_tilt": 8.507315635681152,
+      "pre_lateral": -0.296999454498291,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.39262803689049663
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 229,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.576371669769287,
+      "max_tilt": 13.505267143249512,
+      "pre_lateral": 0.028582222759723663,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.49191836966032737
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.195765018463135,
+      "max_tilt": 6.223275661468506,
+      "pre_lateral": -0.12454597651958466,
+      "phase_step": 0.2276382206982248,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.14769489536243688
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.8061277866363525,
+      "max_tilt": 8.228506088256836,
+      "pre_lateral": -0.10234300792217255,
+      "phase_step": 0.13871000979776227,
+      "support": [
+        1
+      ],
+      "slip": 0.20038956438990288
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.576399326324463,
+      "max_tilt": 6.074927806854248,
+      "pre_lateral": -0.874309241771698,
+      "phase_step": 0.25247192756421555,
+      "support": [
+        0
+      ],
+      "slip": 0.16753798610999257
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 142,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 10.334128379821777,
+      "max_tilt": 13.408308982849121,
+      "pre_lateral": -0.41946661472320557,
+      "phase_step": 0.24434666728680554,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.5745643916169949
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.484670639038086,
+      "max_tilt": 8.668865203857422,
+      "pre_lateral": -0.20634806156158447,
+      "phase_step": 0.19155121092920524,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.12191706544102748
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 584,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 7.985196113586426,
+      "max_tilt": 66.89932250976562,
+      "pre_lateral": -0.1657593995332718,
+      "phase_step": 0.2077407501417241,
+      "support": [
+        1
+      ],
+      "slip": 1.6094328076944981
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.451974391937256,
+      "max_tilt": 7.367215156555176,
+      "pre_lateral": 0.15272480249404907,
+      "phase_step": 0.15045929136469738,
+      "support": [
+        1
+      ],
+      "slip": 0.18369032917410208
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.195765018463135,
+      "max_tilt": 8.151745796203613,
+      "pre_lateral": -0.12454597651958466,
+      "phase_step": 0.2276382206982248,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.2857621493517873
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.8061277866363525,
+      "max_tilt": 8.935866355895996,
+      "pre_lateral": -0.10234300792217255,
+      "phase_step": 0.13871000979776227,
+      "support": [
+        1
+      ],
+      "slip": 0.3265373251450487
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 535,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 5.576399326324463,
+      "max_tilt": 70.15280151367188,
+      "pre_lateral": -0.874309241771698,
+      "phase_step": 0.25247192756421555,
+      "support": [
+        0
+      ],
+      "slip": 0.15638985322778934
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 142,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 10.334128379821777,
+      "max_tilt": 20.663606643676758,
+      "pre_lateral": -0.41946661472320557,
+      "phase_step": 0.24434666728680554,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 1.0852727802649782
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.484670639038086,
+      "max_tilt": 7.389446258544922,
+      "pre_lateral": -0.20634806156158447,
+      "phase_step": 0.19155121092920524,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.31851653424684206
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.985196113586426,
+      "max_tilt": 9.922697067260742,
+      "pre_lateral": -0.1657593995332718,
+      "phase_step": 0.2077407501417241,
+      "support": [
+        1
+      ],
+      "slip": 0.6017993498891167
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.451974391937256,
+      "max_tilt": 7.806401252746582,
+      "pre_lateral": 0.15272480249404907,
+      "phase_step": 0.15045929136469738,
+      "support": [
+        1
+      ],
+      "slip": 0.3807362062607223
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.195765018463135,
+      "max_tilt": 9.349961280822754,
+      "pre_lateral": -0.12454597651958466,
+      "phase_step": 0.20944213058088224,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.30211442683303924
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.8061277866363525,
+      "max_tilt": 6.988168716430664,
+      "pre_lateral": -0.10234300792217255,
+      "phase_step": 0.20944212084852154,
+      "support": [
+        1
+      ],
+      "slip": 0.3319253814651917
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 530,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 5.576399326324463,
+      "max_tilt": 60.982303619384766,
+      "pre_lateral": -0.874309241771698,
+      "phase_step": 0.20944215463595128,
+      "support": [
+        0
+      ],
+      "slip": 0.3130874014243079
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 142,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 10.334128379821777,
+      "max_tilt": 22.52920150756836,
+      "pre_lateral": -0.41946661472320557,
+      "phase_step": 0.20944214866369748,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 1.1292766397734313
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.484670639038086,
+      "max_tilt": 7.989570617675781,
+      "pre_lateral": -0.20634806156158447,
+      "phase_step": 0.20944214539773043,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.30414007869641946
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.985196113586426,
+      "max_tilt": 10.724143981933594,
+      "pre_lateral": -0.1657593995332718,
+      "phase_step": 0.20944212641497018,
+      "support": [
+        1
+      ],
+      "slip": 0.9900233477479782
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.451974391937256,
+      "max_tilt": 9.985699653625488,
+      "pre_lateral": 0.15272480249404907,
+      "phase_step": 0.20944214292677543,
+      "support": [
+        1
+      ],
+      "slip": 0.5018478929122672
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.258797645568848,
+      "max_tilt": 11.939460754394531,
+      "pre_lateral": -0.07279361039400101,
+      "phase_step": 0.2171630902103061,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.259537967080979
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.8187644481658936,
+      "max_tilt": 8.299808502197266,
+      "pre_lateral": -0.25163114070892334,
+      "phase_step": 0.19329069438705915,
+      "support": [
+        0
+      ],
+      "slip": 0.27892128555748696
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.3763580322265625,
+      "max_tilt": 7.265336036682129,
+      "pre_lateral": -0.05124565586447716,
+      "phase_step": 0.1559219294119174,
+      "support": [
+        1
+      ],
+      "slip": 0.19083006565461763
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 142,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.247463703155518,
+      "max_tilt": 10.80494499206543,
+      "pre_lateral": -0.54172682762146,
+      "phase_step": 0.14217376285786543,
+      "support": [
+        0
+      ],
+      "slip": 0.6697793290915135
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 373,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.48091983795166016,
+      "max_tilt": 12.418319702148438,
+      "pre_lateral": -0.050885844975709915,
+      "phase_step": 0.2170410353176493,
+      "support": [
+        0
+      ],
+      "slip": 0.453225359452365
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.057723045349121,
+      "max_tilt": 38.31802749633789,
+      "pre_lateral": 0.12291689217090607,
+      "phase_step": 0.21881867072620764,
+      "support": [
+        0
+      ],
+      "slip": 0.354677333188752
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.258797645568848,
+      "max_tilt": 13.877449989318848,
+      "pre_lateral": -0.07279361039400101,
+      "phase_step": 0.2171630902103061,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.42015153082642537
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.8187644481658936,
+      "max_tilt": 11.569192886352539,
+      "pre_lateral": -0.25163114070892334,
+      "phase_step": 0.19329069438705915,
+      "support": [
+        0
+      ],
+      "slip": 0.19805357820152159
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.3763580322265625,
+      "max_tilt": 16.83211898803711,
+      "pre_lateral": -0.05124565586447716,
+      "phase_step": 0.1559219294119174,
+      "support": [
+        1
+      ],
+      "slip": 0.4106172361032195
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 142,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.247463703155518,
+      "max_tilt": 7.2103095054626465,
+      "pre_lateral": -0.54172682762146,
+      "phase_step": 0.14217376285786543,
+      "support": [
+        0
+      ],
+      "slip": 0.23181303652171664
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 373,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.48091983795166016,
+      "max_tilt": 10.784302711486816,
+      "pre_lateral": -0.050885844975709915,
+      "phase_step": 0.2170410353176493,
+      "support": [
+        0
+      ],
+      "slip": 0.7890841895687215
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.057723045349121,
+      "max_tilt": 9.414338111877441,
+      "pre_lateral": 0.12291689217090607,
+      "phase_step": 0.21881867072620764,
+      "support": [
+        0
+      ],
+      "slip": 0.3009676169654523
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 597,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 7.258797645568848,
+      "max_tilt": 68.48340606689453,
+      "pre_lateral": -0.07279361039400101,
+      "phase_step": 0.20944213126301747,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.5950932235413546
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.8187644481658936,
+      "max_tilt": 10.859224319458008,
+      "pre_lateral": -0.25163114070892334,
+      "phase_step": 0.20944213201053685,
+      "support": [
+        0
+      ],
+      "slip": 0.32240432698576466
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.3763580322265625,
+      "max_tilt": 6.569875240325928,
+      "pre_lateral": -0.05124565586447716,
+      "phase_step": 0.2094421306167078,
+      "support": [
+        1
+      ],
+      "slip": 0.2433080322064571
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 142,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.247463703155518,
+      "max_tilt": 7.2103095054626465,
+      "pre_lateral": -0.54172682762146,
+      "phase_step": 0.20944214037065478,
+      "support": [
+        0
+      ],
+      "slip": 0.23327795934121423
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 373,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.48091983795166016,
+      "max_tilt": 12.796212196350098,
+      "pre_lateral": -0.050885844975709915,
+      "phase_step": 0.20944213624680685,
+      "support": [
+        0
+      ],
+      "slip": 0.8977650177587486
+    },
+    {
+      "pack": 20426842,
+      "policy": 0,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.057723045349121,
+      "max_tilt": 9.33403491973877,
+      "pre_lateral": 0.12291689217090607,
+      "phase_step": 0.20944216185807818,
+      "support": [
+        0
+      ],
+      "slip": 0.30548158999438385
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.3986873626708984,
+      "max_tilt": 17.695892333984375,
+      "pre_lateral": -0.11435791105031967,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3762301902055208
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.378150463104248,
+      "max_tilt": 7.290541172027588,
+      "pre_lateral": 0.3185795545578003,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.17428677497486703
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 160,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 10.446040153503418,
+      "max_tilt": 21.15727996826172,
+      "pre_lateral": -0.80549156665802,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.7469223162478378
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 13.795554161071777,
+      "max_tilt": 18.032567977905273,
+      "pre_lateral": -0.40169835090637207,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.5917895121285236
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 153,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 401,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.7819604873657227,
+      "max_tilt": 15.174111366271973,
+      "pre_lateral": 0.030678067356348038,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.5040382025069376
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.3986873626708984,
+      "max_tilt": 6.03361177444458,
+      "pre_lateral": -0.11435791105031967,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19303539113632387
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.378150463104248,
+      "max_tilt": 6.554366111755371,
+      "pre_lateral": 0.3185795545578003,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.3086031765825699
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 160,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 569,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 10.446040153503418,
+      "max_tilt": 70.3782958984375,
+      "pre_lateral": -0.80549156665802,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.613387874210864
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 13.795554161071777,
+      "max_tilt": 13.479110717773438,
+      "pre_lateral": -0.40169835090637207,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.5474779446076596
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 153,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 401,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.7819604873657227,
+      "max_tilt": 10.51110553741455,
+      "pre_lateral": 0.030678067356348038,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.19648646954736243
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.295383453369141,
+      "max_tilt": 8.363606452941895,
+      "pre_lateral": 0.2454487532377243,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.27071877727771365
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.144479751586914,
+      "max_tilt": 9.419389724731445,
+      "pre_lateral": -0.33117377758026123,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2212368567944086
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 160,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 326,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 291,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 153,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.4383769035339355,
+      "max_tilt": 13.645393371582031,
+      "pre_lateral": -0.33439597487449646,
+      "phase_step": 0.20944479316308673,
+      "support": [],
+      "slip": 0.5115269553655163
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.1830921173095703,
+      "max_tilt": 14.87926959991455,
+      "pre_lateral": -0.17495137453079224,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.36404199444052565
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.295383453369141,
+      "max_tilt": 14.324316024780273,
+      "pre_lateral": 0.2454487532377243,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.35821804903872123
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.144479751586914,
+      "max_tilt": 11.764703750610352,
+      "pre_lateral": -0.33117377758026123,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.33906563283974345
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 160,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 326,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 291,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 153,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.4383769035339355,
+      "max_tilt": 6.7232160568237305,
+      "pre_lateral": -0.33439597487449646,
+      "phase_step": 0.20944479316308673,
+      "support": [],
+      "slip": 0.40156239019570705
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.1830921173095703,
+      "max_tilt": 29.934309005737305,
+      "pre_lateral": -0.17495137453079224,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.6501472947812957
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 11.765440940856934,
+      "max_tilt": 11.255661010742188,
+      "pre_lateral": -0.21817725896835327,
+      "phase_step": 0.17779539888417162,
+      "support": [
+        1
+      ],
+      "slip": 0.30931108241408306
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.2808752059936523,
+      "max_tilt": 7.86431884765625,
+      "pre_lateral": 0.019818462431430817,
+      "phase_step": 0.1451034251958987,
+      "support": [
+        0
+      ],
+      "slip": 0.31166508496341944
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.9441900253295898,
+      "max_tilt": 13.788763999938965,
+      "pre_lateral": -0.3851958215236664,
+      "phase_step": 0.10327145127017445,
+      "support": [
+        1
+      ],
+      "slip": 0.351496715584737
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 8.65555477142334,
+      "max_tilt": 11.84681224822998,
+      "pre_lateral": -0.13077066838741302,
+      "phase_step": 0.17060085706913242,
+      "support": [
+        0
+      ],
+      "slip": 0.419016248807974
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 488,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 111,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0947792530059814,
+      "max_tilt": 8.344308853149414,
+      "pre_lateral": 0.7237631678581238,
+      "phase_step": 0.13745877600995016,
+      "support": [
+        1
+      ],
+      "slip": 0.5857319754555337
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.03956468030810356,
+      "max_tilt": 7.863145351409912,
+      "pre_lateral": -0.06903225928544998,
+      "phase_step": 0.18988800872423894,
+      "support": [
+        1
+      ],
+      "slip": 0.2645201128532403
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 11.765440940856934,
+      "max_tilt": 11.255661010742188,
+      "pre_lateral": -0.21817725896835327,
+      "phase_step": 0.17779539888417162,
+      "support": [
+        1
+      ],
+      "slip": 0.3000758147482047
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.2808752059936523,
+      "max_tilt": 7.560732841491699,
+      "pre_lateral": 0.019818462431430817,
+      "phase_step": 0.1451034251958987,
+      "support": [
+        0
+      ],
+      "slip": 0.2740307426187072
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.9441900253295898,
+      "max_tilt": 9.856622695922852,
+      "pre_lateral": -0.3851958215236664,
+      "phase_step": 0.10327145127017445,
+      "support": [
+        1
+      ],
+      "slip": 0.23540781040168746
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 8.65555477142334,
+      "max_tilt": 7.730301856994629,
+      "pre_lateral": -0.13077066838741302,
+      "phase_step": 0.17060085706913242,
+      "support": [
+        0
+      ],
+      "slip": 0.47515880587354176
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 488,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 111,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0947792530059814,
+      "max_tilt": 7.360846519470215,
+      "pre_lateral": 0.7237631678581238,
+      "phase_step": 0.13745877600995016,
+      "support": [
+        1
+      ],
+      "slip": 0.7188326566605594
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.03956468030810356,
+      "max_tilt": 5.357487678527832,
+      "pre_lateral": -0.06903225928544998,
+      "phase_step": 0.18988800872423894,
+      "support": [
+        1
+      ],
+      "slip": 0.1865674918725192
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 11.765440940856934,
+      "max_tilt": 13.597393989562988,
+      "pre_lateral": -0.21817725896835327,
+      "phase_step": 0.20944213805135803,
+      "support": [
+        1
+      ],
+      "slip": 0.5505350328200826
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.2808752059936523,
+      "max_tilt": 8.121125221252441,
+      "pre_lateral": 0.019818462431430817,
+      "phase_step": 0.20944212434707765,
+      "support": [
+        0
+      ],
+      "slip": 0.3829265787825176
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.9441900253295898,
+      "max_tilt": 6.297934532165527,
+      "pre_lateral": -0.3851958215236664,
+      "phase_step": 0.2094421473418464,
+      "support": [
+        1
+      ],
+      "slip": 0.11066662988961065
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 8.65555477142334,
+      "max_tilt": 7.730301856994629,
+      "pre_lateral": -0.13077066838741302,
+      "phase_step": 0.20944217113638786,
+      "support": [
+        0
+      ],
+      "slip": 0.3559150024449845
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 488,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 111,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.0947792530059814,
+      "max_tilt": 8.100526809692383,
+      "pre_lateral": 0.7237631678581238,
+      "phase_step": 0.20944211651318767,
+      "support": [
+        1
+      ],
+      "slip": 0.4002975213781916
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.03956468030810356,
+      "max_tilt": 11.349407196044922,
+      "pre_lateral": -0.06903225928544998,
+      "phase_step": 0.2094421422188617,
+      "support": [
+        1
+      ],
+      "slip": 0.391411000365633
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3568174839019775,
+      "max_tilt": 11.643441200256348,
+      "pre_lateral": 0.07774421572685242,
+      "phase_step": 0.1423339925663214,
+      "support": [
+        1
+      ],
+      "slip": 0.4799281434899255
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.5956907272338867,
+      "max_tilt": 5.529743671417236,
+      "pre_lateral": -0.07747723907232285,
+      "phase_step": 0.16555785734813355,
+      "support": [
+        1
+      ],
+      "slip": 0.14614366974331203
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4651362895965576,
+      "max_tilt": 11.243791580200195,
+      "pre_lateral": 0.04388842359185219,
+      "phase_step": 0.1749038167295538,
+      "support": [
+        1
+      ],
+      "slip": 0.2964232964643697
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 308,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.343240737915039,
+      "max_tilt": 20.434490203857422,
+      "pre_lateral": -0.8104054927825928,
+      "phase_step": 0.16217802014834604,
+      "support": [
+        0
+      ],
+      "slip": 0.9050507798615689
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 111,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.605478286743164,
+      "max_tilt": 6.792866230010986,
+      "pre_lateral": -0.47512438893318176,
+      "phase_step": 0.24580382625613595,
+      "support": [
+        1
+      ],
+      "slip": 0.3852966369278284
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 482,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3568174839019775,
+      "max_tilt": 5.844188213348389,
+      "pre_lateral": 0.07774421572685242,
+      "phase_step": 0.1423339925663214,
+      "support": [
+        1
+      ],
+      "slip": 0.19176083088813642
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.5956907272338867,
+      "max_tilt": 19.24955940246582,
+      "pre_lateral": -0.07747723907232285,
+      "phase_step": 0.16555785734813355,
+      "support": [
+        1
+      ],
+      "slip": 0.3873064322653849
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4651362895965576,
+      "max_tilt": 8.08810806274414,
+      "pre_lateral": 0.04388842359185219,
+      "phase_step": 0.1749038167295538,
+      "support": [
+        1
+      ],
+      "slip": 0.1792659024546992
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 308,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.343240737915039,
+      "max_tilt": 10.397767066955566,
+      "pre_lateral": -0.8104054927825928,
+      "phase_step": 0.16217802014834604,
+      "support": [
+        0
+      ],
+      "slip": 0.5816492940155288
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 111,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.605478286743164,
+      "max_tilt": 9.979513168334961,
+      "pre_lateral": -0.47512438893318176,
+      "phase_step": 0.24580382625613595,
+      "support": [
+        1
+      ],
+      "slip": 0.7622832242315322
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 482,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3568174839019775,
+      "max_tilt": 9.760457992553711,
+      "pre_lateral": 0.07774421572685242,
+      "phase_step": 0.2094421457403257,
+      "support": [
+        1
+      ],
+      "slip": 0.33202981172776463
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.5956907272338867,
+      "max_tilt": 8.03946590423584,
+      "pre_lateral": -0.07747723907232285,
+      "phase_step": 0.2094421582979038,
+      "support": [
+        1
+      ],
+      "slip": 0.22416747442897528
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.4651362895965576,
+      "max_tilt": 6.677408695220947,
+      "pre_lateral": 0.04388842359185219,
+      "phase_step": 0.20944210028932275,
+      "support": [
+        1
+      ],
+      "slip": 0.2435964522723618
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 308,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.343240737915039,
+      "max_tilt": 11.565258979797363,
+      "pre_lateral": -0.8104054927825928,
+      "phase_step": 0.20944208937490316,
+      "support": [
+        0
+      ],
+      "slip": 0.6456934190205873
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 111,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.605478286743164,
+      "max_tilt": 32.22854232788086,
+      "pre_lateral": -0.47512438893318176,
+      "phase_step": 0.20944213320331073,
+      "support": [
+        1
+      ],
+      "slip": 0.9397198798560021
+    },
+    {
+      "pack": 20426842,
+      "policy": 1,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 482,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 417,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 8.837912559509277,
+      "max_tilt": 9.51229476928711,
+      "pre_lateral": -0.049623794853687286,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.14365732441558285
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.456712007522583,
+      "max_tilt": 5.455711364746094,
+      "pre_lateral": 0.05311531573534012,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.1967870123643694
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 523,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 19.514591217041016,
+      "max_tilt": 69.02601623535156,
+      "pre_lateral": -0.9480490684509277,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.32982333062239927
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 370,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.5543904304504395,
+      "max_tilt": 10.617949485778809,
+      "pre_lateral": -0.009495506063103676,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.2559151247992362
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.2731853723526,
+      "max_tilt": 10.09504222869873,
+      "pre_lateral": 0.274544894695282,
+      "phase_step": 0.20944479316308673,
+      "support": [],
+      "slip": 0.6081074414148265
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.2763803005218506,
+      "max_tilt": 13.430513381958008,
+      "pre_lateral": 0.2743631899356842,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.49766399772503533
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 417,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 8.837912559509277,
+      "max_tilt": 10.846909523010254,
+      "pre_lateral": -0.049623794853687286,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.41680456149439155
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.456712007522583,
+      "max_tilt": 12.219112396240234,
+      "pre_lateral": 0.05311531573534012,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.29868329417381223
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 519,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 19.514591217041016,
+      "max_tilt": 69.3144760131836,
+      "pre_lateral": -0.9480490684509277,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.07512279139769573
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 370,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.5543904304504395,
+      "max_tilt": 6.759523391723633,
+      "pre_lateral": -0.009495506063103676,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.23854893803582117
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.2731853723526,
+      "max_tilt": 7.162344455718994,
+      "pre_lateral": 0.274544894695282,
+      "phase_step": 0.20944479316308673,
+      "support": [],
+      "slip": 0.48057488261979514
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.2763803005218506,
+      "max_tilt": 14.23298454284668,
+      "pre_lateral": 0.2743631899356842,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2639670786940688
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 324,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.024390697479248,
+      "max_tilt": 11.270732879638672,
+      "pre_lateral": -0.22274278104305267,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.17692672779469143
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 596,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 1.1516506671905518,
+      "max_tilt": 63.22022247314453,
+      "pre_lateral": -0.19586464762687683,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.4787048267609913
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.6080448627471924,
+      "max_tilt": 4.433233261108398,
+      "pre_lateral": -0.12548716366291046,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.35223371604218473
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 579,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 5.3527679443359375,
+      "max_tilt": 62.46412658691406,
+      "pre_lateral": -0.2836083769798279,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.5537527826886892
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.5181329250335693,
+      "max_tilt": 7.816728591918945,
+      "pre_lateral": 0.03892561048269272,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.11812433370296183
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 511,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 58.61154556274414,
+      "max_tilt": 68.64827728271484,
+      "pre_lateral": -1.2933679819107056,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.02079927548766136
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.6404013633728027,
+      "max_tilt": 9.771108627319336,
+      "pre_lateral": -0.11268523335456848,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2726963760387919
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 324,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.024390697479248,
+      "max_tilt": 9.330918312072754,
+      "pre_lateral": -0.22274278104305267,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.22066725346107402
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.1516506671905518,
+      "max_tilt": 7.981753349304199,
+      "pre_lateral": -0.19586464762687683,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.30412963711962065
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.6080448627471924,
+      "max_tilt": 6.3954033851623535,
+      "pre_lateral": -0.12548716366291046,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.32208152805492146
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 5.3527679443359375,
+      "max_tilt": 8.471388816833496,
+      "pre_lateral": -0.2836083769798279,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.2192443136642213
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 0.5181329250335693,
+      "max_tilt": 12.940673828125,
+      "pre_lateral": 0.03892561048269272,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.29206204704489064
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 512,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 58.61154556274414,
+      "max_tilt": 70.1600570678711,
+      "pre_lateral": -1.2933679819107056,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.02969530701637268
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RC",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.6404013633728027,
+      "max_tilt": 7.5377278327941895,
+      "pre_lateral": -0.11268523335456848,
+      "phase_step": 0.20944479316308673,
+      "support": [
+        1
+      ],
+      "slip": 0.29409472348411275
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.3599281311035156,
+      "max_tilt": 17.07952117919922,
+      "pre_lateral": 0.048279449343681335,
+      "phase_step": 0.1947403067935909,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.32290018407803517
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.211292743682861,
+      "max_tilt": 9.412396430969238,
+      "pre_lateral": -0.1670546680688858,
+      "phase_step": 0.1901016212787141,
+      "support": [
+        0
+      ],
+      "slip": 0.22469704062370202
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 195,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.409646987915039,
+      "max_tilt": 7.4034271240234375,
+      "pre_lateral": 0.0244615375995636,
+      "phase_step": 0.16947174059987447,
+      "support": [
+        0
+      ],
+      "slip": 0.27523255746939096
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.041793346405029,
+      "max_tilt": 7.472256660461426,
+      "pre_lateral": 0.3400014638900757,
+      "phase_step": 0.16979982144276562,
+      "support": [
+        1
+      ],
+      "slip": 0.39083292104316364
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.919710159301758,
+      "max_tilt": 11.899827003479004,
+      "pre_lateral": 0.02174479328095913,
+      "phase_step": 0.26134491633916923,
+      "support": [
+        0
+      ],
+      "slip": 0.28054527656513223
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 8.759974479675293,
+      "max_tilt": 8.44494342803955,
+      "pre_lateral": 0.11381810158491135,
+      "phase_step": 0.14937594445240165,
+      "support": [
+        0
+      ],
+      "slip": 0.3936002562230956
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 14.416290283203125,
+      "max_tilt": 19.201457977294922,
+      "pre_lateral": 0.4157482981681824,
+      "phase_step": 0.23848724623198336,
+      "support": [],
+      "slip": 0.509631810499576
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.3599281311035156,
+      "max_tilt": 9.318819999694824,
+      "pre_lateral": 0.048279449343681335,
+      "phase_step": 0.1947403067935909,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.30441802048850597
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.211292743682861,
+      "max_tilt": 9.288908958435059,
+      "pre_lateral": -0.1670546680688858,
+      "phase_step": 0.1901016212787141,
+      "support": [
+        0
+      ],
+      "slip": 0.4487765226726741
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 195,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.409646987915039,
+      "max_tilt": 9.936361312866211,
+      "pre_lateral": 0.0244615375995636,
+      "phase_step": 0.16947174059987447,
+      "support": [
+        0
+      ],
+      "slip": 0.43995287008872075
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.041793346405029,
+      "max_tilt": 11.918758392333984,
+      "pre_lateral": 0.3400014638900757,
+      "phase_step": 0.16979982144276562,
+      "support": [
+        1
+      ],
+      "slip": 0.579104606461232
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.919710159301758,
+      "max_tilt": 11.33857250213623,
+      "pre_lateral": 0.02174479328095913,
+      "phase_step": 0.26134491633916923,
+      "support": [
+        0
+      ],
+      "slip": 0.22063399270385786
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 8.759974479675293,
+      "max_tilt": 7.633371829986572,
+      "pre_lateral": 0.11381810158491135,
+      "phase_step": 0.14937594445240165,
+      "support": [
+        0
+      ],
+      "slip": 0.3670028386273026
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 14.416290283203125,
+      "max_tilt": 18.463768005371094,
+      "pre_lateral": 0.4157482981681824,
+      "phase_step": 0.23848724623198336,
+      "support": [],
+      "slip": 0.3795360370410471
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.3599281311035156,
+      "max_tilt": 13.656824111938477,
+      "pre_lateral": 0.048279449343681335,
+      "phase_step": 0.20944212671039963,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.30191893940002223
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.211292743682861,
+      "max_tilt": 14.767983436584473,
+      "pre_lateral": -0.1670546680688858,
+      "phase_step": 0.20944214083587553,
+      "support": [
+        0
+      ],
+      "slip": 0.2956881499226251
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 195,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.409646987915039,
+      "max_tilt": 9.693796157836914,
+      "pre_lateral": 0.0244615375995636,
+      "phase_step": 0.2094421640130122,
+      "support": [
+        0
+      ],
+      "slip": 0.398128249799825
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.041793346405029,
+      "max_tilt": 14.457138061523438,
+      "pre_lateral": 0.3400014638900757,
+      "phase_step": 0.20944210326169355,
+      "support": [
+        1
+      ],
+      "slip": 0.8523959464647345
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 6.919710159301758,
+      "max_tilt": 11.548144340515137,
+      "pre_lateral": 0.02174479328095913,
+      "phase_step": 0.2094421447920496,
+      "support": [
+        0
+      ],
+      "slip": 0.3701538245518995
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 8.759974479675293,
+      "max_tilt": 7.633371829986572,
+      "pre_lateral": 0.11381810158491135,
+      "phase_step": 0.2094421598352625,
+      "support": [
+        0
+      ],
+      "slip": 0.5442155860187604
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "pos",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 14.416290283203125,
+      "max_tilt": 17.02585792541504,
+      "pre_lateral": 0.4157482981681824,
+      "phase_step": 0.20944212433816745,
+      "support": [],
+      "slip": 0.42003084413972136
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.617708444595337,
+      "max_tilt": 10.646583557128906,
+      "pre_lateral": -0.10070496797561646,
+      "phase_step": 0.21248625614403238,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.3671862290096859
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 334,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 195,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 583,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 7.029841423034668,
+      "max_tilt": 66.06317901611328,
+      "pre_lateral": 0.32098135352134705,
+      "phase_step": 0.1933059969706079,
+      "support": [
+        1
+      ],
+      "slip": 0.4698899002219015
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.5778496265411377,
+      "max_tilt": 7.209139823913574,
+      "pre_lateral": -0.1701083481311798,
+      "phase_step": 0.13468934495581664,
+      "support": [
+        0
+      ],
+      "slip": 0.28080989674401685
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3975977897644043,
+      "max_tilt": 5.76408576965332,
+      "pre_lateral": 0.3345384895801544,
+      "phase_step": 0.15200043066072055,
+      "support": [
+        1
+      ],
+      "slip": 0.12152690880316001
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 359,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "omit",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.387267589569092,
+      "max_tilt": 11.625711441040039,
+      "pre_lateral": -0.008279102854430676,
+      "phase_step": 0.1437454370490201,
+      "support": [
+        1
+      ],
+      "slip": 0.47093554036755964
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 597,
+      "reached": true,
+      "fell_2s": true,
+      "pre_tilt": 2.617708444595337,
+      "max_tilt": 70.67101287841797,
+      "pre_lateral": -0.10070496797561646,
+      "phase_step": 0.21248625614403238,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.7077481204535795
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 334,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 195,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.029841423034668,
+      "max_tilt": 7.950952053070068,
+      "pre_lateral": 0.32098135352134705,
+      "phase_step": 0.1933059969706079,
+      "support": [
+        1
+      ],
+      "slip": 0.2961501481760181
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.5778496265411377,
+      "max_tilt": 11.666499137878418,
+      "pre_lateral": -0.1701083481311798,
+      "phase_step": 0.13468934495581664,
+      "support": [
+        0
+      ],
+      "slip": 0.6267684239275417
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3975977897644043,
+      "max_tilt": 8.205183982849121,
+      "pre_lateral": 0.3345384895801544,
+      "phase_step": 0.15200043066072055,
+      "support": [
+        1
+      ],
+      "slip": 0.1985720028571746
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 359,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "reverse",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.387267589569092,
+      "max_tilt": 7.2349467277526855,
+      "pre_lateral": -0.008279102854430676,
+      "phase_step": 0.1437454370490201,
+      "support": [
+        1
+      ],
+      "slip": 0.20893606855990574
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 0,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 2.617708444595337,
+      "max_tilt": 17.16891098022461,
+      "pre_lateral": -0.10070496797561646,
+      "phase_step": 0.20944214478363676,
+      "support": [
+        0,
+        1
+      ],
+      "slip": 0.5054600775870559
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 1,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 334,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 2,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 195,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 3,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 7.029841423034668,
+      "max_tilt": 7.078173637390137,
+      "pre_lateral": 0.32098135352134705,
+      "phase_step": 0.20944210481883374,
+      "support": [
+        1
+      ],
+      "slip": 0.2583731411010113
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 4,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 3.5778496265411377,
+      "max_tilt": 8.722986221313477,
+      "pre_lateral": -0.1701083481311798,
+      "phase_step": 0.20944214731510158,
+      "support": [
+        0
+      ],
+      "slip": 0.23592305543286995
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 5,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 1.3975977897644043,
+      "max_tilt": 7.352926254272461,
+      "pre_lateral": 0.3345384895801544,
+      "phase_step": 0.2094421323313611,
+      "support": [
+        1
+      ],
+      "slip": 0.21083125153162546
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 6,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 359,
+      "reached": false,
+      "fell_2s": null
+    },
+    {
+      "pack": 20426842,
+      "policy": 2,
+      "method": "RE",
+      "case": 7,
+      "sign": "neg",
+      "mode": "constant",
+      "frames": 600,
+      "reached": true,
+      "fell_2s": false,
+      "pre_tilt": 4.387267589569092,
+      "max_tilt": 12.551506996154785,
+      "pre_lateral": -0.008279102854430676,
+      "phase_step": 0.20944212871465595,
+      "support": [
+        1
+      ],
+      "slip": 0.3046204279745126
+    }
+  ],
+  "scope": "Exploratory 12s branches. Sign is first push, second reversed or omitted. RE constant switches only at second push. Shared histories, conditional exposure, no formal efficacy claim."
+}
