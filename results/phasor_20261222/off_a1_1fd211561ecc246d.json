@@ -1,0 +1,11 @@
+{
+  "scope": "A1 durable checkpoint counts only. Not PHASOR efficacy data.",
+  "rows": [
+    {
+      "source": 1,
+      "segment": 1,
+      "updates": 50,
+      "transitions": 4915200
+    }
+  ]
+}
