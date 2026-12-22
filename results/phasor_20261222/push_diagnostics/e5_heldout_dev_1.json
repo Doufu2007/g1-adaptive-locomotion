@@ -1,0 +1,139 @@
+{
+  "scope": "Single source development. Two held-out packs. Matched initialization; independent rollouts diverge before scheduled push. Windows include no-push cases where applicable. Times in seconds from episode start.",
+  "windows": [
+    "0-5",
+    "5-7",
+    "7-9",
+    "9-20"
+  ],
+  "rows": [
+    {
+      "arm": "clock_060",
+      "level": 0,
+      "fall_windows": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "forward_mean": 5.237776160240173,
+      "n": 16,
+      "completed": 5,
+      "falls": 7,
+      "pushed": 0,
+      "falls_2s": 0
+    },
+    {
+      "arm": "clock_060",
+      "level": 0.3,
+      "fall_windows": [
+        0,
+        1,
+        0,
+        8
+      ],
+      "forward_mean": 4.8787654638290405,
+      "n": 32,
+      "completed": 10,
+      "falls": 9,
+      "pushed": 32,
+      "falls_2s": 1
+    },
+    {
+      "arm": "clock_060",
+      "level": 0.6,
+      "fall_windows": [
+        0,
+        2,
+        2,
+        5
+      ],
+      "forward_mean": 5.839609056711197,
+      "n": 32,
+      "completed": 13,
+      "falls": 9,
+      "pushed": 32,
+      "falls_2s": 2
+    },
+    {
+      "arm": "clock_060",
+      "level": "all",
+      "fall_windows": [
+        1,
+        4,
+        3,
+        17
+      ],
+      "forward_mean": 5.33490504026413,
+      "n": 80,
+      "completed": 28,
+      "falls": 25,
+      "pushed": 64,
+      "falls_2s": 3
+    },
+    {
+      "arm": "phasor",
+      "level": 0,
+      "fall_windows": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "forward_mean": 6.337816476821899,
+      "n": 16,
+      "completed": 8,
+      "falls": 6,
+      "pushed": 0,
+      "falls_2s": 0
+    },
+    {
+      "arm": "phasor",
+      "level": 0.3,
+      "fall_windows": [
+        5,
+        1,
+        3,
+        5
+      ],
+      "forward_mean": 5.497009679675102,
+      "n": 32,
+      "completed": 13,
+      "falls": 14,
+      "pushed": 27,
+      "falls_2s": 1
+    },
+    {
+      "arm": "phasor",
+      "level": 0.6,
+      "fall_windows": [
+        1,
+        3,
+        2,
+        8
+      ],
+      "forward_mean": 5.916280537843704,
+      "n": 32,
+      "completed": 11,
+      "falls": 14,
+      "pushed": 31,
+      "falls_2s": 3
+    },
+    {
+      "arm": "phasor",
+      "level": "all",
+      "fall_windows": [
+        8,
+        4,
+        6,
+        16
+      ],
+      "forward_mean": 5.832879382371902,
+      "n": 80,
+      "completed": 32,
+      "falls": 34,
+      "pushed": 58,
+      "falls_2s": 4
+    }
+  ]
+}
