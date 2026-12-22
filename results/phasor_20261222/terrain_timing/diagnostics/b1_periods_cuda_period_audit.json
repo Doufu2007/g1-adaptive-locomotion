@@ -1,0 +1,504 @@
+[
+  {
+    "file": "20771001_clock_055_-0.02.npz",
+    "fall": false,
+    "frame": 151,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_055_0.02.npz",
+    "fall": false,
+    "frame": 124,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_060_-0.02.npz",
+    "fall": false,
+    "frame": 152,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_060_-0.04.npz",
+    "fall": false,
+    "frame": 153,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_060_0.0.npz",
+    "fall": false,
+    "frame": 136,
+    "errors": []
+  },
+  {
+    "file": "20771001_clock_060_0.02.npz",
+    "fall": false,
+    "frame": 134,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_060_0.04.npz",
+    "fall": false,
+    "frame": 131,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_070_-0.02.npz",
+    "fall": false,
+    "frame": 151,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_070_-0.04.npz",
+    "fall": false,
+    "frame": 157,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_070_0.0.npz",
+    "fall": false,
+    "frame": 123,
+    "errors": []
+  },
+  {
+    "file": "20771001_clock_070_0.02.npz",
+    "fall": false,
+    "frame": 121,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_clock_070_0.04.npz",
+    "fall": false,
+    "frame": 121,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_constant_-0.02.npz",
+    "fall": false,
+    "frame": 146,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_constant_0.02.npz",
+    "fall": false,
+    "frame": 124,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_live_-0.02.npz",
+    "fall": false,
+    "frame": 148,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_live_0.02.npz",
+    "fall": false,
+    "frame": 127,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_replay_-0.02.npz",
+    "fall": false,
+    "frame": 147,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771001_replay_0.02.npz",
+    "fall": false,
+    "frame": 127,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_055_-0.02.npz",
+    "fall": false,
+    "frame": 153,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_055_0.02.npz",
+    "fall": false,
+    "frame": 124,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_060_-0.02.npz",
+    "fall": false,
+    "frame": 151,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_060_-0.04.npz",
+    "fall": false,
+    "frame": 154,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_060_0.0.npz",
+    "fall": false,
+    "frame": 137,
+    "errors": []
+  },
+  {
+    "file": "20771002_clock_060_0.02.npz",
+    "fall": false,
+    "frame": 134,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_060_0.04.npz",
+    "fall": false,
+    "frame": 132,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_070_-0.02.npz",
+    "fall": false,
+    "frame": 159,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_070_-0.04.npz",
+    "fall": false,
+    "frame": 161,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_070_0.0.npz",
+    "fall": false,
+    "frame": 140,
+    "errors": []
+  },
+  {
+    "file": "20771002_clock_070_0.02.npz",
+    "fall": false,
+    "frame": 137,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_clock_070_0.04.npz",
+    "fall": true,
+    "frame": 136,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_constant_-0.02.npz",
+    "fall": false,
+    "frame": 158,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_constant_0.02.npz",
+    "fall": false,
+    "frame": 139,
+    "errors": []
+  },
+  {
+    "file": "20771002_live_-0.02.npz",
+    "fall": false,
+    "frame": 153,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_live_0.02.npz",
+    "fall": false,
+    "frame": 129,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_replay_-0.02.npz",
+    "fall": false,
+    "frame": 157,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771002_replay_0.02.npz",
+    "fall": false,
+    "frame": 129,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_055_-0.02.npz",
+    "fall": false,
+    "frame": 169,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_055_0.02.npz",
+    "fall": false,
+    "frame": 151,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_060_-0.02.npz",
+    "fall": false,
+    "frame": 168,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_060_-0.04.npz",
+    "fall": false,
+    "frame": 169,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_060_0.0.npz",
+    "fall": false,
+    "frame": 152,
+    "errors": []
+  },
+  {
+    "file": "20771003_clock_060_0.02.npz",
+    "fall": false,
+    "frame": 149,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_060_0.04.npz",
+    "fall": true,
+    "frame": 149,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_070_-0.02.npz",
+    "fall": false,
+    "frame": 176,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_070_-0.04.npz",
+    "fall": false,
+    "frame": 178,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_070_0.0.npz",
+    "fall": false,
+    "frame": 158,
+    "errors": []
+  },
+  {
+    "file": "20771003_clock_070_0.02.npz",
+    "fall": false,
+    "frame": 155,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_clock_070_0.04.npz",
+    "fall": true,
+    "frame": 153,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_constant_-0.02.npz",
+    "fall": false,
+    "frame": 163,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_constant_0.02.npz",
+    "fall": false,
+    "frame": 158,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_live_-0.02.npz",
+    "fall": false,
+    "frame": 171,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_live_0.02.npz",
+    "fall": false,
+    "frame": 148,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_replay_-0.02.npz",
+    "fall": false,
+    "frame": 168,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771003_replay_0.02.npz",
+    "fall": false,
+    "frame": 147,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_055_0.02.npz",
+    "fall": false,
+    "frame": 151,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_060_-0.02.npz",
+    "fall": false,
+    "frame": 182,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_060_-0.04.npz",
+    "fall": false,
+    "frame": 183,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_060_0.0.npz",
+    "fall": false,
+    "frame": 166,
+    "errors": []
+  },
+  {
+    "file": "20771004_clock_060_0.02.npz",
+    "fall": false,
+    "frame": 163,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_060_0.04.npz",
+    "fall": false,
+    "frame": 161,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_070_-0.02.npz",
+    "fall": false,
+    "frame": 175,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_070_-0.04.npz",
+    "fall": false,
+    "frame": 176,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_070_0.0.npz",
+    "fall": false,
+    "frame": 158,
+    "errors": []
+  },
+  {
+    "file": "20771004_clock_070_0.02.npz",
+    "fall": false,
+    "frame": 155,
+    "errors": [
+      "trace"
+    ]
+  },
+  {
+    "file": "20771004_clock_070_0.04.npz",
+    "fall": false,
+    "frame": 153,
+    "errors": [
+      "trace"
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "file": "20771001_clock_-0.04.npz",
+    "first_pose_or_velocity_change": 15,
+    "position_max_m": 1.2458767741918564e-05,
+    "orientation_max": 6.275251507759094e-06,
+    "velocity_max": 4.597753286361694e-05
+  },
+  {
+    "file": "20771001_clock_0.0.npz",
+    "first_pose_or_velocity_change": 15,
+    "position_max_m": 3.534555435180664e-05,
+    "orientation_max": 2.0534265786409378e-05,
+    "velocity_max": 0.0001017153263092041
+  },
+  {
+    "file": "20771001_clock_0.04.npz",
+    "first_pose_or_velocity_change": 15,
+    "position_max_m": 4.082918167114258e-05,
+    "orientation_max": 2.438225783407688e-05,
+    "velocity_max": 0.00012442469596862793
+  },
+  {
+    "file": "20771001_live_-0.04.npz",
+    "first_pose_or_velocity_change": 26,
+    "position_max_m": 6.020069122314453e-06,
+    "orientation_max": 1.0253716027364135e-05,
+    "velocity_max": 3.146752715110779e-05
+  },
+  {
+    "file": "20771001_live_0.0.npz",
+    "first_pose_or_velocity_change": 76,
+    "position_max_m": 2.1457672119140625e-06,
+    "orientation_max": 2.911314368247986e-06,
+    "velocity_max": 4.005804657936096e-05
+  },
+  {
+    "file": "20771001_live_0.04.npz",
+    "first_pose_or_velocity_change": 26,
+    "position_max_m": 1.6033649444580078e-05,
+    "orientation_max": 9.430572390556335e-06,
+    "velocity_max": 5.326420068740845e-05
+  },
+  {
+    "file": "20771002_clock_-0.04.npz",
+    "first_pose_or_velocity_change": 15,
+    "position_max_m": 5.218386650085449e-05,
+    "orientation_max": 2.7502421289682388e-05,
+    "velocity_max": 0.00014761090278625488
+  },
+  {
+    "file": "20771002_clock_0.0.npz",
+    "first_pose_or_velocity_change": 56,
+    "position_max_m": 1.0579824447631836e-06,
+    "orientation_max": 3.2335519790649414e-06,
+    "velocity_max": 7.633119821548462e-06
+  },
+  {
+    "file": "20771002_clock_0.04.npz",
+    "first_pose_or_velocity_change": 84,
+    "position_max_m": 2.980232238769531e-07,
+    "orientation_max": 2.4959444999694824e-06,
+    "velocity_max": 4.533678293228149e-06
+  },
+  {
+    "file": "20771002_live_-0.04.npz",
+    "first_pose_or_velocity_change": 26,
+    "position_max_m": 1.138448715209961e-05,
+    "orientation_max": 1.6809441149234772e-05,
+    "velocity_max": 0.00046956687583588064
+  },
+  {
+    "file": "20771002_live_0.0.npz",
+    "first_pose_or_velocity_change": 45,
+    "position_max_m": 1.9669532775878906e-06,
+    "orientation_max": 2.1597370505332947e-06,
+    "velocity_max": 9.056180715560913e-06
+  },
+  {
+    "file": "20771002_live_0.04.npz",
+    "first_pose_or_velocity_change": 43,
+    "position_max_m": 6.4373016357421875e-06,
+    "orientation_max": 8.400529623031616e-06,
+    "velocity_max": 3.832578659057617e-05
+  }
+]

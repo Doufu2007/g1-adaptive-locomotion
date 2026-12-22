@@ -1,0 +1,74 @@
+[
+  {
+    "file": "20771001_clock_0.04.npz",
+    "reference": "20771001_clock_0.0.npz",
+    "first": 43,
+    "first_max": 3.552436828613281e-05,
+    "position_max": 6.92903995513916e-07,
+    "action_max": 0.00011625885963439941
+  },
+  {
+    "file": "20771001_constant_0.0.npz",
+    "reference": "20771001_live_0.0.npz",
+    "first": 76,
+    "first_max": 2.384185791015625e-07,
+    "position_max": 8.940696716308594e-07,
+    "action_max": 2.8014183044433594e-05
+  },
+  {
+    "file": "20771001_constant_0.04.npz",
+    "reference": "20771001_constant_0.0.npz",
+    "first": 26,
+    "first_max": 0.0002079606056213379,
+    "position_max": 2.2314488887786865e-06,
+    "action_max": 8.13901424407959e-05
+  },
+  {
+    "file": "20771001_constant_0.04.npz",
+    "reference": "20771001_live_0.04.npz",
+    "first": 26,
+    "first_max": 1.3709068298339844e-06,
+    "position_max": 2.3543834686279297e-06,
+    "action_max": 0.00023555755615234375
+  },
+  {
+    "file": "20771001_live_-0.04.npz",
+    "reference": "20771001_live_0.0.npz",
+    "first": 76,
+    "first_max": 2.384185791015625e-07,
+    "position_max": 8.940696716308594e-07,
+    "action_max": 2.8014183044433594e-05
+  },
+  {
+    "file": "20771001_live_0.04.npz",
+    "reference": "20771001_live_0.0.npz",
+    "first": 26,
+    "first_max": 0.0002065896987915039,
+    "position_max": 3.039836883544922e-06,
+    "action_max": 0.000278472900390625
+  },
+  {
+    "file": "20771001_replay_0.0.npz",
+    "reference": "20771001_live_0.0.npz",
+    "first": 26,
+    "first_max": 0.0002079606056213379,
+    "position_max": 2.3134052753448486e-06,
+    "action_max": 7.939338684082031e-05
+  },
+  {
+    "file": "20771001_replay_0.04.npz",
+    "reference": "20771001_replay_0.0.npz",
+    "first": 61,
+    "first_max": 6.884336471557617e-06,
+    "position_max": 3.7029385566711426e-06,
+    "action_max": 0.00012671947479248047
+  },
+  {
+    "file": "20771001_replay_0.04.npz",
+    "reference": "20771001_live_0.04.npz",
+    "first": 26,
+    "first_max": 1.3709068298339844e-06,
+    "position_max": 4.3548643589019775e-06,
+    "action_max": 0.00023555755615234375
+  }
+]
