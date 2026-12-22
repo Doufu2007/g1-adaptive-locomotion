@@ -1,5 +1,5 @@
 {
-  "results/phasor_20261222/terrain_timing/README.md": "184adf31aec4dcbcfbdfb7c14a77fd102d854754c0634eb88177e65c395c28af",
+  "results/phasor_20261222/terrain_timing/README.md": "7110b831e62afbf2a82b1cf1e925c4ce1820f898b61ea41f88d34b62686f1a29",
   "results/phasor_20261222/terrain_timing/baselines.csv": "a9aae9289c4e52c87e30cd1537d08fd21eef77538353e494c70c908aaec220f7",
   "results/phasor_20261222/terrain_timing/code/box_audit.py": "02f5fdf39828c0b84ad0a34485ebf4833b1c898606b94a9f91e4e802228d9dd3",
   "results/phasor_20261222/terrain_timing/code/box_deltas.py": "df80b7f479bfebacda6435eefc0f767696e4d953949aa0d087fc7d6c22ffdd38",
@@ -9,6 +9,7 @@
   "results/phasor_20261222/terrain_timing/code/cuda_replay_actions.py": "b10fc2a8d45d87440413e4cab18ddc76fdb2115242a248901179d995e04fe078",
   "results/phasor_20261222/terrain_timing/code/dev_stage.py": "da7b38b15de45f8a9e206cf8cc591a51ee8792873d6b21bb6765c3619d64b41c",
   "results/phasor_20261222/terrain_timing/code/dev_streams.py": "e5c0b937d4323f5a2c1dca2191b3f0d538bd96d67e6541848b0c316c89f3d2c6",
+  "results/phasor_20261222/terrain_timing/code/dose_dev.py": "3ca870c0fb08df787d7ce0955268aea414831e37f6c636bf5f5334611e7e68cb",
   "results/phasor_20261222/terrain_timing/code/encoder_curve.py": "5972015199fb435f78f7b9ce39476d5cbaf35c4e2467e1efd5a3f224dcf2f7e0",
   "results/phasor_20261222/terrain_timing/code/encoder_swap.py": "239a1fe5a944d282f9f285a1dce02081eb45a8ff0e5e36a2a8d47f2ac3252481",
   "results/phasor_20261222/terrain_timing/code/fall48.py": "0c125f38be3695bfa60ea5e2ffc67564df67ec924530426d7251ee2d14f4340e",
@@ -46,6 +47,7 @@
   "results/phasor_20261222/terrain_timing/diagnostics/b1_fixed_edge_dev_diagnostic.json": "3169957e7d91ba48ccd589fe668b74b297b2608f7baa9b3cbb5cc72b280b079b",
   "results/phasor_20261222/terrain_timing/diagnostics/b1_periods_cuda_period_audit.json": "ce2a8acfda987e03d3f211feb5a289f659b22570c553b8b35140f553732e0287",
   "results/phasor_20261222/terrain_timing/diagnostics/b1_periods_dev_period_audit.json": "f1fa9ba31eb594a85a86af9fd490ceed0de7ffe9a66180279bfab5443d09ab0b",
+  "results/phasor_20261222/terrain_timing/dose.csv": "1256aed546b7d421875b08d16e8f170794ef868bf2aeb485c8b8db80fed1e044",
   "results/phasor_20261222/terrain_timing/encoder_curve.csv": "f56e0348a19c4c558b6f7ae30898f4902146d11a616d0fdf9198fafb3dc01aed",
   "results/phasor_20261222/terrain_timing/encoder_swap.csv": "f79f1a66c19cacfda5a6e67b146aab92980150bf4ece845221b56fa76c900457",
   "results/phasor_20261222/terrain_timing/phase_errors.csv": "23c5e83d20c26ed2432ad094d1d23196fe16b82893cd64b494108ba83f2b6606",
