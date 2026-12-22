@@ -1,0 +1,53 @@
+{
+  "scope": "A1 worker-reported durable checkpoint counts. In-progress remote weights not independently downloaded. Not PHASOR efficacy data.",
+  "rows": [
+    {
+      "source": 1,
+      "segment": 6,
+      "updates": 7650,
+      "transitions": 752025600
+    },
+    {
+      "source": 2,
+      "segment": 5,
+      "updates": 6450,
+      "transitions": 634060800
+    },
+    {
+      "source": 3,
+      "segment": 4,
+      "updates": 5350,
+      "transitions": 525926400
+    },
+    {
+      "source": 4,
+      "segment": 4,
+      "updates": 5350,
+      "transitions": 525926400
+    },
+    {
+      "source": 5,
+      "segment": 4,
+      "updates": 5650,
+      "transitions": 555417600
+    },
+    {
+      "source": 6,
+      "segment": 4,
+      "updates": 5700,
+      "transitions": 560332800
+    },
+    {
+      "source": 7,
+      "segment": 4,
+      "updates": 5700,
+      "transitions": 560332800
+    },
+    {
+      "source": 8,
+      "segment": 5,
+      "updates": 6100,
+      "transitions": 599654400
+    }
+  ]
+}
